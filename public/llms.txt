@@ -1,0 +1,28 @@
+# Proudly Sites
+
+> Proudly Sites is a one-person web design studio in Raleigh, North Carolina, founded by Alex Whitley. It builds custom websites for reputation-led service businesses — strategy, copy, and design handled in-house by the same person from first call to launch. Most projects are priced between $4,000 and $8,000; larger builds start at $10,000. The studio is rated 5.0 on Google. Contact: (919) 634-8169 or alex@proudlysites.com.
+
+The live site is https://www.proudlysites.com/. Canonical URLs use a trailing slash. There is no blog yet (`/blog/` returns 404). Vital Watch appears on the work index and homepage as client proof, but it does not have a case-study page.
+
+## Pages
+
+- [Home](https://www.proudlysites.com/): Positioning for businesses that win on reputation, featured client work, the four-step process, and a path to contact.
+- [About](https://www.proudlysites.com/about/): Who Alex is, the one-person studio model, and working principles: strategy before design, start-to-finish ownership, and reputation assets rather than lead funnels.
+- [Contact](https://www.proudlysites.com/contact/): Project inquiry form and direct contact details. Messages are read by Alex, who aims to reply within a day.
+- [Pricing](https://www.proudlysites.com/pricing/): How custom projects are scoped and priced, what is included, and month-to-month Care ($120) and Growth ($350) plans.
+
+## Services
+
+- [Services](https://www.proudlysites.com/services/): Overview of branding, web design, and search and AI visibility, all handled by one person.
+- [Branding](https://www.proudlysites.com/services/branding/): Color, type, and voice built around how clients decide, with examples from VitalWatch, Smith Cash Family Law, and After Hours.
+- [Web Design](https://www.proudlysites.com/services/web-design/): Page design built around the client's problem and how they solve it, with examples from Smith Cash, Legacy Renovations, and After Hours.
+- [Search & AI Visibility](https://www.proudlysites.com/services/ai-and-search-visibility/): Pages structured to be ranked by Google and quoted by AI assistants. This is built into every project rather than sold as a bolt-on.
+- [Church Studio](https://www.proudlysites.com/studios/church-studio/): A faster, fixed eight-page website process for churches ($700–$950; typically live in one to two weeks). A Haw Branch Church build is described as currently in progress.
+
+## Work
+
+- [Work](https://www.proudlysites.com/work/): Index of published case studies, plus Vital Watch as client proof without its own case-study URL.
+- [Smith Cash Family Law](https://www.proudlysites.com/work/smith-cash-family-law/): A 17-page Raleigh family-law site built so anxious clients feel the firm's honest counsel before the first call.
+- [Legacy Renovations](https://www.proudlysites.com/work/legacy-renovations/): First brand and website for a Raleigh-area kitchen and bath remodeler, led by finished work and a simple quote path.
+- [After Hours Ministry](https://www.proudlysites.com/work/after-hours-ministry/): A ministry site designed to feel personal rather than like a generic church template.
+- [Strictly Clean Detailing](https://www.proudlysites.com/work/strictly-clean-detailing/): A site for a word-of-mouth auto detailing business that leads with completed work and a direct path to booking.
