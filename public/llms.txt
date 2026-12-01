@@ -2,7 +2,7 @@
 
 > Proudly Sites is a one-person web design studio in Raleigh, North Carolina, founded by Alex Whitley. It builds custom websites for reputation-led service businesses — strategy, copy, and design handled in-house by the same person from first call to launch. Most projects are priced between $4,000 and $8,000; larger builds start at $10,000. The studio is rated 5.0 on Google. Contact: (919) 634-8169 or alex@proudlysites.com.
 
-The live site is https://www.proudlysites.com/. Canonical URLs use a trailing slash. There is no blog yet (`/blog/` returns 404). Vital Watch appears on the work index and homepage as client proof, but it does not have a case-study page.
+The live site is https://www.proudlysites.com/. Canonical URLs use a trailing slash. There is no blog. Old `/blog/` addresses redirect to the closest current page. Vital Watch appears on the work index and homepage as client proof, but it does not have a case-study page.
 
 ## Pages
 
@@ -16,6 +16,7 @@ The live site is https://www.proudlysites.com/. Canonical URLs use a trailing sl
 - [Services](https://www.proudlysites.com/services/): Overview of branding, web design, and search and AI visibility, all handled by one person.
 - [Branding](https://www.proudlysites.com/services/branding/): Color, type, and voice built around how clients decide, with examples from VitalWatch, Smith Cash Family Law, and After Hours.
 - [Web Design](https://www.proudlysites.com/services/web-design/): Page design built around the client's problem and how they solve it, with examples from Smith Cash, Legacy Renovations, and After Hours.
+- [Website Design for Remodelers](https://www.proudlysites.com/services/website-design-for-remodelers/): A remodeler page built from the Legacy Renovations case study: a first brand and a site that leads with finished work.
 - [Search & AI Visibility](https://www.proudlysites.com/services/ai-and-search-visibility/): Pages structured to be ranked by Google and quoted by AI assistants. This is built into every project rather than sold as a bolt-on.
 - [Church Studio](https://www.proudlysites.com/studios/church-studio/): A faster, fixed eight-page website process for churches ($700–$950; typically live in one to two weeks). A Haw Branch Church build is described as currently in progress.
 

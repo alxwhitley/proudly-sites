@@ -123,6 +123,12 @@ Handoff from the 2026-08-06 overnight Services + Work run (branch `overnight/ser
 
 ## Recent
 
+### [Tuesday Dec 1, 2026 · SEO canonicals, sitemap lastmod, and old-URL redirects] — Code
+
+- **Did:** Added a self-referencing `https://www.proudlysites.com/.../` canonical on indexable pages. `/clients` stays `noindex` and gets no canonical. Sitemap URLs now include git lastmod, with `src/data/sitemap-lastmod.json` as the fallback. Old Framer paths 301 via `vercel.json`. Added `/services/website-design-for-remodelers/` from the published Legacy Renovations case study, linked from `/services/` and that case study.
+- **Verified:** `npm run build` (16 pages). `tests/seo-recovery.test.mjs`, `tests/work-index-cards.test.mjs`, and `tests/clients-visit-list.test.mjs` passed. Local preview at 1440 and 390: the remodeler page, `/services/`, and the Legacy case study have no horizontal overflow. The new links navigate. Canonicals are the www trailing-slash URLs. `/clients` stays noindex with no canonical. `vercel.json` redirects are not applied by `astro preview`.
+- **Shipped:** Pull request only. Alex reviews and ships.
+
 ### [Tuesday Oct 6, 2026 · /clients add Red Mountain Baptist Church] — Code
 
 - **Did:** Added set `rougemont-north-durham` (Red Mountain Baptist Church, 1322 Red Mountain Rd, Rougemont NC 27572). `emailed` false, `outcome` empty, buyer 3, visit true, Instagram `@red_mountain_baptist`. Maps loop returns to Lake Lynn. Left `today` unchanged.

@@ -1,0 +1,145 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/blog/what-the-best-custom-remodeler-websites-do-differently-\\(and-what-yours-can-learn\\)",
+      "destination": "/services/website-design-for-remodelers/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/what-the-best-custom-remodeler-websites-do-differently-\\(and-what-yours-can-learn\\)/",
+      "destination": "/services/website-design-for-remodelers/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/what-the-best-custom-remodeler-websites-do-differently-%28and-what-yours-can-learn%29",
+      "destination": "/services/website-design-for-remodelers/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/what-the-best-custom-remodeler-websites-do-differently-%28and-what-yours-can-learn%29/",
+      "destination": "/services/website-design-for-remodelers/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/framer-vs-wordpress-which-platform-builds-the-better-interior-design-website",
+      "destination": "/services/web-design/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/framer-vs-wordpress-which-platform-builds-the-better-interior-design-website/",
+      "destination": "/services/web-design/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/your-beautiful-website-is-driving-customers-away",
+      "destination": "/services/web-design/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/your-beautiful-website-is-driving-customers-away/",
+      "destination": "/services/web-design/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/how-i-build-websites-that-earn-trust-for-high-end-craft-businesses",
+      "destination": "/about/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/how-i-build-websites-that-earn-trust-for-high-end-craft-businesses/",
+      "destination": "/about/",
+      "statusCode": 301
+    },
+    {
+      "source": "/works/legacy-renovations",
+      "destination": "/work/legacy-renovations/",
+      "statusCode": 301
+    },
+    {
+      "source": "/works/legacy-renovations/",
+      "destination": "/work/legacy-renovations/",
+      "statusCode": 301
+    },
+    {
+      "source": "/works/smith-cash-family-law",
+      "destination": "/work/smith-cash-family-law/",
+      "statusCode": 301
+    },
+    {
+      "source": "/works/smith-cash-family-law/",
+      "destination": "/work/smith-cash-family-law/",
+      "statusCode": 301
+    },
+    {
+      "source": "/works/after-hours-ministry",
+      "destination": "/work/after-hours-ministry/",
+      "statusCode": 301
+    },
+    {
+      "source": "/works/after-hours-ministry/",
+      "destination": "/work/after-hours-ministry/",
+      "statusCode": 301
+    },
+    {
+      "source": "/works/strictly-clean-detailing",
+      "destination": "/work/strictly-clean-detailing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/works/strictly-clean-detailing/",
+      "destination": "/work/strictly-clean-detailing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/works",
+      "destination": "/work/",
+      "statusCode": 301
+    },
+    {
+      "source": "/works/",
+      "destination": "/work/",
+      "statusCode": 301
+    },
+    {
+      "source": "/works/:path*",
+      "destination": "/work/",
+      "statusCode": 301
+    },
+    {
+      "source": "/faq",
+      "destination": "/pricing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/",
+      "destination": "/pricing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/dental-clinics",
+      "destination": "/services/web-design/",
+      "statusCode": 301
+    },
+    {
+      "source": "/dental-clinics/",
+      "destination": "/services/web-design/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/:path*",
+      "destination": "/",
+      "statusCode": 301
+    }
+  ]
+}
