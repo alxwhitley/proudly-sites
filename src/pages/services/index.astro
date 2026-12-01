@@ -37,6 +37,7 @@ const claims = [
     heading: "Design that makes the right people stop and stay",
     description: "Every page built around your client’s problem and how you solve it, so the person who was already told to call you arrives and thinks, yes, this is the one. You get design, brand, and build from the same person, so the page that stops people is never fighting a build it can’t rely on.",
     cta: "See the web design work",
+    extraLink: { href: "/services/website-design-for-remodelers", label: "Website design for remodelers" },
     image: legacyImage.src,
     imageAlt: "The Legacy Renovations website, leading with finished work",
   },
@@ -65,7 +66,6 @@ const claims = [
     -->
     <h1>One person. Your brand, your<br />site, and how you&rsquo;re found.</h1>
     <p class="lead">For service businesses built on reputation and referral: brand, website design, and search foundations handled by one person. Explore the work, <a href="/pricing/">see pricing</a>, or <a href="/contact/">start a conversation</a>.</p>
-    <p><a href="/services/website-design-for-remodelers/">Website design for remodelers →</a></p>
   </section>
 
   <section class="section svc-index-wrap">
@@ -96,7 +96,10 @@ const claims = [
           <div class="claim-copy">
             <h2>{c.heading}</h2>
             <p>{c.description}</p>
-            <a class="claim-link" href={c.href}>{c.cta} &rarr;</a>
+            <div class="claim-links">
+              <a class="claim-link" href={c.href}>{c.cta} &rarr;</a>
+              {c.extraLink && <a class="claim-link" href={c.extraLink.href}>{c.extraLink.label} &rarr;</a>}
+            </div>
           </div>
         </article>
       ))}
@@ -270,6 +273,12 @@ const claims = [
     color: var(--muted);
     margin: 0 0 24px;
     max-width: 46ch;
+  }
+  .claim-links {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
   }
   .claim-link {
     display: inline-flex;

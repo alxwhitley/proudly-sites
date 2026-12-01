@@ -9,7 +9,9 @@
   Props:
     - title:       full <title> text for the route
     - description: meta description for the route
-    - noindex:     when true, emit robots noindex (unlisted utility routes)
+    - noindex:     when true, emit robots noindex (unlisted utility routes).
+                   No canonical is emitted: a self-canonical would tell Google
+                   this URL is the indexable representative and fight noindex.
     - chrome:      when false, skip marketing header/footer (utility routes)
     - bodyClass:   optional class on <body>
 */
@@ -29,6 +31,15 @@ interface Props {
 const { title, description, noindex = false, chrome = true, bodyClass } = Astro.props;
 const pageUrl = new URL(Astro.url.pathname, Astro.site).toString();
 const socialImage = new URL("/images/proudly-logo.png", Astro.site).toString();
+
+const canonicalHref = (() => {
+  if (noindex || !Astro.site) return null;
+  const url = new URL(Astro.url.pathname, Astro.site);
+  if (url.pathname !== "/" && !url.pathname.endsWith("/")) url.pathname += "/";
+  url.search = "";
+  url.hash = "";
+  return url.href;
+})();
 ---
 
 <!doctype html>
@@ -50,6 +61,7 @@ const socialImage = new URL("/images/proudly-logo.png", Astro.site).toString();
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={socialImage} />
     <script type="application/ld+json" set:html={JSON.stringify(organization).replace(/</g, "\\u003c")} />
+    {canonicalHref && <link rel="canonical" href={canonicalHref} />}
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />

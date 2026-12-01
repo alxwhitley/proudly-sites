@@ -1,6 +1,7 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
+import { lastmodForPath } from './src/lib/sitemap-lastmod.mjs';
 
 // https://astro.build/config
 export default defineConfig({
@@ -9,6 +10,11 @@ export default defineConfig({
   integrations: [
     sitemap({
       filter: (page) => page !== 'https://www.proudlysites.com/clients/',
+      serialize(item) {
+        const lastmod = lastmodForPath(new URL(item.url).pathname);
+        if (lastmod) item.lastmod = lastmod;
+        return item;
+      },
     }),
   ],
 });

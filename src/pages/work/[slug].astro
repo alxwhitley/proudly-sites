@@ -53,6 +53,8 @@ const features = item.features.map((feature) => ({
     features={features}
     quote={item.quote}
     next={{ label: next.data.title, href: `/work/${next.data.slug}` }}
+    related={item.slug === "legacy-renovations"
+      ? { href: "/services/website-design-for-remodelers", label: "Website design for remodelers" }
+      : undefined}
   />
-  {item.slug === "legacy-renovations" && <section class="section"><p>Run a remodeling business? Explore <a href="/services/website-design-for-remodelers/">website design for remodelers</a> and <a href="/pricing/">project pricing</a>.</p></section>}
 </BaseLayout>

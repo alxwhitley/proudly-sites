@@ -123,9 +123,16 @@ Handoff from the 2026-08-06 overnight Services + Work run (branch `overnight/ser
 
 ## Recent
 
-### [Tue Dec 1, 2026 · Code] — Code
-- **Did:** Prepared site-readiness copy, metadata, and the remodeler service page on `codex/site-readiness`; production is unchanged.
-- **Blocked:** Review the PR before release; the old remodeler URL redirect is not present on the current main branch.
+### [Tuesday Dec 1, 2026 · Site readiness PR] — Code
+
+- **Did:** Prepared site-readiness copy and social metadata on `codex/site-readiness`, then incorporated the landed SEO recovery work.
+- **Next:** Review PR #74 before release. The remodeler redirect already points to the service page.
+
+### [Tuesday Dec 1, 2026 · SEO canonicals, sitemap lastmod, and old-URL redirects] — Code
+
+- **Did:** Added a self-referencing `https://www.proudlysites.com/.../` canonical on indexable pages. `/clients` stays `noindex` and gets no canonical. Sitemap URLs now include git lastmod, with `src/data/sitemap-lastmod.json` as the fallback. Old Framer paths 301 via `vercel.json`. Added `/services/website-design-for-remodelers/` from the published Legacy Renovations case study, linked from `/services/` and that case study.
+- **Verified:** `npm run build` (16 pages). `tests/seo-recovery.test.mjs`, `tests/work-index-cards.test.mjs`, and `tests/clients-visit-list.test.mjs` passed. Local preview at 1440 and 390: the remodeler page, `/services/`, and the Legacy case study have no horizontal overflow. The new links navigate. Canonicals are the www trailing-slash URLs. `/clients` stays noindex with no canonical. `vercel.json` redirects are not applied by `astro preview`.
+- **Shipped:** Pull request only. Alex reviews and ships.
 
 ### [Tuesday Oct 6, 2026 · /clients add Red Mountain Baptist Church] — Code
 
