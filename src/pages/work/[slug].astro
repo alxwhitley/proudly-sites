@@ -38,7 +38,7 @@ const features = item.features.map((feature) => ({
 ---
 
 <BaseLayout
-  title={`${item.title} · Work · Proudly Sites`}
+  title={`${item.title} Website Project | Proudly Sites`}
   description={item.description}
 >
   <CaseStudy
@@ -54,4 +54,5 @@ const features = item.features.map((feature) => ({
     quote={item.quote}
     next={{ label: next.data.title, href: `/work/${next.data.slug}` }}
   />
+  {item.slug === "legacy-renovations" && <section class="section"><p>Run a remodeling business? Explore <a href="/services/website-design-for-remodelers/">website design for remodelers</a> and <a href="/pricing/">project pricing</a>.</p></section>}
 </BaseLayout>

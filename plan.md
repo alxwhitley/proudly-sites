@@ -123,6 +123,10 @@ Handoff from the 2026-08-06 overnight Services + Work run (branch `overnight/ser
 
 ## Recent
 
+### [Tue Dec 1, 2026 · Code] — Code
+- **Did:** Prepared site-readiness copy, metadata, and the remodeler service page on `codex/site-readiness`; production is unchanged.
+- **Blocked:** Review the PR before release; the old remodeler URL redirect is not present on the current main branch.
+
 ### [Tuesday Oct 6, 2026 · /clients add Red Mountain Baptist Church] — Code
 
 - **Did:** Added set `rougemont-north-durham` (Red Mountain Baptist Church, 1322 Red Mountain Rd, Rougemont NC 27572). `emailed` false, `outcome` empty, buyer 3, visit true, Instagram `@red_mountain_baptist`. Maps loop returns to Lake Lynn. Left `today` unchanged.

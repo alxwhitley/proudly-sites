@@ -1,0 +1,32 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+---
+
+<BaseLayout title="Website Design for Remodelers | Proudly Sites" description="Website design for remodelers who want their craftsmanship to speak for itself. Explore the Legacy Renovations project and work directly with Proudly Sites.">
+  <section class="section remodeler-intro">
+    <h1>Website Design for Remodelers</h1>
+    <p class="lead">Your work earns referrals. Your website should help homeowners see the craftsmanship behind them.</p>
+    <p>For remodeling businesses ready for a site that reflects the quality of their work, Proudly Sites brings strategy, copy, design, and a functional build together. You work directly with Alex from the first conversation through launch.</p>
+    <p><a class="primary-button" href="/contact/">Talk About Your Website</a></p>
+  </section>
+  <section class="section remodeler-intro">
+    <h2>Make the next step clear</h2>
+    <p>Help homeowners find the services they need, see your finished work, and know how to get in touch. Clear service pages give each offering room to explain the work and help visitors evaluate it before they request a quote.</p>
+    <h2>See the work: Legacy Renovations</h2>
+    <p>Legacy Renovations, a Raleigh-area kitchen and bathroom renovation company, needed its first real brand. The website leads with the finished work and makes it easier for homeowners to find services and request a quote.</p>
+    <p><a href="/work/legacy-renovations/">Explore the Legacy Renovations project →</a></p>
+    <h2>One person, from first call to launch</h2>
+    <p>Alex handles the strategy, copy, and design, with search foundations in place. The result is a site built around your business and the people you serve.</p>
+    <p>Most projects are between $4,000 and $8,000, scoped and priced before you commit. <a href="/pricing/">See pricing</a>, explore <a href="/services/web-design/">web design</a>, or <a href="/contact/">get in touch</a> to talk about your project.</p>
+  </section>
+</BaseLayout>
+
+<style>
+  .remodeler-intro { max-width: 900px; }
+  .remodeler-intro h1, .remodeler-intro h2 { font-family: "Fraunces", Georgia, serif; font-weight: 500; }
+  .remodeler-intro h1 { font-size: clamp(32px, 4.6vw, 56px); line-height: 1.06; }
+  .remodeler-intro h2 { font-size: clamp(26px, 2.8vw, 34px); margin-top: 2em; }
+  .remodeler-intro p { max-width: 44rem; line-height: 1.7; }
+  .remodeler-intro .lead { font-size: 20px; }
+  .remodeler-intro + .remodeler-intro { padding-top: 0; }
+</style>
