@@ -17,16 +17,16 @@ import searchConsoleImage from "../../assets/services/ai-and-search-visibility/s
 
 const facets = [
   {
-    title: "Built to be ranked",
-    body: "Clean structure, fast load, and pages organized the way people actually search, so Google can understand your work and put it in front of them.",
+    title: "A page for each service",
+    body: "Each service gets a descriptive title and headings that tell visitors what the page covers. Related links help them find their next step.",
   },
   {
-    title: "Built to be quoted",
-    body: "Clear, well-structured answers to the questions buyers ask, so when someone asks an AI assistant for a recommendation, your site is something it can read and cite.",
+    title: "Answers in your own words",
+    body: "I write down the questions you hear on calls and put your answers on the relevant pages, where customers and search tools can read them.",
   },
   {
-    title: "Yours to keep current",
-    body: "Visibility fades when a site goes stale. Yours is easy to update, so it keeps earning attention long after launch, without a developer on call.",
+    title: "Information you can update",
+    body: "When an offering changes, you can update its page so visitors see the details you would give them on the phone.",
   },
 ];
 
@@ -38,7 +38,7 @@ const siblings = [
 
 <BaseLayout
   title="Search and AI Visibility Services | Proudly Sites"
-  description="Websites for reputation-led service businesses, built to be found by Google and quoted by the AI assistants buyers now ask first, so you can show up in the answer."
+  description="See how Proudly Sites uses service pages, descriptive headings, and customer questions to help search engines and AI assistants understand your business."
 >
   <section class="section svc-hero">
     <!--
@@ -49,7 +49,7 @@ const siblings = [
       FORM: established-world extension; new service with no case proof yet (expected), capability-framed, honest.
     -->
     <h1>Built to Be Found When Someone Searches for You</h1>
-    <p class="lead">Your pages are built to be ranked by Google and quoted by the AI assistants buyers now ask first, so you can show up in the answer, not three clicks past it.</p>
+    <p class="lead">When someone searches for a service you offer, what can they learn about it? I organize your site around those questions and write answers that reflect how you actually work.</p>
   </section>
 
   <section class="section facets">
@@ -78,11 +78,10 @@ const siblings = [
           <p class="story-visual-caption">Real Search Console growth for a client site</p>
         </div>
         <div class="story-text rv">
-          <h2>The way people find you is changing</h2>
+          <h2>What you can see after launch</h2>
           <div class="story-body">
-            <p>More and more, the first thing a potential client sees is not your website. It is a search result, or an answer an AI assistant wrote by reading the web on their behalf. If your site is not built to be understood by both, you are invisible at the exact moment someone is deciding who to call.</p>
-            <p>Being found is not about tricks or stuffing pages with keywords. It is about a site that is fast, cleanly structured, and clear about who you are and what you do, so a search engine and an AI can both read it, trust it, and hand you to the person looking.</p>
-            <p class="story-note">This is built into every project from the start, not sold back to you as a bolt-on.</p>
+            <p>Google Search Console shows how often your pages appear in Google Search and how often someone clicks through. The chart here comes from one client’s site.</p>
+            <p>I handle the page structure, copy, and links. Google decides which results it shows, and each AI assistant chooses its own sources.</p>
           </div>
         </div>
       </div>
@@ -91,7 +90,7 @@ const siblings = [
 
   <section class="section bridge rv">
     <h2>Visibility only helps if the site earns the click</h2>
-    <p class="bridge-body">Getting found is the first job. The brand and the design are what turn that found visitor into a client once they arrive. You get all three from the same person, so the site that ranks is the same site that looks the part and holds up.</p>
+    <p class="bridge-body">Once someone lands on a service page, your brand, examples of your work, and contact details help them decide whether to call.</p>
     <div class="bridge-cards">
       {siblings.map((s) => (
         <a class="bridge-card" href={s.href}>
@@ -107,7 +106,6 @@ const siblings = [
     <h2>Your Work Deserves a Website That<br />Proves It</h2>
     <p>Send a message about your business. You&rsquo;ll hear back from me, not a sales team, within a day, with honest advice on whether a new site is even the right move.</p>
     <a class="primary-button" href="/contact">Get in Touch</a>
-    <small>Live in weeks, not months.</small>
   </section>
 </BaseLayout>
 

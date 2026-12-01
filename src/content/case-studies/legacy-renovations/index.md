@@ -10,8 +10,8 @@ services:
   - Brand strategy
   - Web design
   - Search foundations
-heroImage: ../../../assets/case-studies/legacy-renovations/hero.jpeg
-heroAlt: A finished Legacy Renovations kitchen remodel leading the site
+heroImage: ../../../assets/case-studies/legacy-renovations/bathroom-service.webp
+heroAlt: Legacy Renovations tub-to-shower conversion page with a finished bathroom and renovation service menu
 liveUrl: https://www.legacykitchenbathroomrenovations.com
 featured: true
 order: 2

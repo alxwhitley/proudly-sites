@@ -12,15 +12,10 @@
 */
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import smithCashImage from "../../assets/case-studies/smith-cash-family-law/hero.jpeg";
-import legacyImage from "../../assets/case-studies/legacy-renovations/hero.jpeg";
+import searchConsoleImage from "../../assets/services/ai-and-search-visibility/search-console-performance.jpeg";
+import legacyImage from "../../assets/case-studies/legacy-renovations/bathroom-service.webp";
 import { services } from "../../data/services";
 
-// Claim blocks (Layout Discipline: Paired Claim Rule) - one per service, alternating
-// sides, each paired with a real screenshot where one exists. Descriptions reuse real
-// sentences already approved on each service's own detail page (hero lead + a bridge
-// line) rather than inventing new copy. Search & AI Visibility has no live client
-// precedent yet (PRODUCT.md), so its claim block runs on a logged placeholder -
-// see REPLACE.md.
 const claims = [
   {
     title: "Branding",
@@ -39,16 +34,16 @@ const claims = [
     cta: "See the web design work",
     extraLink: { href: "/services/website-design-for-remodelers", label: "Website design for remodelers" },
     image: legacyImage.src,
-    imageAlt: "The Legacy Renovations website, leading with finished work",
+    imageAlt: "Legacy Renovations tub-to-shower conversion page with a finished bathroom and renovation service menu",
   },
   {
     title: "Search & AI Visibility",
     href: "/services/ai-and-search-visibility",
     heading: "Built to be found when someone searches for you",
-    description: "Your pages are built to be ranked by Google and quoted by the AI assistants buyers now ask first, so you can show up in the answer, not three clicks past it. It is about a site that is fast, cleanly structured, and clear about who you are, so a search engine and an AI can both read it, trust it, and hand you to the person looking.",
+    description: "I organize your services into pages with descriptive titles, clear headings, and links between related work. That helps people and search tools understand what your business offers.",
     cta: "See Search & AI Visibility",
-    image: null,
-    phLabel: "AI Overview citation capture pending",
+    image: searchConsoleImage.src,
+    imageAlt: "Google Search Console showing clicks and impressions for a client website",
   },
 ];
 ---
@@ -89,9 +84,7 @@ const claims = [
       {claims.map((c, i) => (
         <article class:list={["claim-row", { reverse: i % 2 === 1 }]}>
           <div class="claim-visual">
-            {c.image
-              ? <img src={c.image} alt={c.imageAlt} loading="lazy" width="720" height="480" />
-              : <div class="ph-panel" data-placeholder="true" role="img" aria-label={`${c.title} - ${c.phLabel}`}><span>{c.title}</span><small>{c.phLabel}</small></div>}
+            <img src={c.image} alt={c.imageAlt} loading="lazy" width="720" height="480" />
           </div>
           <div class="claim-copy">
             <h2>{c.heading}</h2>
@@ -110,7 +103,6 @@ const claims = [
     <h2>Your Work Deserves a Website That<br />Proves It</h2>
     <p>Send a message about your business. You&rsquo;ll hear back from me, not a sales team, within a day, with honest advice on whether a new site is even the right move.</p>
     <a class="primary-button" href="/contact">Get in Touch</a>
-    <small>Live in weeks, not months.</small>
   </section>
 </BaseLayout>
 
@@ -232,30 +224,6 @@ const claims = [
     aspect-ratio: 4 / 3;
     object-fit: cover;
     border-radius: 10px;
-  }
-  .claim-visual .ph-panel {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-    aspect-ratio: 4 / 3;
-    background: var(--oat);
-    border: 1px solid var(--line);
-    border-radius: 10px;
-    text-align: center;
-    padding: 24px;
-  }
-  .claim-visual .ph-panel span {
-    font-family: "Fraunces", Georgia, serif;
-    font-size: 20px;
-    color: var(--espresso);
-  }
-  .claim-visual .ph-panel small {
-    font-size: 12px;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: #655b54;
   }
   .claim-copy h2 {
     font-family: "Fraunces", Georgia, serif;

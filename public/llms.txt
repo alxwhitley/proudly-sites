@@ -17,7 +17,7 @@ The live site is https://www.proudlysites.com/. Canonical URLs use a trailing sl
 - [Branding](https://www.proudlysites.com/services/branding/): Color, type, and voice built around how clients decide, with examples from VitalWatch, Smith Cash Family Law, and After Hours.
 - [Web Design](https://www.proudlysites.com/services/web-design/): Page design built around the client's problem and how they solve it, with examples from Smith Cash, Legacy Renovations, and After Hours.
 - [Website Design for Remodelers](https://www.proudlysites.com/services/website-design-for-remodelers/): A remodeler page built from the Legacy Renovations case study: a first brand and a site that leads with finished work.
-- [Search & AI Visibility](https://www.proudlysites.com/services/ai-and-search-visibility/): Pages structured to be ranked by Google and quoted by AI assistants. This is built into every project rather than sold as a bolt-on.
+- [Search & AI Visibility](https://www.proudlysites.com/services/ai-and-search-visibility/): Service pages, descriptive headings, and answers to common client questions. This is built into every project rather than sold as a bolt-on.
 - [Church Studio](https://www.proudlysites.com/studios/church-studio/): A faster, fixed eight-page website process for churches ($700–$950; typically live in one to two weeks). A Haw Branch Church build is described as currently in progress.
 
 ## Work

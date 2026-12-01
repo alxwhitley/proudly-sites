@@ -8,7 +8,9 @@ niche: Auto Detailing
 services:
   - Brand strategy
   - Web design
-heroAlt: Strictly Clean Detailing
+heroImage: ../../../assets/case-studies/Strictly-clean/work-index.jpeg
+heroAlt: Strictly Clean Detailing website shown in a desktop browser frame
+liveUrl: https://www.strictlycleandetailing.com/
 featured: false
 order: 3
 status: published
@@ -26,4 +28,4 @@ features:
     alt: Strictly Clean Detailing booking flow product image
 ---
 
-The real Kevin W. quote, live URL, and page imagery remain open items. They have not been fabricated.
+A verified client quote and detail images for individual features remain open items.
