@@ -123,6 +123,11 @@ Handoff from the 2026-08-06 overnight Services + Work run (branch `overnight/ser
 
 ## Recent
 
+### [Tuesday Dec 1, 2026 · Site readiness PR] — Code
+
+- **Did:** Prepared site-readiness copy and social metadata on `codex/site-readiness`, then incorporated the landed SEO recovery work.
+- **Next:** Review PR #74 before release. The remodeler redirect already points to the service page.
+
 ### [Tuesday Dec 1, 2026 · SEO canonicals, sitemap lastmod, and old-URL redirects] — Code
 
 - **Did:** Added a self-referencing `https://www.proudlysites.com/.../` canonical on indexable pages. `/clients` stays `noindex` and gets no canonical. Sitemap URLs now include git lastmod, with `src/data/sitemap-lastmod.json` as the fallback. Old Framer paths 301 via `vercel.json`. Added `/services/website-design-for-remodelers/` from the published Legacy Renovations case study, linked from `/services/` and that case study.

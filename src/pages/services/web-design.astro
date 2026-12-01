@@ -19,6 +19,7 @@ import afterHoursImage from "../../assets/case-studies/after-hours-ministry/work
 const proof = [
   {
     client: "Smith Cash Family Law",
+    href: "/work/smith-cash-family-law/",
     image: smithCashImage.src,
     imageAlt: "The Smith Cash Family Law website, honest and steady in the first seconds",
     caption:
@@ -26,6 +27,7 @@ const proof = [
   },
   {
     client: "Legacy Renovations",
+    href: "/work/legacy-renovations/",
     image: legacyImage.src,
     imageAlt: "The Legacy Renovations site leading with a finished kitchen remodel",
     caption:
@@ -33,6 +35,7 @@ const proof = [
   },
   {
     client: "After Hours Ministry",
+    href: "/work/after-hours-ministry/",
     image: afterHoursImage.src,
     imageAlt: "After Hours Ministry website shown in a desktop browser frame",
     caption:
@@ -48,7 +51,7 @@ const siblings = [
 ---
 
 <BaseLayout
-  title="Web Design · Proudly Sites"
+  title="Web Design for Service Businesses | Proudly Sites"
   description="Web design for reputation-led service businesses: every page built around your client's problem and how you solve it, proven with real client work."
 >
   <section class="section svc-hero">
@@ -59,8 +62,9 @@ const siblings = [
       FIRST VIEWPORT: eyebrow, outcome H1, one-line lead; the primary action waits at the close.
       FORM: established-world extension (no concept roll); service-detail template for the cluster.
     -->
-    <h1>Design That Makes the Right People Stop and Stay</h1>
-    <p class="lead">Every page built around your client&rsquo;s problem and how you solve it, so the person who was already told to call you arrives and thinks, yes, this is the one.</p>
+    <h1>A Website That Reflects the Work You&rsquo;re Known For</h1>
+    <p class="lead">For service businesses built on reputation and referrals. You get strategy, copy, design, and a functional site from one person, built around what your clients need to know before they get in touch.</p>
+    <p><a href="/pricing/">See website pricing →</a> &nbsp; <a href="/contact/">Talk about your project →</a></p>
   </section>
 
   <div class="surface-white">
@@ -77,6 +81,7 @@ const siblings = [
             <div class="proof-copy">
               <p class="proof-client">{item.client}</p>
               <p class="proof-caption">{item.caption}</p>
+              <a href={item.href}>View project →</a>
             </div>
           </article>
         ))}

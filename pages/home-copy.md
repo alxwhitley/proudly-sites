@@ -15,6 +15,11 @@ Turn reputation-led referrals into confidence by showing clear positioning, real
 7. Testimonials.
 8. Closing contact call to action.
 
+## Current hero and links
+
+- Hero: Websites for service businesses that win on reputation and referral. Strategy, copy, design, and a functional build directly from Alex.
+- Link visitors to web design, pricing, work, and contact.
+
 ## Open items
 
 - Pricing and Blog navigation still target unbuilt homepage anchors.

@@ -141,5 +141,10 @@
       "destination": "/",
       "statusCode": 301
     }
-  ]
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "codex/site-readiness": false
+    }
+  }
 }
