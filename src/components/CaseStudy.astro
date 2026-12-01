@@ -48,12 +48,12 @@ const {
     <div class="case-hero-top">
       <h1>{title}</h1>
       {liveUrl
-        ? <button type="button" class="live-cta js-live-site" data-live-url={liveUrl}>See Live Site</button>
+        ? <a class="live-cta" href={liveUrl} target="_blank" rel="noopener noreferrer">See Live Site ↗</a>
         : <span class="live-cta is-pending" aria-disabled="true" title="Live site pending">See Live Site</span>}
     </div>
     <div class="case-hero-visual">
       {heroImage
-        ? <img src={heroImage} alt={heroAlt} width="1200" height="620" />
+        ? <Image src={heroImage} alt={heroAlt} widths={[640, 960, 1280]} sizes="(max-width: 1100px) 100vw, 1100px" />
         : <div class="ph-panel" role="img" aria-label={`${title} - live-site capture pending`}><span>{location ? `${niche} · ${location}` : niche}</span><small>Live-site capture pending</small></div>}
     </div>
   </section>
@@ -72,7 +72,7 @@ const {
           <h2>{feature.title}</h2>
           <p>{feature.body}</p>
         </div>
-        <figure
+        {(feature.video || feature.image) && <figure
           class:list={["feature-media", {
             "feature-media--mobile": feature.presentation === "mobile",
             "is-natural": feature.mediaPresentation === "natural",
@@ -92,14 +92,9 @@ const {
                   playsinline
                   preload="metadata"
                 ></video>
-              : feature.image
-              ? <Image src={feature.image} alt={feature.alt} loading="lazy" />
-              : <div class="feature-placeholder" role="img" aria-label={`${feature.alt} - product image pending`}>
-                  <span>{feature.title}</span>
-                  <small>Product image pending</small>
-                </div>}
+              : <Image src={feature.image} alt={feature.alt} loading="lazy" />}
           </div>
-        </figure>
+        </figure>}
       </section>
     ))}
   </div>
@@ -296,33 +291,8 @@ const {
     width: min(58%, 330px);
     margin-inline: auto;
   }
-  .feature-placeholder {
-    width: 100%;
-    aspect-ratio: 4 / 3;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    box-sizing: border-box;
-    background: var(--oat);
-    border: 1px solid var(--line);
-    padding: 28px;
-    text-align: center;
-  }
-  .feature-placeholder span {
-    max-width: 18ch;
-    font-family: "Fraunces", Georgia, serif;
-    font-size: clamp(20px, 2.2vw, 32px);
-    line-height: 1.2;
-    color: var(--espresso);
-  }
-  .feature-placeholder small {
-    font-size: 12px;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: #655b54;
-  }
+  .feature-row:not(:has(figure)) { display: block; }
+  .feature-row:not(:has(figure)) .feature-copy { margin-inline: auto; }
 
   /* ---- Quote band ---- */
   /* No border-top here: quote-band always follows .feature-sequence in the

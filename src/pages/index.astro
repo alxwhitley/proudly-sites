@@ -6,7 +6,6 @@ import { getCollection } from "astro:content";
 import { Image } from "astro:assets";
 import smithCashHomepage from "../assets/Homepage/case-study-section-1 copy.png";
 import vitalWatchHomepage from "../assets/Homepage/section1 copy.png";
-import legacyRenovationsHomepage from "../assets/Homepage/section2-browser copy.png";
 
 const featuredCases = await getCollection("caseStudies", ({ data }) =>
   data.status === "published" && data.featured && Boolean(data.homepage)
@@ -21,7 +20,7 @@ const projectFromCase = (slug: string) => {
     location: item.location ?? "",
     title: item.headline,
     body: item.homepage.body,
-    image: item.heroImage.src,
+    image: item.heroImage,
     imageAlt: item.heroAlt,
     tags: item.homepage.tags,
     quote: item.homepage.quoteExcerpt,
@@ -43,7 +42,7 @@ const projects = [
     href: "/work",
     liveUrl: "https://www.vitalwatch24.com/",
   },
-  { ...projectFromCase("legacy-renovations"), image: legacyRenovationsHomepage },
+  projectFromCase("legacy-renovations"),
 ];
 
 const process = [
@@ -133,7 +132,7 @@ const testimonials = [
         <p class="about-lead rv">Proudly Sites is a one-person studio in Raleigh. When you work with me, the person on the discovery call is the same person writing your copy, designing your pages, and answering your emails. No account managers, no junior designers, no telephone game.</p>
         <div class="about-points stagger">
           <div><b>Direct, every step</b><span>One point of contact from first call to launch.</span></div>
-          <div><b>Weeks, not months</b><span>A clear process that respects your time.</span></div>
+          <div><b>A clear timeline</b><span>We agree on a launch window when we set the scope.</span></div>
           <div><b>Clear pricing, agreed upfront</b><span>No surprise invoices, ever.</span></div>
           <div><b>Raleigh-based</b><span>Local, reachable, invested in Triangle businesses.</span></div>
         </div>
@@ -147,13 +146,13 @@ const testimonials = [
     <div class="service-grid stagger">
       <article><span class="service-icon">◎</span><h3>Branding</h3><p>A brand that earns trust before you say a word. Color, type, and voice built around how your clients actually decide.</p></article>
       <article><span class="service-icon">▣</span><h3>Web Design</h3><p>Design that makes the right people stop and stay. Every section built around your client’s problem and how you solve it.</p><a href="/services/web-design/">Explore web design →</a></article>
-      <article><span class="service-icon">⌁</span><h3>Search &amp; AI Visibility</h3><p>Get found the moment someone searches, on Google and the AI assistants buyers now ask first. Your pages are built to be ranked and quoted, so you show up in the answer, not three clicks past it.</p></article>
+      <article><span class="service-icon">⌁</span><h3>Search &amp; AI Visibility</h3><p>I give each service a clear page and answer the questions clients ask before they call. That gives search engines and AI assistants specific information about your work.</p></article>
     </div>
   </section>
 
   <section class="process-section" id="process">
     <div class="section process-inner">
-      <div class="process-intro rv"><h2>How It Works</h2><span>No mystery, no months of waiting. A clear four-step path from first message to launch.</span></div>
+      <div class="process-intro rv"><h2>How It Works</h2><span>From our first conversation to your launch day.</span></div>
       <div class="process-grid stagger">
         {process.map((step, index) => <article><b>{index + 1}</b><h3>{step[0]}</h3><p>{step[1]}</p></article>)}
       </div>

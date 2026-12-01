@@ -15,6 +15,6 @@ export const services = [
     title: "Search & AI Visibility",
     href: "/services/ai-and-search-visibility",
     outcome: "Built to be found when someone searches for you.",
-    teaser: "Built to be found and quoted when buyers search Google and ask AI.",
+    teaser: "Service pages and answers your customers can find and search tools can read.",
   },
 ];

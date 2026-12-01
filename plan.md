@@ -123,6 +123,10 @@ Handoff from the 2026-08-06 overnight Services + Work run (branch `overnight/ser
 
 ## Recent
 
+### Tuesday Dec 1, 2026 · Portfolio and pricing review
+
+- Prepared portfolio imagery, pricing and client responsibilities, and search-service copy on `codex/proof-and-pricing` for review. The build, nine existing tests, and desktop and mobile checks passed.
+
 ### [Tuesday Dec 1, 2026 · Site readiness PR] — Code
 
 - **Did:** Prepared site-readiness copy and social metadata on `codex/site-readiness`, then incorporated the landed SEO recovery work.

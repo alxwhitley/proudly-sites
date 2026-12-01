@@ -8,7 +8,8 @@ niche: Nonprofit & Church
 services:
   - Brand strategy
   - Web design
-heroAlt: After Hours Ministry
+heroImage: ../../../assets/case-studies/after-hours-ministry/work-index.jpeg
+heroAlt: After Hours Ministry website shown in a desktop browser frame
 liveUrl: https://afterhoursraleigh.com/
 featured: false
 order: 4
@@ -35,4 +36,4 @@ quote:
   cite: Josh F., After Hours Ministry
 ---
 
-The live URL and page imagery remain open items. They have not been fabricated.
+The case study uses the published site and local project captures.
