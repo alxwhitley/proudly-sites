@@ -145,7 +145,8 @@
   "git": {
     "deploymentEnabled": {
       "codex/site-readiness": false,
-      "codex/proof-and-pricing": false
+      "codex/proof-and-pricing": false,
+      "codex/care-and-production": false
     }
   }
 }

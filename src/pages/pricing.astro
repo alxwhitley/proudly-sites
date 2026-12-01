@@ -36,7 +36,7 @@ const faqs = [
   },
   {
     q: "What do you need from me?",
-    a: "Tell me which services matter most and what clients ask before they call. Share any photos or brand materials you want me to use. I write the copy, design the site, and build it. You review the actual pages, flag anything that feels off, and approve them before launch.",
+    a: "Tell me which services matter most and what clients ask before they call. Share any photos or brand materials you already have. If you’d like me to photograph your work or make a video, I’ll quote that separately. I write the copy, design the site, and build it. You review the actual pages, flag anything that feels off, and approve them before launch.",
   },
   {
     q: "Do you charge by the hour?",
@@ -47,37 +47,12 @@ const faqs = [
     a: "We agree on a launch window when we set the scope. The number of pages, any booking tools, and the time you need to review the site all shape that date.",
   },
   {
-    q: "What does ongoing maintenance cost?",
-    a: [
-      "Two plans, both month to month.",
-      {
-        heading: "Care Plan, $120 a month:",
-        items: [
-          "Hosting, SSL, and platform costs, fully handled",
-          "Unlimited text and photo updates: swap copy, update photos, change rates or dates, add an announcement, whenever you need",
-          "Ongoing maintenance, security updates, and uptime monitoring",
-          "Direct support by email or text, typical turnaround 1 to 2 business days",
-        ],
-      },
-      {
-        heading: "Growth Plan, $350 a month. Everything in Care, plus:",
-        items: [
-          "Monthly search performance reporting, and a quarterly call to review what's working and set next quarter's priorities",
-          "Ongoing keyword research as your services and seasons change",
-          "On-page optimization for new and existing pages",
-          "Google Business Profile management: posts, photos, review monitoring, hours and service updates",
-          "One new written page or article added to your site every month",
-        ],
-      },
-    ],
-  },
-  {
-    q: "Do I need a contract?",
-    a: "No. Care and Growth are both month to month. Cancel any time with 30 days' notice, and your site and domain stay yours. Your rates hold for your first 12 months.",
+    q: "How long do Care and Growth run?",
+    a: "Care and Growth are both month to month. Cancel any time with 30 days' notice, and your site and domain stay yours. Your rates hold for your first 12 months.",
   },
   {
     q: "Will I be able to edit the site myself?",
-    a: "By default, updates are handled for you. You send changes, they get made. If you'd rather have direct access to edit the site yourself, that's available too. Just let me know and it's part of your plan.",
+    a: "With Care or Growth, you can send changes directly to me and I’ll update the site. If you'd rather have direct access to edit the site yourself, that's available too. Just let me know and it's part of your plan.",
   },
 ];
 
@@ -140,7 +115,7 @@ const serviceSchema = {
           </li>
         </ul>
 
-        <p class="pricing-note">You bring the details about your business and any photos you want to use. I write the copy and build the site. You review real pages before launch.</p>
+        <p class="pricing-note">I write the copy and build the site. We can use photos you already have, or I can quote photography or video separately. For ongoing updates, see the <a href="#after-launch">Care and Growth plans</a>.</p>
       </aside>
 
       <div class="pricing-form-card">
@@ -183,6 +158,23 @@ const serviceSchema = {
     </div>
   </section>
 
+  <section class="section pricing-faq" id="after-launch" aria-labelledby="after-launch-title">
+    <h2 id="after-launch-title">After launch</h2>
+    <p>Your site and domain are yours. If you’d like me to keep the site up to date, both plans run month to month.</p>
+    <ul class="price-ledger">
+      <li>
+        <span class="ledger-label">Care Plan</span>
+        <span class="ledger-value">$120 a month</span>
+        <span class="ledger-caption">Email or text me whenever you need to change wording, swap a photo, or post an announcement. Text and photo updates are unlimited, with a typical turnaround of 1 to 2 business days. I also handle hosting, SSL, platform costs, maintenance, security updates, and uptime monitoring.</span>
+      </li>
+      <li>
+        <span class="ledger-label">Growth Plan</span>
+        <span class="ledger-value">$350 a month</span>
+        <span class="ledger-caption">Everything in Care, plus one new written page or article each month, keyword research, and on-page optimization. I manage your Google Business Profile posts, photos, hours, and service updates, and monitor reviews. You get a monthly search report and a quarterly call with me.</span>
+      </li>
+    </ul>
+  </section>
+
   <section class="section testimonials">
     <h2 class="rv">What clients say</h2>
     <div class="testimonial-grid stagger">
@@ -203,20 +195,7 @@ const serviceSchema = {
           <summary>{f.q}</summary>
           {Array.isArray(f.a) ? (
             <ul>
-              {f.a.map((item) => (
-                typeof item === "string" ? (
-                  <li>{item}</li>
-                ) : (
-                  <li class="plan-tier">
-                    {item.heading}
-                    <ul>
-                      {item.items.map((sub) => (
-                        <li>{sub}</li>
-                      ))}
-                    </ul>
-                  </li>
-                )
-              ))}
+              {f.a.map((item) => <li>{item}</li>)}
             </ul>
           ) : (
             <p>{f.a}</p>
@@ -406,19 +385,6 @@ const serviceSchema = {
   .faq-item ul { list-style: disc; padding-left: 1.2em; }
   .faq-item li { margin-bottom: 8px; }
   .faq-item li:last-child { margin-bottom: 0; }
-  .faq-item ul ul { margin-top: 8px; padding-bottom: 0; }
-  .faq-item ul ul li { margin-bottom: 6px; }
-
-  /* Care/Growth are comparable tiers, not two more bullets in the list:
-     separate each with a hairline + generous top space so they read as
-     distinct, parallel groups instead of blending into the surrounding list. */
-  .faq-item li.plan-tier {
-    list-style: none;
-    margin-top: 20px;
-    padding-top: 16px;
-    border-top: 1px solid var(--line);
-  }
-
   /* ---- Closer ---- */
   .pricing-closer {
     max-width: 1180px;

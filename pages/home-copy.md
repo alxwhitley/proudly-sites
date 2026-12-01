@@ -17,7 +17,7 @@ Turn reputation-led referrals into confidence by showing clear positioning, real
 
 ## Current hero and links
 
-- Hero: Websites for service businesses that win on reputation and referral. Strategy, copy, design, and a functional build directly from Alex.
+- Hero: Websites for service businesses that win on reputation and referral. Alex writes, designs, and builds the site around the work people already recommend. Photography and video can be quoted separately. After launch, clients can send routine updates to Alex through Care.
 - Link visitors to web design, pricing, work, and contact.
 
 ## Open items
