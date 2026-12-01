@@ -9,7 +9,9 @@
   Props:
     - title:       full <title> text for the route
     - description: meta description for the route
-    - noindex:     when true, emit robots noindex (unlisted utility routes)
+    - noindex:     when true, emit robots noindex (unlisted utility routes).
+                   No canonical is emitted: a self-canonical would tell Google
+                   this URL is the indexable representative and fight noindex.
     - chrome:      when false, skip marketing header/footer (utility routes)
     - bodyClass:   optional class on <body>
 */
@@ -26,6 +28,15 @@ interface Props {
 }
 
 const { title, description, noindex = false, chrome = true, bodyClass } = Astro.props;
+
+const canonicalHref = (() => {
+  if (noindex || !Astro.site) return null;
+  const url = new URL(Astro.url.pathname, Astro.site);
+  if (url.pathname !== "/" && !url.pathname.endsWith("/")) url.pathname += "/";
+  url.search = "";
+  url.hash = "";
+  return url.href;
+})();
 ---
 
 <!doctype html>
@@ -36,6 +47,7 @@ const { title, description, noindex = false, chrome = true, bodyClass } = Astro.
     <meta name="generator" content={Astro.generator} />
     <meta name="description" content={description} />
     {noindex && <meta name="robots" content="noindex, nofollow" />}
+    {canonicalHref && <link rel="canonical" href={canonicalHref} />}
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />

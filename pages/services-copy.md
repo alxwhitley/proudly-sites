@@ -9,6 +9,7 @@ Explain how branding, web design, and search visibility work together to make a 
 - `/services`: editorial overview and links to all service details.
 - `/services/branding`: trust and identity proof.
 - `/services/web-design`: website experience and conversion proof.
+- `/services/website-design-for-remodelers`: remodeler website page. Outcome, proof, and quote are the published Legacy Renovations case study. Not a fourth core service.
 - `/services/ai-and-search-visibility`: search foundations and AI visibility capability.
 
 ## Open items

@@ -53,5 +53,8 @@ const features = item.features.map((feature) => ({
     features={features}
     quote={item.quote}
     next={{ label: next.data.title, href: `/work/${next.data.slug}` }}
+    related={item.slug === "legacy-renovations"
+      ? { href: "/services/website-design-for-remodelers", label: "Website design for remodelers" }
+      : undefined}
   />
 </BaseLayout>

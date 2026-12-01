@@ -8,6 +8,7 @@
 - `/services`: Services index. Frame the three core capabilities.
 - `/services/branding`: Branding service detail.
 - `/services/web-design`: Web design service detail.
+- `/services/website-design-for-remodelers`: Niche page for remodeler websites, sourced from the Legacy Renovations case study. Linked from Services and that case study. Not a fourth core service.
 - `/services/ai-and-search-visibility`: Search and AI visibility service detail.
 - `/work`: Work index generated from published case-study content.
 - `/work/[slug]`: Case detail generated from `src/content/case-studies/<slug>/index.md`.
