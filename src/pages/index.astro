@@ -46,8 +46,8 @@ const projects = [
 ];
 
 const process = [
-  ["We Talk, Founder to Founder", "Tell me about your business and what’s not working. You’ll hear back from me directly, within a day, with honest advice on whether a new site is even the right move."],
-  ["Strategy Before Design", "I map your audience and what your site needs to prove before anything gets built. Your reputation drives the plan, not a template."],
+  ["We Talk, Founder to Founder", "Tell me what’s changing in your business. You’ll hear back from me directly, within a day, with honest advice on whether a new site is even the right move."],
+  ["Strategy Before Design", "We decide who you want to reach and what they need to find, whether that’s an example of your work or directions to your newest location."],
   ["You See Real Pages", "No abstract wireframes. You review the actual site as it comes together, and changes come straight from me."],
   ["Yours at Launch", "The site and domain are yours. With the Care plan, you can email or text me a change to your hours, wording, or photos and I’ll update the site."],
 ];
@@ -60,21 +60,21 @@ const testimonials = [
 ---
 
 <BaseLayout
-  title="Websites for Reputation-Led Businesses | Proudly Sites"
-  description="Custom websites for reputation-led service businesses, designed and built directly by Alex Whitley in Raleigh, North Carolina."
+  title="Web Partner for Growing Businesses | Proudly Sites"
+  description="Work directly with Alex Whitley in Raleigh on branding, copywriting, web design, and strategy for Google and AI search as your business grows."
 >
   <!--
   THESIS: Reproduce the current Proudly Sites homepage as the trusted artifact; refuse a new agency-template interpretation.
   OWN-WORLD: Warm cream and white fields alternate with espresso sections; Fraunces display, Lato utility, terracotta actions, honey-gold detail, flat hairline cards.
-  STORY: A referral-led owner recognizes an outgrown website, sees real work and one accountable founder, understands the process, then makes contact.
+  STORY: A growing business finds a web partner, sees real work and one accountable founder, understands the process, then makes contact.
   FIRST VIEWPORT: Framed pill nav above a centered serif claim, terracotta italic emphasis, concise support, primary action, founder chip, and proof strip.
   FORM: Exact incumbent Framer homepage recreation, approved existing-design canon, seed b88b9f47.
   ROUTE-SPECIFIC: the centered hero, section order, and narrative below are homepage-only; shared chrome (layout, header, footer, buttons, tags, tokens) is extracted to the design system and NOT a global template.
   -->
   <section class="hero">
     <p class="hero-location">Raleigh, North Carolina</p>
-    <h1>Your Business Has <em>Outgrown</em><br />Your Website</h1>
-    <p class="hero-copy">Websites for service businesses that win on reputation and referral. I write, design, and build your site around the work people already recommend you for.</p>
+    <h1>A web partner for your<br /> next stage of <em>growth.</em></h1>
+    <p class="hero-copy">I work with small and midsize businesses adding services, opening locations, or reaching new customers. I lead the branding, copywriting, web design, and strategy for Google and AI search, so you have one person to turn to as your business grows.</p>
     <div class="hero-actions">
       <Button href="/contact">Get in Touch</Button>
       <a class="phone" href="tel:+19196348169">(919) 634-8169</a>
@@ -131,7 +131,7 @@ const testimonials = [
         <h2 class="rv">Hi, I’m Alex. Your project never gets handed off.</h2>
         <p class="about-lead rv">Proudly Sites is a one-person studio in Raleigh. When you work with me, the person on the discovery call is the same person writing your copy, designing your pages, and answering your emails. No account managers, no junior designers, no telephone game.</p>
         <div class="about-points stagger">
-          <div><b>Direct, every step</b><span>One point of contact from first call to launch.</span></div>
+          <div><b>Direct, every step</b><span>Call or email the person who builds your site.</span></div>
           <div><b>A clear timeline</b><span>We agree on a launch window when we set the scope.</span></div>
           <div><b>Clear pricing, agreed upfront</b><span>No surprise invoices, ever.</span></div>
           <div><b>Raleigh-based</b><span>Local, reachable, invested in Triangle businesses.</span></div>
@@ -152,7 +152,7 @@ const testimonials = [
 
   <section class="process-section" id="process">
     <div class="section process-inner">
-      <div class="process-intro rv"><h2>How It Works</h2><span>From our first conversation to your launch day.</span></div>
+      <div class="process-intro rv"><h2>How It Works</h2><span>How we plan your site, build it, and keep it current if you’d like a hand after launch.</span></div>
       <div class="process-grid stagger">
         {process.map((step, index) => <article><b>{index + 1}</b><h3>{step[0]}</h3><p>{step[1]}</p></article>)}
       </div>

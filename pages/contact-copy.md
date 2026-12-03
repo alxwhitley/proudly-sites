@@ -2,7 +2,7 @@
 
 ## Job of this page
 
-Give a qualified prospect a clear, direct way to tell Alex what they need and set expectations for the response.
+Give a qualified prospect a clear, direct way to tell Alex what is changing in their business and where they want his help and set expectations for the response.
 
 ## Sections in order
 
