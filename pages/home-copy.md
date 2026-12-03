@@ -2,7 +2,7 @@
 
 ## Job of this page
 
-Turn reputation-led referrals into confidence by showing clear positioning, real work, a direct founder relationship, and a low-pressure path to contact.
+Introduce Alex as a web partner for growing businesses. Show real work, explain how a project runs and how optional monthly support works, and give owners a clear way to get in touch.
 
 ## Sections in order
 

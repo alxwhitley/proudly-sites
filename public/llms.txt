@@ -1,13 +1,13 @@
 # Proudly Sites
 
-> Proudly Sites is a one-person web design studio in Raleigh, North Carolina, founded by Alex Whitley. It builds custom websites for reputation-led service businesses — strategy, copy, and design handled in-house by the same person from first call to launch. Most projects are priced between $4,000 and $8,000; larger builds start at $10,000. The studio is rated 5.0 on Google. Contact: (919) 634-8169 or alex@proudlysites.com.
+> Proudly Sites is a one-person web design studio in Raleigh, North Carolina, founded by Alex Whitley. Alex works with growing small and midsize businesses on branding, copywriting, web design, and strategy for Google and AI search. After launch, clients can choose monthly Care or Growth for continued support. Most projects are priced between $4,000 and $8,000; larger builds start at $10,000. The studio is rated 5.0 on Google. Contact: (919) 634-8169 or alex@proudlysites.com.
 
 The live site is https://www.proudlysites.com/. Canonical URLs use a trailing slash. There is no blog. Old `/blog/` addresses redirect to the closest current page. Vital Watch appears on the work index and homepage as client proof, but it does not have a case-study page.
 
 ## Pages
 
-- [Home](https://www.proudlysites.com/): Positioning for businesses that win on reputation, featured client work, the four-step process, and a path to contact.
-- [About](https://www.proudlysites.com/about/): Who Alex is, the one-person studio model, and working principles: strategy before design, start-to-finish ownership, and reputation assets rather than lead funnels.
+- [Home](https://www.proudlysites.com/): Web partnership for growing small and midsize businesses, featured client work, the four-step process, and a path to contact.
+- [About](https://www.proudlysites.com/about/): How Alex helps owners decide what their website needs, handles the work personally, and offers support after launch.
 - [Contact](https://www.proudlysites.com/contact/): Project inquiry form and direct contact details. Messages are read by Alex, who aims to reply within a day.
 - [Pricing](https://www.proudlysites.com/pricing/): How custom projects are scoped and priced, what is included, and month-to-month Care ($120) and Growth ($350) plans.
 
