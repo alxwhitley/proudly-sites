@@ -36,7 +36,7 @@ const faqs = [
   },
   {
     q: "What do you need from me?",
-    a: "Tell me which services matter most and what clients ask before they call. Share any photos or brand materials you want me to use. I write the copy, design the site, and build it. You review the actual pages, flag anything that feels off, and approve them before launch.",
+    a: "Tell me which services matter most and what clients ask before they call. Share any photos or brand materials you already have. If you’d like me to photograph your work or make a video, I’ll quote that separately. I write the copy, design the site, and build it. You review the actual pages, flag anything that feels off, and approve them before launch.",
   },
   {
     q: "Do you charge by the hour?",
@@ -47,37 +47,12 @@ const faqs = [
     a: "We agree on a launch window when we set the scope. The number of pages, any booking tools, and the time you need to review the site all shape that date.",
   },
   {
-    q: "What does ongoing maintenance cost?",
-    a: [
-      "Two plans, both month to month.",
-      {
-        heading: "Care Plan, $120 a month:",
-        items: [
-          "Hosting, SSL, and platform costs, fully handled",
-          "Unlimited text and photo updates: swap copy, update photos, change rates or dates, add an announcement, whenever you need",
-          "Ongoing maintenance, security updates, and uptime monitoring",
-          "Direct support by email or text, typical turnaround 1 to 2 business days",
-        ],
-      },
-      {
-        heading: "Growth Plan, $350 a month. Everything in Care, plus:",
-        items: [
-          "Monthly search performance reporting, and a quarterly call to review what's working and set next quarter's priorities",
-          "Ongoing keyword research as your services and seasons change",
-          "On-page optimization for new and existing pages",
-          "Google Business Profile management: posts, photos, review monitoring, hours and service updates",
-          "One new written page or article added to your site every month",
-        ],
-      },
-    ],
-  },
-  {
-    q: "Do I need a contract?",
-    a: "No. Care and Growth are both month to month. Cancel any time with 30 days' notice, and your site and domain stay yours. Your rates hold for your first 12 months.",
+    q: "How long do Care and Growth run?",
+    a: "Care and Growth are both month to month. Cancel any time with 30 days' notice, and your site and domain stay yours. Your rates hold for your first 12 months.",
   },
   {
     q: "Will I be able to edit the site myself?",
-    a: "By default, updates are handled for you. You send changes, they get made. If you'd rather have direct access to edit the site yourself, that's available too. Just let me know and it's part of your plan.",
+    a: "With Care or Growth, you can send changes directly to me and I’ll update the site. If you'd rather have direct access to edit the site yourself, that's available too. Just let me know and it's part of your plan.",
   },
 ];
 
@@ -140,7 +115,7 @@ const serviceSchema = {
           </li>
         </ul>
 
-        <p class="pricing-note">You bring the details about your business and any photos you want to use. I write the copy and build the site. You review real pages before launch.</p>
+        <p class="pricing-note">I write the copy and build the site. We can use photos you already have, or I can quote photography or video separately. For ongoing updates, see the <a href="#after-launch">Care and Growth plans</a>.</p>
       </aside>
 
       <div class="pricing-form-card">
@@ -183,6 +158,33 @@ const serviceSchema = {
     </div>
   </section>
 
+  <section class="section after-launch" id="after-launch" aria-labelledby="after-launch-title">
+    <h2 id="after-launch-title">After launch</h2>
+    <p>Your site and domain are yours. If you’d like me to keep the site up to date, both plans run month to month.</p>
+    <div class="plan-grid">
+      <article class="plan-card">
+        <h3>Care Plan</h3>
+        <p class="plan-price">$120 <span>a month</span></p>
+        <p>Email or text me when your hours change, you have new photos, or you want to post an announcement.</p>
+        <ul>
+          <li>Unlimited text and photo updates, typically within 1 to 2 business days</li>
+          <li>Hosting, SSL, and platform costs included</li>
+          <li>Maintenance, security updates, and uptime monitoring</li>
+        </ul>
+      </article>
+      <article class="plan-card">
+        <h3>Growth Plan</h3>
+        <p class="plan-price">$350 <span>a month</span></p>
+        <p>Everything in Care, plus ongoing work on your search presence.</p>
+        <ul>
+          <li>One new page or article a month, keyword research, and on-page optimization</li>
+          <li>Google Business Profile posts, photos, hours, service updates, and review monitoring</li>
+          <li>A monthly search report and a quarterly call with me</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
   <section class="section testimonials">
     <h2 class="rv">What clients say</h2>
     <div class="testimonial-grid stagger">
@@ -203,20 +205,7 @@ const serviceSchema = {
           <summary>{f.q}</summary>
           {Array.isArray(f.a) ? (
             <ul>
-              {f.a.map((item) => (
-                typeof item === "string" ? (
-                  <li>{item}</li>
-                ) : (
-                  <li class="plan-tier">
-                    {item.heading}
-                    <ul>
-                      {item.items.map((sub) => (
-                        <li>{sub}</li>
-                      ))}
-                    </ul>
-                  </li>
-                )
-              ))}
+              {f.a.map((item) => <li>{item}</li>)}
             </ul>
           ) : (
             <p>{f.a}</p>
@@ -354,12 +343,47 @@ const serviceSchema = {
     color: #6d635c;
   }
 
+  .section.after-launch {
+    max-width: 1180px;
+    padding-block: 0 clamp(64px, 8vw, 100px);
+  }
+  .plan-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+    gap: 20px;
+    margin-top: 28px;
+  }
+  .plan-card {
+    padding: clamp(24px, 3vw, 40px);
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+  }
+  .plan-card h3 { margin: 0; font: 700 20px/1.3 "Lato", sans-serif; }
+  .plan-card .plan-price {
+    margin: 12px 0 20px;
+    font: 500 clamp(36px, 4vw, 52px)/1.1 "Fraunces", Georgia, serif;
+    color: var(--espresso);
+  }
+  .plan-price span { font: 400 16px/1.4 "Lato", sans-serif; color: var(--muted); }
+  .plan-card p, .plan-card ul { margin: 0; line-height: 1.55; }
+  .plan-card ul {
+    margin-top: 20px;
+    border-top: 1px solid var(--line);
+    padding: 16px 0 0 1.2em;
+    list-style: disc;
+  }
+  .plan-card li + li { margin-top: 8px; }
+
   /* ---- FAQ: reuses the site's existing <details>/<summary> disclosure pattern. ---- */
   .section.pricing-faq {
     padding-top: 0;
     padding-bottom: 100px;
     max-width: 760px;
   }
+  .after-launch h2,
   .pricing-faq h2 {
     font-family: "Fraunces", Georgia, serif;
     font-weight: 500;
@@ -406,19 +430,6 @@ const serviceSchema = {
   .faq-item ul { list-style: disc; padding-left: 1.2em; }
   .faq-item li { margin-bottom: 8px; }
   .faq-item li:last-child { margin-bottom: 0; }
-  .faq-item ul ul { margin-top: 8px; padding-bottom: 0; }
-  .faq-item ul ul li { margin-bottom: 6px; }
-
-  /* Care/Growth are comparable tiers, not two more bullets in the list:
-     separate each with a hairline + generous top space so they read as
-     distinct, parallel groups instead of blending into the surrounding list. */
-  .faq-item li.plan-tier {
-    list-style: none;
-    margin-top: 20px;
-    padding-top: 16px;
-    border-top: 1px solid var(--line);
-  }
-
   /* ---- Closer ---- */
   .pricing-closer {
     max-width: 1180px;

@@ -123,6 +123,10 @@ Handoff from the 2026-08-06 overnight Services + Work run (branch `overnight/ser
 
 ## Recent
 
+### Tuesday Dec 1, 2026 · Care and production copy
+
+- Prepared Home, Pricing, and Search for review on `codex/care-and-production`. Pricing now shows ongoing plans outside the FAQ. Phone and desktop checks, build, and nine tests passed.
+
 ### Tuesday Dec 1, 2026 · Portfolio and pricing review
 
 - Prepared portfolio imagery, pricing and client responsibilities, and search-service copy on `codex/proof-and-pricing` for review. The build, nine existing tests, and desktop and mobile checks passed.
