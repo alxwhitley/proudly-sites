@@ -123,6 +123,10 @@ Handoff from the 2026-08-06 overnight Services + Work run (branch `overnight/ser
 
 ## Recent
 
+### Thursday Dec 3, 2026 · 10:57 AM · Code
+- **Did:** Updated the opening and eight supporting pages for the growth-focused web partnership. The build, all nine tests, and desktop and mobile preview checks passed.
+- **Decided:** Keep prices and monthly support terms intact. [PR #77](https://github.com/alxwhitley/proudly-sites/pull/77) is ready for review before release.
+
 ### Tuesday Dec 1, 2026 · Care and production copy
 
 - Prepared Home, Pricing, and Search for review on `codex/care-and-production`. Pricing now shows ongoing plans outside the FAQ. Phone and desktop checks, build, and nine tests passed.

@@ -2,11 +2,11 @@
 
 ## Job of this page
 
-Turn reputation-led referrals into confidence by showing clear positioning, real work, a direct founder relationship, and a low-pressure path to contact.
+Introduce Alex as a web partner for growing businesses. Show real work, explain how a project runs and how optional monthly support works, and give owners a clear way to get in touch.
 
 ## Sections in order
 
-1. Hero: Your Business Has Outgrown Your Website.
+1. Hero: A web partner for your next stage of growth.
 2. Client proof strip.
 3. Featured work: Their Craft, Presented Well.
 4. Founder introduction.
@@ -17,7 +17,7 @@ Turn reputation-led referrals into confidence by showing clear positioning, real
 
 ## Current hero and links
 
-- Hero: Websites for service businesses that win on reputation and referral. Alex writes, designs, and builds the site around the work people already recommend. Photography and video can be quoted separately. After launch, clients can send routine updates to Alex through Care.
+- Hero: I work with small and midsize businesses adding services, opening locations, or reaching new customers. I lead the branding, copywriting, web design, and strategy for Google and AI search, so you have one person to turn to as your business grows.
 - Link visitors to web design, pricing, work, and contact.
 
 ## Open items

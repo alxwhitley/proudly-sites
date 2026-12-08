@@ -7,9 +7,9 @@ Make the one-person studio model feel like an advantage by showing direct accoun
 ## Sections in order
 
 1. Founder hero.
-2. Story and direct-working-model explanation.
+2. What changes in a growing business and how Alex decides which pages need attention.
 3. One-person model thesis.
-4. Working principles.
+4. Working principles, direct feedback, and optional monthly support.
 5. Client testimonials.
 6. Closing contact call to action.
 
