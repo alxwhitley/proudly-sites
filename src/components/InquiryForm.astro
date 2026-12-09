@@ -36,6 +36,11 @@ const SuccessHeading = headingLevel;
 
     <slot />
 
+    <!-- Cloudflare Turnstile: Web3Forms rejects submissions without a valid
+         token (captcha provider set to Turnstile in the Web3Forms dashboard).
+         Managed mode, so most visitors never see a challenge. -->
+    <div class="cf-turnstile" data-sitekey="0x4AAAAAAGn0xam1vdVRjckk" data-theme={theme} data-size="flexible"></div>
+
     <p class="form-error" role="alert" hidden>
       Something went wrong sending that. Email me directly at
       <a href="mailto:alex@proudlysites.com">alex@proudlysites.com</a> and I&rsquo;ll get right back to you.
@@ -99,13 +104,14 @@ const SuccessHeading = headingLevel;
   :global(.inquiry-form-shell .field select:focus),
   :global(.inquiry-form-shell .field textarea:focus) {
     outline: none;
-    border-color: var(--terracotta);
-    box-shadow: 0 0 0 3px color-mix(in srgb, var(--terracotta) 18%, transparent);
+    border-color: var(--espresso);
   }
 
   /* Honeypot, error, submit, note, and success markup are all authored in
      this component's own template, so ordinary scoped selectors reach them. */
   .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+
+  .cf-turnstile { margin: 4px 0 18px; min-height: 65px; }
 
   .form-error {
     font-size: 14px;
@@ -177,6 +183,8 @@ const SuccessHeading = headingLevel;
   }
 </style>
 
+<script is:inline src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+
 <script>
   const shells = document.querySelectorAll<HTMLElement>(".inquiry-form-shell");
 
@@ -209,6 +217,10 @@ const SuccessHeading = headingLevel;
         }
       } catch (err) {
         errorEl.hidden = false;
+        // Turnstile tokens are single-use; get a fresh one for the retry.
+        const widget = form.querySelector<HTMLElement>(".cf-turnstile");
+        const ts = (window as unknown as { turnstile?: { reset: (el: HTMLElement) => void } }).turnstile;
+        if (widget && ts) ts.reset(widget);
         if (btn) { btn.disabled = false; btn.textContent = label; }
       }
     });
