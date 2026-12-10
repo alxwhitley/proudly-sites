@@ -48,6 +48,7 @@ Fast path never relaxes the hard safety rules, preservation of unrelated work, r
 - `src/content/blog/<slug>/index.md` — canonical blog content and metadata
 - `src/assets/<content-type>/<slug>/` — route-owned shippable media
 - `content-inbox/` — unprocessed material; read its README before promoting anything
+- **SEO:** read `./seo.md` (this site's strategy, targets and log), then `~/websites/_system/seo/README.md` for the shared SEO system. Never write to `_system/` from this folder.
 
 ## Content routing
 
@@ -59,6 +60,7 @@ Fast path never relaxes the hard safety rules, preservation of unrelated work, r
 | Edit a fixed page | Matching `pages/*-copy.md` | Matching `src/pages/` route | Blog and case collections |
 | Change shared design | `DESIGN.md` | `src/styles/global.css`, shared components | Content inbox |
 | Find missing content or media | `plan.md`, `assets.md` | Matching canonical content folder and inbox | Design critique history |
+| SEO (titles, meta, keyword pages, Search Console findings) | `./seo.md` | `~/websites/_system/seo/README.md` | Unrelated routes |
 
 ## Open / blocked
 

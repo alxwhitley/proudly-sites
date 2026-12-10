@@ -1,5 +1,7 @@
 ## Now
 
+**SEO:** The audit and 90-day editorial plan are in `seo.md`.
+
 **Current Priority:** Site is live with the growth positioning (PR #77) and form spam protection (PR #78). Work the Follow-up Backlog in order.
 
 **Next Action:** Follow-up Backlog item 2: correct the Legacy Renovations proof imagery. Then item 3, the remaining Strictly Clean product placeholders.
@@ -106,6 +108,10 @@ Handoff from the 2026-08-06 overnight Services + Work run (branch `overnight/ser
 **Build-gate failures / reverted pages:** none. Every page passed `npm run build`; nothing was reverted.
 
 ## Recent
+
+### [Thursday Dec 10, 2026 · 01:22 PM ET] · Code
+- **Did:** Recorded the December 3 live audit, keyword research, and 90-day content plan in `seo.md`.
+- **Decided:** Test kitchen and bath remodeling first, using Legacy Renovations for firsthand examples.
 
 - 2026-12-11 — Alex approved publishing the reviewed homepage, including the Q1 booking tag, ten-client grid, comparison, and first-look inbox form. Release build and all nine repository tests passed.
 

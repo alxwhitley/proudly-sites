@@ -20,6 +20,7 @@ That file is the Astro lane workflow (Impeccable command spine). This folder is 
 - `src/content/blog/<slug>/index.md` — canonical blog content and metadata
 - `src/assets/<content-type>/<slug>/` — route-owned shippable media
 - `content-inbox/` — unprocessed material; read its README before promoting anything
+- **SEO:** read `./seo.md` (this site's strategy, targets and log), then `~/websites/_system/seo/README.md` for the shared SEO system. Never write to `_system/` from this folder.
 
 ## Open / blocked
 
