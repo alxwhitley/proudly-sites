@@ -84,7 +84,7 @@ const canonicalHref = (() => {
     </main>
     {chrome && <Footer />}
 
-    <dialog id="live-site-modal" class="live-site-modal">
+    <dialog aria-label="Project preview" id="live-site-modal" class="live-site-modal">
       <button type="button" class="live-site-modal-close" aria-label="Close preview">×</button>
       <iframe id="live-site-modal-frame" title="Live site preview" loading="lazy"></iframe>
     </dialog>
@@ -100,6 +100,9 @@ const canonicalHref = (() => {
             const url = trigger.dataset.liveUrl;
             if (!url) return;
             event.preventDefault();
+            const title = trigger.dataset.previewTitle || "Live site preview";
+            liveModal.setAttribute("aria-label", title);
+            liveFrame.title = title;
             liveFrame.src = url;
             liveModal.showModal();
           });

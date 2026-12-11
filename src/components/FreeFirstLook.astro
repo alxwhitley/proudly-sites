@@ -1,0 +1,108 @@
+---
+import InquiryForm from "./InquiryForm.astro";
+---
+
+<section id="first-look" aria-labelledby="look-title">
+  <div class="look-inner">
+    <div class="look-intro">
+      <p class="look-kicker">A free first look</p>
+      <h2 id="look-title">Want a second opinion on your website?</h2>
+      <p class="look-lead">Send me your website link. I’ll email you my first impressions, what’s working, and what I’d improve first.</p>
+      <button class="look-action" type="button" id="look-open" aria-expanded="false" aria-controls="look-request">Take a look at my site <span aria-hidden="true">→</span></button>
+    </div>
+    <div class="look-panel">
+      <div id="look-example">
+        <h3>What you might hear back</h3>
+        <blockquote>“Your project photos gave me a good sense of your work. I had to open the contact page to see which towns you serve. I’d put that detail beside ‘Request a quote’ on the homepage.”</blockquote>
+        <div class="look-signature"><img src="/images/alex-whitley.jpeg" alt="" width="38" height="38"><span>Alex Whitley</span></div>
+      </div>
+      <div id="look-request" hidden>
+        <InquiryForm subject="Free first look request" fromName="Proudly Sites website" submitLabel="Request my first look" headingLevel="h3">
+          <h3 tabindex="-1" id="look-form-title">Send me your site.</h3>
+          <label for="look-url">Your website</label>
+          <input id="look-url" name="Website" type="text" inputmode="url" autocomplete="url" placeholder="yourbusiness.com" required>
+          <label for="look-email">Your email</label>
+          <input id="look-email" name="email" type="email" autocomplete="email" placeholder="you@yourbusiness.com" required>
+          <button slot="after-submit" type="button" class="look-back">Back</button>
+          <div slot="success" id="look-done">
+            <h3>Thanks for sharing your site.</h3>
+            <p>I’ll take a look and email you my first impressions and suggestions.</p>
+            <div class="look-signature"><img src="/images/alex-whitley.jpeg" alt="" width="38" height="38"><span>Alex Whitley</span></div>
+            <button type="button" class="look-back">Back to offer</button>
+          </div>
+        </InquiryForm>
+      </div>
+    </div>
+  </div>
+</section>
+<style>
+#first-look{background:var(--cream,#f5f3ef);color:var(--espresso,#1a0f0a);padding:clamp(42px,5vw,74px) clamp(20px,5vw,72px);scroll-margin-top:12px}
+#first-look [hidden]{display:none!important}
+.look-inner{max-width:1176px;margin:auto;background:#ede8e0;border:1px solid #d9cfc3;border-radius:16px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(30px,6vw,92px);padding:clamp(30px,4.4vw,64px)}
+.look-intro .look-kicker{font:700 14px/1.4 Lato,sans-serif;margin:0 0 14px;color:#695341}
+#first-look h2{font:500 clamp(38px,4.1vw,61px)/1.02 Fraunces,Georgia,serif;letter-spacing:-.05em;text-wrap:balance;margin:0 0 18px}
+.look-lead{font:400 17px/1.55 Lato,sans-serif;color:#4e433b;max-width:46ch;margin:0}
+.look-action{background:var(--terracotta,#cc4613);border:1.5px solid #1a0f0a;border-radius:7px;box-shadow:3px 3px 0 #1a0f0a;padding:12px 17px;font:700 15px/1.4 Lato,sans-serif;color:white;cursor:pointer}
+.look-action:hover{transform:translate(1px,1px);box-shadow:2px 2px 0 #1a0f0a}
+#look-open{margin-top:24px}
+#look-open span{margin-left:7px}
+.look-panel{border-left:1px solid #d1c4b6;padding-left:clamp(24px,3vw,48px);min-width:0}
+#first-look h3{font:500 26px/1.12 Fraunces,Georgia,serif;letter-spacing:-.035em;margin:0 0 17px}
+#look-example h3{font:700 14px/1.4 Lato,sans-serif;letter-spacing:0}
+#look-example blockquote{font:400 clamp(21px,1.75vw,26px)/1.37 Fraunces,Georgia,serif;letter-spacing:-.027em;margin:0}
+.look-signature{display:flex;align-items:center;gap:12px;margin-top:20px}
+.look-signature img{width:38px;height:38px;object-fit:cover;object-position:56% 43%;border-radius:50%}
+.look-signature span{font:700 14px/1.4 Lato,sans-serif}
+#look-request label{display:block;font:700 14px/1.4 Lato,sans-serif;margin:13px 0 5px}
+#look-url,#look-email{display:block;width:100%;min-height:42px;background:#fff;border:1px solid #b5a697;border-radius:6px;padding:9px 12px;font:400 16px/1.4 Lato,sans-serif;color:#1a0f0a}
+.look-back{font:400 14px Lato,sans-serif;text-decoration:underline;text-underline-offset:3px;cursor:pointer;background:none;border:0;padding:10px;color:#4e433b}
+#look-request .look-back{margin-top:8px}
+#look-request :global(.form-success){text-align:left;padding:0}
+#look-request :global(.form-success p){margin-left:0}
+#look-done p{margin:0;font:400 17px/1.5 Lato,sans-serif}
+#first-look :is(button,input):focus-visible{outline:2px solid #1a0f0a;outline-offset:3px}
+@media(max-width:760px){#first-look{padding:32px 16px}.look-inner{grid-template-columns:1fr;padding:24px;gap:26px}.look-panel{border-left:0;padding:22px 0 0;border-top:1px solid #d1c4b6}.look-lead{font-size:16px}.look-intro .look-kicker{margin-bottom:10px}}
+</style>
+<script>
+  const section = document.querySelector<HTMLElement>("#first-look")!;
+  const openButton = section.querySelector<HTMLButtonElement>("#look-open")!;
+  const example = section.querySelector<HTMLElement>("#look-example")!;
+  const request = section.querySelector<HTMLElement>("#look-request")!;
+  const form = request.querySelector<HTMLFormElement>("form")!;
+  const website = form.querySelector<HTMLInputElement>("#look-url")!;
+
+  function showRequest(visible: boolean) {
+    example.hidden = visible;
+    openButton.hidden = visible;
+    request.hidden = !visible;
+    openButton.setAttribute("aria-expanded", String(visible));
+    const focusTarget = visible ? request.querySelector<HTMLElement>("#look-form-title") : openButton;
+    focusTarget?.focus();
+  }
+
+  openButton.addEventListener("click", () => showRequest(true));
+  for (const button of request.querySelectorAll(".look-back")) {
+    button.addEventListener("click", () => {
+      if (button.closest("#look-done")) form.reset();
+      showRequest(false);
+    });
+  }
+
+  website.addEventListener("input", () => website.setCustomValidity(""));
+  // Validate and normalize before the shared handler serializes the form.
+  form.addEventListener("submit", event => {
+    const value = website.value.trim();
+    try {
+      const address = new URL(/^https?:\/\//i.test(value) ? value : "https://" + value);
+      if (!address.hostname.includes(".") || /\s/.test(value) || address.username || address.password) {
+        throw new Error();
+      }
+      website.value = address.href;
+    } catch {
+      event.preventDefault();
+      event.stopImmediatePropagation();
+      website.setCustomValidity("Enter a website address, such as yourbusiness.com.");
+      website.reportValidity();
+    }
+  }, { capture: true });
+</script>

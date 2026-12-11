@@ -107,6 +107,24 @@ Handoff from the 2026-08-06 overnight Services + Work run (branch `overnight/ser
 
 ## Recent
 
+- 2026-12-11 — Alex approved publishing the reviewed homepage, including the Q1 booking tag, ten-client grid, comparison, and first-look inbox form. Release build and all nine repository tests passed.
+
+- 2026-12-11 — Connected the first-look form to the existing Web3Forms inbox route and Turnstile. Website URLs are sent in full, the owner’s email sets Reply-To, and confirmation follows provider acceptance. Verified desktop and phone payloads, rejection/retry, success, and contact defaults with an intercepted provider. Production-domain submission and inbox receipt await release approval.
+
+- 2026-12-11 — Added the approved free first look after How I compare. The local form previews the confirmation with website and email only. Verified placement, validation, back navigation, and no outbound submission at desktop and phone widths. Email delivery is not connected.
+
+- 2026-12-11 — Added the approved How I compare section between featured projects and the founder introduction. Verified copy against the mockup, desktop layout, and pinned questions with horizontal scrolling at 390px and 320px. Local homepage preview.
+
+- 2026-12-11 — Jubala, Timberlake, Bar Marigold, CLF Church, and First Flight Archery now show static Coming soon labels. Verified all five draft URLs are absent from the rendered homepage, static tiles do not open dialogs, and published case links still work. Local preview.
+
+- 2026-12-11 — Refined the client grid hover and focus to a sand surface, clay hairline, and 16px corners. Verified desktop hover, keyboard activation and mobile tap in the local preview.
+
+- 2026-12-11 — Reduced the homepage grid to ten clients at Alex’s request. Bar Marigold now pairs its original menu flower and outlined lettering in a black horizontal lockup. Verified the roster and popup on desktop and phone. Local preview only.
+
+- 2026-12-11 — Added the interactive 13-client homepage section to the booking-tag preview. Verified each linked project inside the dialog, keyboard dismissal and focus return, desktop hover, and mobile tap. Eight links are project previews. Guy Mackey / YWBD, Glenn Middleton, and David Ventures have no confirmed showcase destination. Local only pending release approval.
+
+- 2026-12-11 — Q1 2027 booking tag replaces the homepage location eyebrow and “Start a project” CTAs added. Local build and 1440px/390px browser checks passed. Awaiting release decision.
+
 ### [Wednesday Dec 9, 2026 · 11:10 AM] - Code
 - **Did:** Stopped form spam: Turnstile added to the shared inquiry form, Web3Forms locked to proudlysites.com with Turnstile on, and the colored focus glow swapped for a darker border ([PR #78](https://github.com/alxwhitley/proudly-sites/pull/78), live). A live test send was accepted and a direct bot-style post was rejected.
 - **Decided:** Use Web3Forms Pro Turnstile plus domain restriction instead of a custom server endpoint; Spam Protection Level stays Basic for now.

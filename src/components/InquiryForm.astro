@@ -47,15 +47,19 @@ const SuccessHeading = headingLevel;
     </p>
 
     <button type="submit" class="primary-button form-submit">{submitLabel}</button>
-    <p class="form-note">You&rsquo;ll hear back from me personally.</p>
+    <slot name="after-submit">
+      <p class="form-note">You&rsquo;ll hear back from me personally.</p>
+    </slot>
   </form>
 
   <div class="form-success" role="status" tabindex="-1" hidden>
-    <span class="success-mark" aria-hidden="true">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
-    </span>
-    <SuccessHeading>Message sent</SuccessHeading>
-    <p>Thanks, it&rsquo;s on its way. You&rsquo;ll hear back from me personally.</p>
+    <slot name="success">
+      <span class="success-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
+      </span>
+      <SuccessHeading>Message sent</SuccessHeading>
+      <p>Thanks, it&rsquo;s on its way. You&rsquo;ll hear back from me personally.</p>
+    </slot>
   </div>
 </div>
 
@@ -194,9 +198,23 @@ const SuccessHeading = headingLevel;
     const errorEl = shell.querySelector<HTMLElement>(".form-error");
     if (!form || !success || !errorEl) return;
 
+    function resetChallenge() {
+      const widget = form?.querySelector<HTMLElement>(".cf-turnstile");
+      const ts = (window as unknown as { turnstile?: { reset: (el: HTMLElement) => void } }).turnstile;
+      if (widget && ts) ts.reset(widget);
+    }
+
+    form.addEventListener("reset", () => {
+      success.hidden = true;
+      errorEl.hidden = true;
+      form.hidden = false;
+      resetChallenge();
+    });
+
     form.addEventListener("submit", async (event) => {
       event.preventDefault();
       const btn = form.querySelector<HTMLButtonElement>('button[type="submit"]');
+      if (btn?.disabled) return;
       const label = btn ? btn.textContent : "";
       if (btn) { btn.disabled = true; btn.textContent = "Sending…"; }
       errorEl.hidden = true;
@@ -218,9 +236,8 @@ const SuccessHeading = headingLevel;
       } catch (err) {
         errorEl.hidden = false;
         // Turnstile tokens are single-use; get a fresh one for the retry.
-        const widget = form.querySelector<HTMLElement>(".cf-turnstile");
-        const ts = (window as unknown as { turnstile?: { reset: (el: HTMLElement) => void } }).turnstile;
-        if (widget && ts) ts.reset(widget);
+        resetChallenge();
+      } finally {
         if (btn) { btn.disabled = false; btn.textContent = label; }
       }
     });
