@@ -12,7 +12,6 @@ interface Props {
   fromName: string;
   submitLabel?: string;
   theme?: "light" | "dark";
-  headingLevel?: "h2" | "h3";
 }
 
 const {
@@ -20,10 +19,8 @@ const {
   fromName,
   submitLabel = "Send message",
   theme = "light",
-  headingLevel = "h2",
 } = Astro.props;
 
-const SuccessHeading = headingLevel;
 ---
 
 <div class="inquiry-form-shell" data-theme={theme}>
@@ -57,7 +54,7 @@ const SuccessHeading = headingLevel;
       <span class="success-mark" aria-hidden="true">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
       </span>
-      <SuccessHeading>Message sent</SuccessHeading>
+      <p class="success-title">Message sent</p>
       <p>Thanks, it&rsquo;s on its way. You&rsquo;ll hear back from me personally.</p>
     </slot>
   </div>
@@ -156,12 +153,13 @@ const SuccessHeading = headingLevel;
     margin-bottom: 18px;
   }
   .success-mark svg { width: 26px; height: 26px; }
-  .form-success h2,
-  .form-success h3 {
+  .form-success .success-title {
     font-family: "Fraunces", Georgia, serif;
     font-weight: 500;
     font-size: 24px;
+    line-height: 1.3;
     letter-spacing: -0.02em;
+    color: var(--espresso);
     margin: 0 0 10px;
   }
   .form-success p { font-size: 16px; line-height: 1.6; color: var(--muted); margin: 0; max-width: 340px; margin-inline: auto; }
@@ -178,8 +176,7 @@ const SuccessHeading = headingLevel;
   .inquiry-form-shell[data-theme="dark"] .form-error a { color: #fff; }
   .inquiry-form-shell[data-theme="dark"] .form-note { color: rgba(255, 255, 255, 0.6); }
   .inquiry-form-shell[data-theme="dark"] .success-mark { background: rgba(255, 255, 255, 0.1); color: #fff; }
-  .inquiry-form-shell[data-theme="dark"] .form-success h2,
-  .inquiry-form-shell[data-theme="dark"] .form-success h3 { color: #fff; }
+  .inquiry-form-shell[data-theme="dark"] .form-success .success-title { color: #fff; }
   .inquiry-form-shell[data-theme="dark"] .form-success p { color: rgba(255, 255, 255, 0.72); }
 
   @media (max-width: 800px) {

@@ -1,0 +1,80 @@
+---
+/*
+  Guides index (/guides/). Editorial index in the /services/ hairline-row grammar:
+  a Fraunces thesis, then one full-width row per guide (title, summary, last-updated
+  date, arrow). No thumbnails, no cards. Content lives in src/content/guides/<slug>/index.md.
+*/
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { getCollection } from "astro:content";
+
+const guides = (await getCollection("guides", ({ data }) => data.status === "published"))
+  .sort((a, b) => b.data.updatedDate.getTime() - a.data.updatedDate.getTime());
+
+const fmt = (d: Date) => d.toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });
+---
+
+<BaseLayout
+  title="Website Strategy Guides for Business Owners | Proudly"
+  description="Plain-English guides for established Raleigh and Triangle businesses on what a custom website costs, when to leave WordPress, and what happens after launch."
+>
+  <section class="section guides-hero">
+    <h1>Practical Website Guides for Established Businesses</h1>
+    <p class="lead">What a custom website costs in Raleigh, how to tell when a template has run its course, and what to expect after launch. Written from real builds, with dates so you know how current each one is.</p>
+  </section>
+
+  <section class="section guides-list-wrap">
+    <ul class="guides-list">
+      {guides.map(({ data }) => (
+        <li>
+          <a class="guide-row" href={`/guides/${data.slug}/`}>
+            <span class="guide-main">
+              <span class="guide-title">{data.title}</span>
+              <span class="guide-summary">{data.summary}</span>
+              <span class="guide-date">Last updated <time datetime={data.updatedDate.toISOString().slice(0, 10)}>{fmt(data.updatedDate)}</time></span>
+            </span>
+            <span class="guide-arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="closing-cta">
+    <h2>Questions About Your Own Site?</h2>
+    <p>Send a message about your business. You&rsquo;ll hear back from me, not a sales team, within a day, with honest advice on whether a new site is even the right move.</p>
+    <a class="primary-button" href="/contact/">Start a project</a>
+    <small>See <a href="/pricing/">pricing</a> or the <a href="/services/">services</a>.</small>
+  </section>
+</BaseLayout>
+
+<style>
+  .section.guides-hero { padding-top: clamp(64px, 8vw, 120px); padding-bottom: clamp(28px, 3.5vw, 48px); }
+  .guides-hero h1 { font-family: "Fraunces", Georgia, serif; font-weight: 500; font-size: clamp(32px, 5vw, 56px); line-height: 1.05; letter-spacing: -0.03em; text-wrap: balance; margin: 0 0 24px; max-width: 20ch; }
+  .guides-hero .lead { font-size: 20px; line-height: 1.6; letter-spacing: -0.02em; color: var(--muted); margin: 0; max-width: 40rem; }
+
+  .section.guides-list-wrap { padding-top: clamp(24px, 3vw, 40px); padding-bottom: clamp(72px, 9vw, 140px); }
+  .guides-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+  .guides-list li { border-bottom: 1px solid var(--line); }
+  .guide-row { display: flex; align-items: center; justify-content: space-between; gap: 32px; padding: 36px 0; color: var(--espresso); }
+  .guide-main { display: flex; flex-direction: column; gap: 10px; max-width: 46rem; }
+  .guide-title { font-family: "Fraunces", Georgia, serif; font-weight: 500; font-size: clamp(24px, 2.8vw, 34px); line-height: 1.2; letter-spacing: -0.02em; }
+  .guide-summary { color: var(--muted); font-size: 17px; line-height: 1.55; }
+  .guide-date { color: #6d635c; font-size: 13px; letter-spacing: 0.02em; }
+  .guide-arrow { color: var(--terracotta); font-size: 24px; flex: none; }
+  @media (prefers-reduced-motion: no-preference) {
+    .guide-arrow { transition: transform 0.2s ease; }
+    .guide-row:hover .guide-arrow, .guide-row:focus-visible .guide-arrow { transform: translateX(4px); }
+  }
+
+  .closing-cta { min-height: 520px; background: var(--espresso); color: #fff; text-align: center; padding: 125px 24px 115px; }
+  .closing-cta h2 { font: 500 clamp(32px, 3.4vw, 40px)/1.15 "Fraunces", serif; letter-spacing: -0.035em; margin-bottom: 22px; }
+  .closing-cta p { max-width: 610px; margin: 0 auto 30px; color: rgba(255, 255, 255, 0.72); line-height: 1.6; font-size: 20px; }
+  .closing-cta > small { display: block; color: rgba(255, 255, 255, 0.6); margin-top: 22px; font-size: 14px; }
+  .closing-cta > small a { text-decoration: underline; }
+  @media (max-width: 800px) {
+    .guides-hero .lead { font-size: 16px; }
+    .guide-row { padding: 28px 0; gap: 16px; }
+    .closing-cta { min-height: 470px; padding: 100px 22px; }
+    .closing-cta p { font-size: 16px; }
+  }
+</style>

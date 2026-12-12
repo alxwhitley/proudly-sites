@@ -40,20 +40,21 @@ const crumbNames: Record<string, string> = {
   work: "Work",
   about: "About",
   contact: "Contact",
+  guides: "Guides",
 };
 
 const titleCase = (slug: string) => slug.split("-").map((w) => w.charAt(0).toUpperCase() + w.slice(1)).join(" ");
 
 /** BreadcrumbList derived from the route path. Home returns null. */
-export function breadcrumbList(pathname: string) {
+export function breadcrumbList(pathname: string, lastName?: string) {
   const parts = pathname.split("/").filter(Boolean);
   if (parts.length === 0) return null;
   const items = [{ name: "Home", url: "https://www.proudlysites.com/" }];
   let path = "";
-  for (const part of parts) {
+  parts.forEach((part, index) => {
     path += `/${part}`;
-    items.push({ name: crumbNames[part] ?? titleCase(part), url: `https://www.proudlysites.com${path}/` });
-  }
+    items.push({ name: (index === parts.length - 1 && lastName) || crumbNames[part] || titleCase(part), url: `https://www.proudlysites.com${path}/` });
+  });
   return {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",

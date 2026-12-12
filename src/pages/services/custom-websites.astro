@@ -78,5 +78,15 @@ const schema = {
     claims={claims}
     qaHeading="Questions owners ask before a redesign"
     qa={qa}
-  />
+  >
+    <section class="section guide-link" aria-label="Related guide">
+      <p>Not sure a rebuild is the right move yet? Read <a href="/guides/outgrowing-wordpress-squarespace/">when an established business has outgrown WordPress or Squarespace</a>, including when to stay put.</p>
+    </section>
+  </ServiceHub>
 </BaseLayout>
+
+<style>
+  .section.guide-link { max-width: 900px; padding-top: clamp(40px, 5vw, 72px); padding-bottom: 0; }
+  .guide-link p { color: var(--muted); font-size: 16px; line-height: 1.6; max-width: 62ch; margin: 0; }
+  .guide-link a { color: var(--espresso); text-decoration: underline; text-underline-offset: 3px; }
+</style>

@@ -178,12 +178,12 @@
     },
     {
       "source": "/blog",
-      "destination": "/",
+      "destination": "/guides/",
       "statusCode": 301
     },
     {
       "source": "/blog/",
-      "destination": "/",
+      "destination": "/guides/",
       "statusCode": 301
     },
     {

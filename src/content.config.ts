@@ -63,4 +63,22 @@ const blog = defineCollection({
   }),
 });
 
-export const collections = { caseStudies, blog };
+const guides = defineCollection({
+  loader: glob({ pattern: "**/index.md", base: "./src/content/guides" }),
+  schema: z.object({
+    title: z.string(),
+    slug: z.string(),
+    metaTitle: z.string(),
+    metaDescription: z.string(),
+    summary: z.string(),
+    author: z.string().default("Alex Whitley"),
+    publishedDate: z.coerce.date(),
+    updatedDate: z.coerce.date(),
+    targetHub: z.string(),
+    secondaryHubs: z.array(z.string()).default([]),
+    lateralLinks: z.array(z.string()).default([]),
+    status: z.enum(["draft", "published"]),
+  }),
+});
+
+export const collections = { caseStudies, blog, guides };

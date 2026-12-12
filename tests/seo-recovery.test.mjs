@@ -61,7 +61,7 @@ test("old urls 301 in vercel.json and specific blog posts beat the catch-all", a
     ["/blog/framer-vs-wordpress-which-platform-builds-the-better-interior-design-website", "/services/custom-websites/"],
     ["/blog/your-beautiful-website-is-driving-customers-away", "/services/custom-websites/"],
     ["/blog/how-i-build-websites-that-earn-trust-for-high-end-craft-businesses", "/about/"],
-    ["/blog", "/"],
+    ["/blog", "/guides/"],
     ["/works", "/work/"],
     ["/works/legacy-renovations", "/work/legacy-renovations/"],
     ["/works/smith-cash-family-law", "/work/smith-cash-family-law/"],
@@ -124,4 +124,35 @@ test("sitewide JSON-LD: ProfessionalService on every page, Service on hubs, Pers
     assert.ok(t.includes("ProfessionalService") && t.includes("Service") && t.includes("BreadcrumbList"), hub);
   }
   assert.ok(types(await readDist("/about/")).includes("Person"));
+});
+
+test("guides index and both articles are published with Article, breadcrumb, and no FAQPage schema", async () => {
+  const types = (html) => (html.match(/<script type="application\/ld\+json">[\s\S]*?<\/script>/g) ?? []).map((tag) => JSON.parse(tag.replace(/<script[^>]*>|<\/script>/g, "").replace(/\\u003c/g, "<")));
+  const index = await readDist("/guides/");
+  assert.match(index, /Practical Website Guides for Established Businesses/);
+  assert.match(index, /<title>Website Strategy Guides for Business Owners \| Proudly<\/title>/);
+  for (const slug of ["custom-website-cost-raleigh", "outgrowing-wordpress-squarespace"]) {
+    assert.match(index, new RegExp(`href="/guides/${slug}/"`));
+    const html = await readDist(`/guides/${slug}/`);
+    const blocks = types(html);
+    const article = blocks.find((b) => b["@type"] === "Article");
+    assert.ok(article, slug);
+    assert.equal(article.mainEntityOfPage["@id"], `https://www.proudlysites.com/guides/${slug}/`);
+    assert.equal(article.author.url, "https://www.proudlysites.com/about/");
+    assert.ok(blocks.some((b) => b["@type"] === "ProfessionalService"));
+    const crumbs = blocks.find((b) => b["@type"] === "BreadcrumbList").itemListElement.map((i) => i.name);
+    assert.deepEqual(crumbs.slice(0, 2), ["Home", "Guides"]);
+    assert.ok(!blocks.some((b) => b["@type"] === "FAQPage"));
+    assert.match(html, /Last updated/);
+    assert.match(html, /class="table-scroll"/);
+  }
+});
+
+test("form success heading is not rendered as an empty or hidden h2 on pricing and contact", async () => {
+  for (const pathname of ["/pricing/", "/contact/"]) {
+    const html = await readDist(pathname);
+    assert.doesNotMatch(html, /<h2[^>]*>\s*<\/h2>/);
+    assert.doesNotMatch(html, /<h2[^>]*>Message sent<\/h2>/);
+  }
+  for (const pathname of ["/", "/services/"]) assert.doesNotMatch(await readDist(pathname), /src=""/);
 });

@@ -20,7 +20,7 @@ Source: `Second Brain/Brands/Proudly/Notes/Audit 2 - SEO and AI-Search Audit.md`
 | `/about/` | Alex Whitley Raleigh web designer | About Alex Whitley, Raleigh Web Partner \| Proudly Sites | Meet Alex Whitley, Your Direct Raleigh Web Partner | E-E-A-T, Person schema |
 | `/contact/` | inquiry | Start a Website Project in Raleigh \| Proudly Sites | Let's talk about your website. | Conversion |
 
-Planned, not built: `/work/vital-watch/` (Pass 2), `/work/jubala-coffee/` (on launch), `/guides/` plus six spokes (cost in Raleigh; outgrowing WordPress; multi-location structure; organizing a 15+ page service site; retainer vs agency vs DIY; redesign without losing rankings).
+Built (Pass 2A): `/guides/` with guides 1 and 2. Planned, not built: `/work/vital-watch/` (Pass 2B), `/work/jubala-coffee/` (on launch), guides 3 to 6 (multi-location structure; organizing a 15+ page service site; retainer vs agency vs DIY; redesign without losing rankings).
 
 ### Redirects (vercel.json, 301)
 

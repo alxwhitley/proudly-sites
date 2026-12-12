@@ -1,0 +1,121 @@
+---
+/*
+  Guide article template (/guides/[slug]/). One canonical markdown record per guide in
+  src/content/guides/<slug>/index.md. Readable ~68ch measure, visible byline with
+  Published and Last updated dates, author card, closing CTA. Tables scroll inside
+  their own wrapper so the page never overflows on mobile. JSON-LD: Article (BaseLayout
+  adds ProfessionalService and BreadcrumbList). FAQPage schema is intentionally not emitted.
+*/
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { getCollection } from "astro:content";
+
+export async function getStaticPaths() {
+  const guides = await getCollection("guides", ({ data }) => data.status === "published");
+  return guides.map((entry) => ({ params: { slug: entry.data.slug }, props: { entry } }));
+}
+
+const { entry } = Astro.props;
+const { data } = entry;
+// Wrap each markdown table in a focusable, horizontally scrolling region so wide
+// tables scroll inside the article instead of widening the page on phones.
+const bodyHtml = (entry.rendered?.html ?? "")
+  .replace(/<table>/g, '<div class="table-scroll" role="region" tabindex="0" aria-label="Table, scroll horizontally on small screens"><table>')
+  .replace(/<\/table>/g, "</table></div>");
+
+const fmt = (d: Date) => d.toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });
+const iso = (d: Date) => d.toISOString().slice(0, 10);
+const url = `https://www.proudlysites.com/guides/${data.slug}/`;
+
+const articleSchema = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  headline: data.title,
+  description: data.metaDescription,
+  datePublished: iso(data.publishedDate),
+  dateModified: iso(data.updatedDate),
+  author: { "@type": "Person", name: "Alex Whitley", url: "https://www.proudlysites.com/about/" },
+  publisher: { "@type": "Organization", name: "Proudly Sites", url: "https://www.proudlysites.com/", logo: { "@type": "ImageObject", url: "https://www.proudlysites.com/images/proudly-logo.png" } },
+  mainEntityOfPage: { "@type": "WebPage", "@id": url },
+};
+---
+
+<BaseLayout title={data.metaTitle} description={data.metaDescription} breadcrumbName={data.title}>
+  <script type="application/ld+json" set:html={JSON.stringify(articleSchema).replace(/</g, "\\u003c")} />
+
+  <article class="section guide">
+    <header class="guide-head">
+      <p class="crumb"><a href="/guides/">Guides</a></p>
+      <h1>{data.title}</h1>
+      <p class="byline">By <a href="/about/">Alex Whitley</a>, Founder of Proudly Sites · Raleigh, NC</p>
+      <p class="dates">Published <time datetime={iso(data.publishedDate)}>{fmt(data.publishedDate)}</time> · Last updated <time datetime={iso(data.updatedDate)}>{fmt(data.updatedDate)}</time></p>
+    </header>
+
+    <div class="prose">
+      <Fragment set:html={bodyHtml} />
+    </div>
+
+    <aside class="author-card" aria-label="About the author">
+      <img src="/images/alex-whitley.jpeg" alt="Portrait of Alex Whitley, founder of Proudly Sites in Raleigh, NC" width="88" height="88" loading="lazy" />
+      <div>
+        <p class="author-name"><a href="/about/">Alex Whitley</a></p>
+        <p class="author-role">Founder of Proudly Sites · Raleigh, NC</p>
+        <p class="author-bio">I build custom websites for established Triangle businesses and stay on as their web partner after launch.</p>
+      </div>
+    </aside>
+  </article>
+
+  <section class="closing-cta">
+    <h2>Ready to Talk About Your Website?</h2>
+    <p>Send a message about your business. You&rsquo;ll hear back from me, not a sales team, within a day, with honest advice on whether a new site is even the right move.</p>
+    <a class="primary-button" href="/contact/">Start a project</a>
+    <small>See <a href="/pricing/">pricing</a> or browse <a href="/guides/">more guides</a>.</small>
+  </section>
+</BaseLayout>
+
+<style>
+  .section.guide { max-width: 760px; padding-top: clamp(56px, 7vw, 104px); padding-bottom: clamp(64px, 8vw, 120px); }
+  .crumb { font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; margin: 0 0 18px; }
+  .crumb a { color: #6d635c; }
+  .guide-head h1 { font-family: "Fraunces", Georgia, serif; font-weight: 500; font-size: clamp(30px, 4.2vw, 48px); line-height: 1.1; letter-spacing: -0.03em; text-wrap: balance; margin: 0 0 22px; }
+  .byline { font-size: 16px; margin: 0 0 4px; }
+  .byline a { text-decoration: underline; text-underline-offset: 3px; }
+  .dates { font-size: 14px; color: #6d635c; margin: 0 0 44px; padding-bottom: 28px; border-bottom: 1px solid var(--line); }
+
+  .prose { font-size: 18px; line-height: 1.7; letter-spacing: -0.01em; max-width: 68ch; }
+  .prose :global(p) { margin: 0 0 1.2em; }
+  .prose :global(h2) { font-family: "Fraunces", Georgia, serif; font-weight: 500; font-size: clamp(24px, 2.8vw, 31px); line-height: 1.2; letter-spacing: -0.02em; margin: 2.2em 0 0.7em; text-wrap: balance; }
+  .prose :global(h3) { font-family: "Fraunces", Georgia, serif; font-weight: 500; font-size: 21px; line-height: 1.3; letter-spacing: -0.01em; margin: 1.8em 0 0.4em; }
+  .prose :global(h3 + p) { color: var(--muted); }
+  .prose :global(ul), .prose :global(ol) { margin: 0 0 1.4em; padding-left: 1.3em; }
+  .prose :global(li) { margin-bottom: 0.7em; }
+  .prose :global(a) { text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba(26, 15, 10, 0.4); }
+  .prose :global(a:hover) { text-decoration-color: var(--espresso); }
+  .prose :global(strong) { font-weight: 700; }
+  .prose :global(.table-scroll) { overflow-x: auto; max-width: 100%; margin: 0 0 1.6em; border: 1px solid var(--line); border-radius: 10px; background: var(--white); }
+  .prose :global(.table-scroll:focus-visible) { outline: 2px solid var(--espresso); outline-offset: 3px; }
+  .prose :global(table) { border-collapse: collapse; width: 100%; min-width: 640px; font-size: 15px; line-height: 1.5; letter-spacing: 0; }
+  .prose :global(th), .prose :global(td) { padding: 14px 16px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+  .prose :global(thead th) { background: var(--sand); font-weight: 700; }
+  .prose :global(tbody tr:last-child td) { border-bottom: 0; }
+
+  .author-card { display: flex; gap: 20px; align-items: center; margin-top: 64px; padding: 28px; background: var(--white); border: 1px solid var(--line); border-radius: 14px; }
+  .author-card img { width: 88px; height: 88px; border-radius: 50%; object-fit: cover; flex: none; }
+  .author-card p { margin: 0; }
+  .author-name { font-family: "Fraunces", Georgia, serif; font-weight: 500; font-size: 20px; }
+  .author-name a { text-decoration: underline; text-underline-offset: 3px; }
+  .author-role { font-size: 14px; color: #6d635c; margin-bottom: 8px !important; }
+  .author-bio { font-size: 15px; line-height: 1.55; color: var(--muted); }
+
+  .closing-cta { min-height: 520px; background: var(--espresso); color: #fff; text-align: center; padding: 125px 24px 115px; }
+  .closing-cta h2 { font: 500 clamp(32px, 3.4vw, 40px)/1.15 "Fraunces", serif; letter-spacing: -0.035em; margin-bottom: 22px; }
+  .closing-cta p { max-width: 610px; margin: 0 auto 30px; color: rgba(255, 255, 255, 0.72); line-height: 1.6; font-size: 20px; }
+  .closing-cta > small { display: block; color: rgba(255, 255, 255, 0.6); margin-top: 22px; font-size: 14px; }
+  .closing-cta > small a { text-decoration: underline; }
+
+  @media (max-width: 800px) {
+    .prose { font-size: 17px; }
+    .author-card { flex-direction: column; align-items: flex-start; padding: 22px; }
+    .closing-cta { min-height: 470px; padding: 100px 22px; }
+    .closing-cta p { font-size: 16px; }
+  }
+</style>

@@ -19,6 +19,7 @@ const STATIC_SOURCES = {
   "/services/complex-websites/": ["src/pages/services/complex-websites.astro", "src/components/ServiceHub.astro"],
   "/services/web-partner/": ["src/pages/services/web-partner.astro", "src/components/ServiceHub.astro"],
   "/work/": ["src/pages/work/index.astro"],
+  "/guides/": ["src/pages/guides/index.astro"],
 };
 
 function withTrailingSlash(pathname) {
@@ -29,6 +30,8 @@ function withTrailingSlash(pathname) {
 function sourcesFor(pathname) {
   const path = withTrailingSlash(pathname);
   if (STATIC_SOURCES[path]) return STATIC_SOURCES[path];
+  const guide = path.match(/^\/guides\/([^/]+)\/$/);
+  if (guide) return [`src/content/guides/${guide[1]}/index.md`, "src/pages/guides/[slug].astro"];
   const caseStudy = path.match(/^\/work\/([^/]+)\/$/);
   if (!caseStudy) return [];
   return [

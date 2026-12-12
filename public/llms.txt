@@ -2,7 +2,7 @@
 
 > Proudly Sites is a dedicated Raleigh, North Carolina web partner for established Triangle businesses that have outgrown a basic website. Alex Whitley, the founder, handles strategy, copywriting, custom design, development, and ongoing local partnership personally. Services are organized as Build, Scale, and Partner. Build (custom websites and redesigns) is $6,000 to $10,000. Scale (multi-location, commerce, and custom builds) starts at $12,000. Partner is month to month: Care is $250 a month and Growth is $750 a month. Contact: (919) 634-8169 or alex@proudlysites.com.
 
-The live site is https://www.proudlysites.com/. Canonical URLs use a trailing slash. There is no blog. Old `/blog/` addresses redirect to the closest current page. Proudly serves Raleigh, Cary, Durham, Chapel Hill, Wake Forest, and the rest of Wake County.
+The live site is https://www.proudlysites.com/. Canonical URLs use a trailing slash. Old `/blog/` addresses redirect to the guides index. Proudly serves Raleigh, Cary, Durham, Chapel Hill, Wake Forest, and the rest of Wake County.
 
 ## Pages
 
@@ -10,6 +10,12 @@ The live site is https://www.proudlysites.com/. Canonical URLs use a trailing sl
 - [About](https://www.proudlysites.com/about/): Alex Whitley, how he works with business owners, and how the partnership continues after launch.
 - [Contact](https://www.proudlysites.com/contact/): Project inquiry form and direct contact details. Alex aims to reply within a day.
 - [Pricing](https://www.proudlysites.com/pricing/): Build $6,000 to $10,000, Scale $12,000 and up, Care $250 a month, Growth $750 a month, and what moves a project's price.
+
+## Guides
+
+- [Guides](https://www.proudlysites.com/guides/): Plain-English website guides for established Raleigh and Triangle businesses, each with a published and last-updated date.
+- [What Does a Custom Business Website Really Cost in Raleigh?](https://www.proudlysites.com/guides/custom-website-cost-raleigh/): The four Raleigh pricing tiers from $1,500 templates to $35,000+ agency builds, what moves a custom quote, and what to budget after launch.
+- [When an Established Business Has Outgrown WordPress or Squarespace](https://www.proudlysites.com/guides/outgrowing-wordpress-squarespace/): Five signs a template has run its course, when to stay put, what replaces it, and how to migrate without losing Google rankings.
 
 ## Services
 

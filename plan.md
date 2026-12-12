@@ -1,10 +1,10 @@
 ## Now
 
-**Current Priority:** Pass 1 of the Build · Scale · Partner rebuild is done locally and uncommitted: three new service hubs, rebuilt pricing, Church Studio and remodeler pages retired with 301s, Raleigh titles and H1s, ProfessionalService/BreadcrumbList/Service/Person JSON-LD, new `positioning.md`, `seo.md`, and `llms.txt`. `npm run build` (14 pages) and all 11 tests pass; no overflow at 1440 or 390.
+**Current Priority:** Pass 2A is built locally and uncommitted, on top of Pass 1 (01fd327, live): `/guides/` index plus two guides (`custom-website-cost-raleigh`, `outgrowing-wordpress-squarespace`), footer and contextual links, `/blog` 301 to `/guides/`, `llms.txt` updated, form success heading no longer a hidden h2, branded 1200x630 OG card. `npm run build` (17 pages, 16 sitemap URLs) and all 13 tests pass; no overflow at 1440 or 390.
 
-**Next Action:** Alex reviews the diff, then commits, pushes, and deploys. After deploy: verify the 301s on production, verify `sc-domain:proudlysites.com` in Search Console, then update Google Business Profile. Pass 2: `/work/vital-watch/` case study (and Jubala when cleared).
+**Next Action:** Alex reviews, commits, pushes. After deploy: verify `/guides/` and `/blog/` on production, verify `sc-domain:proudlysites.com` in Search Console, update Google Business Profile. Then Pass 2B: `/work/vital-watch/` (and Jubala when cleared), guides 3 to 6.
 
-**SEO:** Strategy and dropped-query log are in `seo.md`; the December 3 remodeler plan is retired.
+**SEO:** Strategy and dropped-query log are in `seo.md`.
 
 ## Next Session Punch List
 
@@ -108,6 +108,10 @@ Handoff from the 2026-08-06 overnight Services + Work run (branch `overnight/ser
 **Build-gate failures / reverted pages:** none. Every page passed `npm run build`; nothing was reverted.
 
 ## Recent
+
+### [Friday Dec 11, 2026 · 11:50 PM ET] · Code
+- **Did:** Pass 2A (uncommitted): `/guides/` index and two guide articles from the approved vault drafts (new `guides` content collection, Article JSON-LD, scrollable tables), footer Guides link and two contextual links, `/blog` redirects to `/guides/`, `llms.txt` guides section, success heading changed from a hidden h2 to a paragraph, new `public/images/og-proudly.png` wired into BaseLayout.
+- **Decided:** No live `<img src="">` was found in the build or on production, so nothing needed removing there. Tables are wrapped at render time (Astro 7 has no rehype plugin without a new dependency).
 
 ### [Friday Dec 11, 2026 · 11:15 PM ET] · Code
 - **Did:** Pass 1 rebuild (uncommitted): Build/Scale/Partner hubs, pricing ($6k to $10k / $12k+ / $250 / $750), Church Studio, remodeler, Branding, Web Design and AI Visibility pages retired with 301s, Raleigh titles/H1s, new JSON-LD, trailing-slash links, CLF Church and "Coming soon" removed from the logo strip, `positioning.md`/`seo.md`/`llms.txt` rewritten.
