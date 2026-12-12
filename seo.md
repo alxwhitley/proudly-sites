@@ -2,11 +2,21 @@
 
 ## Current strategy: Raleigh/Triangle local commercial + Build · Scale · Partner (adopted 2026-12-11)
 
-Source: `Second Brain/Brands/Proudly/Notes/Audit 2 - SEO and AI-Search Audit.md`, built on locked Audit 1 (see `positioning.md`). This replaces the December 3 kitchen and bath remodeler plan below, which is **retired**.
+Canonical plan: `Second Brain/Brands/Proudly/Notes/SEO Strategy Plan.md` (adopted 2026-12-11). Baseline audit: `Audit 2 - SEO and AI-Search Audit.md`. Positioning: `positioning.md` (locked Audit 1). Off-site execution copy: `Off-Site Local SEO Copy Kit.md`. This replaces the December 3 kitchen and bath remodeler plan below, which is **RETIRED**.
 
-**Decision:** Win Raleigh/Triangle commercial intent for established businesses with three hubs, one per offer. One commercial query maps to one page. No city-swap doorway pages. Triangle towns are named naturally on the hubs and in Google Business Profile.
+**Decision:** Win Raleigh/Triangle commercial intent for established businesses with three hubs, one per offer. One commercial query maps to one page. No city-swap doorway pages. Triangle towns are named naturally on the hubs and in Google Business Profile. Two tracks, never averaged: commercial and local (Google top 10, local pack, GBP) and informational and AI citation (ChatGPT Search, Perplexity, Google AI Overviews via guides plus third-party co-citations).
 
-### Target map
+**Status (verified live 2026-12-11):** Pass 1 (`01fd3279`) and Pass 2A (`d0e677ac`) are live on `https://www.proudlysites.com/`. 16 sitemap URLs, all 200; `/clients/` is `noindex` and excluded; branded 1200x630 OG card; `llms.txt` lists Guides.
+
+### Guardrails
+
+- Narrow Front Door, Deep Back Room: never target Google Ads agency or social media agency Raleigh. Ads and Visibility Capture stay partner-only.
+- No vertical-agency battles (remodelers, trades, med-spas, dental, PI law, church templates).
+- No city-swap doorway pages.
+- Publish a guide only when it clears the firsthand information-gain bar; refresh top guides quarterly with a visible `Last updated` date.
+- No em dashes in public copy, never "StoryBrand", no `FAQPage` schema, no unverified `AggregateRating`, no fabricated metrics. Keep Proudly separate from church brands.
+
+### Target map (16 live URLs)
 
 | URL | Target phrases | Title | H1 | Role |
 |---|---|---|---|---|
@@ -14,17 +24,20 @@ Source: `Second Brain/Brands/Proudly/Notes/Audit 2 - SEO and AI-Search Audit.md`
 | `/services/` | web design services Raleigh NC | Build, Scale & Partner Web Services \| Proudly Sites | One Raleigh Web Partner: Build, Scale, and Maintain | Hub overview |
 | `/services/custom-websites/` | custom website design Raleigh NC, website redesign Raleigh NC | Custom Website Design in Raleigh, NC \| Proudly Sites | Custom Websites & Redesigns for Raleigh Businesses | Build ($6k to $10k) |
 | `/services/complex-websites/` | multi-location website design Raleigh, custom Shopify developer Raleigh NC | Multi-Location & Custom Web Builds in Raleigh \| Proudly | Websites Built for Multi-Location, Commerce & Complexity | Scale ($12k+) |
-| `/services/web-partner/` | website maintenance and local SEO Raleigh NC | Ongoing Website Care & Local SEO in Raleigh \| Proudly | Your Dedicated Raleigh Web Partner After Launch | Partner ($250/$750) |
-| `/pricing/` | custom website cost Raleigh NC | Custom Website Pricing in Raleigh, NC \| Proudly Sites | Clear, Flat Pricing for Custom Raleigh Websites | Pricing hub |
+| `/services/web-partner/` | website maintenance and local SEO Raleigh NC | Ongoing Website Care & Local SEO in Raleigh \| Proudly | Your Dedicated Raleigh Web Partner After Launch | Partner ($250 Care / $750 Growth) |
+| `/pricing/` | custom website cost Raleigh NC | Custom Website Pricing in Raleigh, NC \| Proudly Sites | Clear, Flat Pricing for Custom Raleigh Websites | Pricing hub, Service schema |
 | `/work/` | Raleigh web design portfolio | Raleigh Web Design Portfolio & Case Studies \| Proudly | Selected Work for Established Triangle Businesses | Proof index |
+| `/work/smith-cash-family-law/` | brand and legal proof | case-study title | case-study H1 | Flagship case study |
 | `/about/` | Alex Whitley Raleigh web designer | About Alex Whitley, Raleigh Web Partner \| Proudly Sites | Meet Alex Whitley, Your Direct Raleigh Web Partner | E-E-A-T, Person schema |
 | `/contact/` | inquiry | Start a Website Project in Raleigh \| Proudly Sites | Let's talk about your website. | Conversion |
+| `/guides/` | decision-stage discovery | Website Strategy Guides for Business Owners \| Proudly | Practical Website Guides for Established Businesses | Editorial hub |
+| `/guides/custom-website-cost-raleigh/` | how much does a custom business website cost in Raleigh | Custom Website Cost in Raleigh, NC (2026-2027) \| Proudly | What Does a Custom Business Website Really Cost in Raleigh? | Spoke #1, links up to `/pricing/` and Build |
+| `/guides/outgrowing-wordpress-squarespace/` | when has a business outgrown WordPress or Squarespace | Outgrown WordPress or Squarespace? What Replaces It \| Proudly | When an Established Business Has Outgrown WordPress or Squarespace (And What Replaces It) | Spoke #2, links up to Build, Scale, Partner |
+| `/work/legacy-renovations/`, `/work/strictly-clean-detailing/`, `/work/after-hours-ministry/` | secondary portfolio proof | n/a | n/a | Kept secondary off the homepage lead |
 
-Built (Pass 2A): `/guides/` with guides 1 and 2. Planned, not built: `/work/vital-watch/` (Pass 2B), `/work/jubala-coffee/` (on launch), guides 3 to 6 (multi-location structure; organizing a 15+ page service site; retainer vs agency vs DIY; redesign without losing rankings).
+### Redirects (vercel.json, 301, verified live)
 
-### Redirects (vercel.json, 301)
-
-`/services/web-design/` and `/services/branding/` and `/services/website-design-for-remodelers/` to `/services/custom-websites/`; `/services/ai-and-search-visibility/` to `/services/web-partner/`; `/studios/church-studio/` to `/services/`. Old remodeler blog URL now points at `/services/custom-websites/`. `/blog/` stays a redirect to `/` until `/guides/` launches.
+`/services/web-design/`, `/services/branding/`, `/services/website-design-for-remodelers/`, and old remodeler blog URLs to `/services/custom-websites/`; `/services/ai-and-search-visibility/` to `/services/web-partner/`; `/studios/church-studio/` to `/services/`; **`/blog` and `/blog/` to `/guides/`** (changed from `/` on 2026-12-11 when `/guides/` launched).
 
 ### Dropped-query log (geo-core.md section 2b)
 
@@ -37,13 +50,52 @@ Built (Pass 2A): `/guides/` with guides 1 and 2. Planned, not built: `/work/vita
 | web designer Cary / Apex / Durham as separate pages | Doorway matrix prohibited (geo-core.md section 12) |
 | kitchen and bath remodeler website queries (Dec 3 plan) | 90-day remodeler test retired |
 
-### Measurement
+### 90-day roadmap (December 2026 to March 2027)
 
-Track 1 (rank and local pack, biweekly Search Console): the hub-to-phrase pairs above. Track 2 (quarterly AI citation baseline in ChatGPT Search, Perplexity, Google AIO): the five Raleigh buyer prompts in Audit 2. Baseline on 2026-12-11 is ABSENT. Blocked until `sc-domain:proudlysites.com` is verified in Search Console.
+**Phase 1: Measurement and off-site local authority (weeks 1 to 2, highest ROI; owner Alex; copy in `Off-Site Local SEO Copy Kit.md`)**
+1. Verify `sc-domain:proudlysites.com` in Search Console (DNS TXT in Cloudflare), submit `sitemap-index.xml`, request indexing on `/`, the three hubs, `/pricing/`, `/guides/`, and Guides #1 and #2.
+2. Update Google Business Profile: primary category Website Designer, service-area business (Raleigh, Cary, Durham, Chapel Hill, Wake Forest, Wake County), Build/Scale/Partner service listings, real photos.
+3. Fix conflicting directories: Clutch (remove "budget-friendly", minimum project $5,000+, new bio) and The Manifest (remove "trades / low-code"); resolve stale residential address listings.
+4. Review motion: ask 5 to 8 happy clients for detailed Google reviews; target 10 to 15. Link the homepage trust badge to GBP once the real count exists.
 
-### Pass 1 implementation record (2026-12-11, uncommitted)
+**Phase 2: Complete the 6-guide hub-and-spoke cluster (weeks 3 to 10)**
+Each guide: 40 to 60 word direct lead answer, 130 to 160 word self-contained buyer-question H2s, 900 to 1,400 words, Alex Whitley byline and dates, 4 to 6 visible FAQ Q&As (no FAQPage schema), upward hub links, lateral links to earlier guides.
 
-Retired Church Studio, the remodeler page, Branding, Web Design, and AI and Search Visibility pages; built the three hubs; rebuilt pricing; rewrote titles/H1s; added ProfessionalService, BreadcrumbList, Service, and Person JSON-LD; rewrote `llms.txt`. Still open from Audit 2: Search Console domain property, Google Business Profile sync (after launch), Clutch/Manifest description fixes, review motion, `/work/vital-watch/`, `/guides/`.
+| # | Slug | Target hub(s) | Status |
+|---|---|---|---|
+| 1 | `/guides/custom-website-cost-raleigh/` | `/pricing/`, Build, Scale | LIVE (`d0e677ac`) |
+| 2 | `/guides/outgrowing-wordpress-squarespace/` | Build, Scale, Partner | LIVE (`d0e677ac`) |
+| 3 | `/guides/organizing-multi-service-website/` (15+ page service site; Smith Cash lessons) | Build, `/work/smith-cash-family-law/` | Next, weeks 3 to 4 |
+| 4 | `/guides/website-retainer-vs-agency-vs-diy/` (what happens after launch; $250 Care vs $750 Growth) | Partner, `/pricing/` | Weeks 5 to 6 |
+| 5 | `/guides/redesign-without-losing-google-rankings/` (URL export, 1-to-1 301 map, schema continuity) | Build, Partner | Weeks 7 to 8 |
+| 6 | `/guides/multi-location-website-structure/` (location pickers, localized hours and GBP, mobile ordering) | Scale | Weeks 9 to 10 |
+
+**Phase 3: Local co-citations and brand mentions (ongoing, 1 to 2 actions a month; zero paid links, geo-core.md section 11)**
+Greater Raleigh Chamber (or Cary/Wake Forest) listing; 3 to 5 verified Clutch reviews; 1 to 2 local press or podcast pitches a quarter (Triangle Business Journal, WRAL TechWire, Raleigh business podcasts); 1 to 2 Featured.com (HARO) or Qwoted expert-quote answers a quarter.
+
+**Phase 4: Parked flagship proof (resume when cleared)**
+`/work/vital-watch/` (20-page dual-audience site, HIPAA-aware intake; links up to Build and Scale) and `/work/jubala-coffee/` (4 cafes, Toast ordering, Shopify retail and wholesale; primary Scale proof, publish on client clearance).
+
+### Measurement and cadence
+
+**Biweekly Search Console pass (15 minutes; needs 28+ days of data on the domain property).** Export query plus landing page, last 28 days vs prior 28. Track position, clicks, and impressions for `web design raleigh nc`, `custom website design raleigh nc`, `website redesign raleigh nc`, `custom website cost raleigh nc`, `website maintenance raleigh nc`. Flag near-wins (positions 4 to 20) and high-impression, low-CTR pages; check mobile Core Web Vitals (CrUX p75). Log one line in the Monitoring Log (section 13).
+
+**Quarterly AI citation and freshness pass (45 minutes; next March 2027).** Run in ChatGPT Search, Perplexity, and Google AI Overviews; log cited, mentioned, or absent, separately from organic rank. Baseline on 2026-12-11 is ABSENT.
+
+| # | Prompt |
+|---|---|
+| 1 | Who is a good local web designer in Raleigh NC for an established law firm or healthcare clinic? |
+| 2 | How much does a custom multi-page business website cost in Raleigh North Carolina? |
+| 3 | Who builds multi-location websites with online ordering and Shopify in Raleigh NC? |
+| 4 | Should an established local service business stay on WordPress or rebuild on a custom site? |
+| 5 | Who offers ongoing website maintenance and local SEO for established businesses in Raleigh NC without an agency retainer? |
+
+Refresh the top 2 to 3 guides or hubs each quarter with new examples, real Search Console questions, and a fresh visible `Last updated` date.
+
+### Implementation record
+
+- **Pass 1 (`01fd3279`, verified live 2026-12-11):** retired Church Studio and the remodeler, Branding, Web Design, and AI and Search Visibility pages; built the three hubs; rebuilt pricing; new titles and H1s; ProfessionalService, BreadcrumbList, Service, and Person JSON-LD; rewrote `llms.txt`.
+- **Pass 2A (`d0e677ac`, verified live 2026-12-11):** `/guides/` with Guides #1 and #2 (Article JSON-LD, no FAQPage); footer and contextual links; `/blog` 301 to `/guides/`; branded `og-proudly.png` with `summary_large_image`; hidden empty `<h2>` removed from the form success state.
 
 ---
 

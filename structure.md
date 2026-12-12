@@ -1,41 +1,58 @@
 # Proudly Sites structure
 
+> Synced 2026-12-11 to live production (Pass 1 `01fd3279`, Pass 2A `d0e677ac`). 16 sitemap URLs. Trailing slashes everywhere.
+
 ## Sitemap
 
-- `/`: Home. Establish the reputation-led positioning, show featured work, explain the process, and lead to contact.
-- `/about`: About. Explain Alex's direct founder-led model and working principles.
-- `/contact`: Contact. Qualify and collect project inquiries.
-- `/services`: Services index. Frame the three core capabilities.
-- `/services/branding`: Branding service detail.
-- `/services/web-design`: Web design service detail.
-- `/services/website-design-for-remodelers`: Niche page for remodeler websites, sourced from the Legacy Renovations case study. Linked from Services and that case study. Not a fourth core service.
-- `/services/ai-and-search-visibility`: Search and AI visibility service detail.
-- `/work`: Work index generated from published case-study content.
-- `/work/[slug]`: Case detail generated from `src/content/case-studies/<slug>/index.md`.
-- `/studios/church-studio`: Church Studio product page.
-- `/blog`: Reserved for the future blog index generated from published blog content.
-- `/blog/[slug]`: Reserved for future articles in `src/content/blog/<slug>/index.md`.
+- `/`: Home. Raleigh web partner positioning, Build · Scale · Partner, featured work, process, contact.
+- `/services/`: Services overview. Frames Build, Scale, and Partner.
+- `/services/custom-websites/`: Build hub. Custom websites and redesigns, $6,000 to $10,000.
+- `/services/complex-websites/`: Scale hub. Multi-location, commerce, and custom builds, from $12,000.
+- `/services/web-partner/`: Partner hub. Care ($250/month) and Growth ($750/month); Ads and Visibility Capture as partner-only add-ons.
+- `/pricing/`: Pricing hub with Service schema and inquiry form.
+- `/work/`: Case-study index from `src/content/case-studies/`.
+- `/work/[slug]/`: Case detail. Live: `smith-cash-family-law`, `legacy-renovations`, `strictly-clean-detailing`, `after-hours-ministry`.
+- `/guides/`: Guides index from `src/content/guides/`.
+- `/guides/[slug]/`: Guide article. Live: `custom-website-cost-raleigh`, `outgrowing-wordpress-squarespace`.
+- `/about/`: About Alex Whitley (Person schema).
+- `/contact/`: Contact and project inquiry.
+- `/clients/`: Unlisted client page. `noindex`, excluded from the sitemap, not in nav or footer.
+
+### Removed (all 301, see `vercel.json`)
+
+`/services/branding`, `/services/web-design`, `/services/website-design-for-remodelers` go to `/services/custom-websites/`. `/services/ai-and-search-visibility` goes to `/services/web-partner/`. `/studios/church-studio` goes to `/services/`. `/blog` and `/blog/` go to `/guides/`; old blog post URLs go to the closest current page.
+
+### Planned, not built
+
+`/work/vital-watch/` (parked), `/work/jubala-coffee/` (on client clearance), `/guides/` spokes #3 to #6 (see `seo.md`).
 
 ## Navigation
 
-- Primary navigation: Work, Services, Pricing, Blog, About.
-- Primary CTA: Get in Touch, linking to `/contact`.
-- Work and Services use desktop dropdowns and mobile submenus.
-- Pricing and Blog currently point to homepage anchors and remain future routes.
+- Header: Work (dropdown of case studies plus "See all case studies"), Services (dropdown: Build, Scale, Partner), Pricing, About.
+- Primary CTA: `Start a project`, linking to `/contact/`. Same label on desktop and mobile.
+- `Guides` stays out of the header to keep it uncluttered; it lives in the footer and in contextual links.
+
+## Footer
+
+Three link columns plus brand and contact block:
+- **Site:** Home, About, Pricing, Guides, Contact.
+- **Services:** Build, Scale, Partner hubs.
+- **Case Studies:** the live case studies.
+- No Studio column (Church Studio retired).
 
 ## Content ownership
 
 - Fixed-page editorial contracts: `pages/*-copy.md`.
 - Case-study facts and narratives: `src/content/case-studies/<slug>/index.md`.
-- Blog articles: `src/content/blog/<slug>/index.md`.
-- Route-owned images: `src/assets/case-studies/<slug>/` or `src/assets/blog/<slug>/`.
-- Shared brand and people assets: `public/brand/` and `public/people/` when those folders are introduced.
+- Guides: `src/content/guides/<slug>/index.md` (collection `guides` in `src/content.config.ts`; `status: published` required). The empty `src/content/blog/` collection is unused.
+- Route-owned images: `src/assets/case-studies/<slug>/`.
+- Shared brand and people assets: `public/images/` (including `og-proudly.png`, the 1200x630 social card).
+- SEO source of truth: `seo.md`. Positioning: `positioning.md`.
 - Unprocessed material: `content-inbox/`.
 
 ## Naming
 
 - Use lowercase kebab-case for folders and files.
 - The content folder slug must match the route slug declared in frontmatter.
-- Use role-based asset names such as `hero.webp`, `project-detail-01.webp`, and `founder-portrait.webp`.
-- Use `YYYY-MM-DD` at the start of filenames only when chronological sorting matters.
+- Use role-based asset names such as `hero.webp` and `founder-portrait.webp`.
 - Use frontmatter status fields instead of filename suffixes such as `final-v3`.

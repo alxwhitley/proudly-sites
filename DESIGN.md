@@ -1,6 +1,6 @@
 ---
 name: Proudly Sites
-description: Custom Framer marketing site for a solo-operator web design studio serving reputation-led service businesses.
+description: Astro marketing site for a dedicated Raleigh web partner serving established Triangle businesses (Build · Scale · Partner).
 colors:
   burnt-terracotta: "rgb(204,70,19)"
   honey-gold: "rgb(243,192,69)"
@@ -193,7 +193,7 @@ Section vertical padding runs generous — 120–160px desktop top/bottom — de
 
 ## Layout Discipline
 
-**Scope:** service and detail-page templates only — /services and its children (/services/branding, /services/web-design, /services/ai-and-search-visibility, and any future page built on the same template family). This does not touch the homepage or its section grammar.
+**Scope:** service and detail-page templates only — /services/ and its children (/services/custom-websites/, /services/complex-websites/, /services/web-partner/, and any future page built on the same template family). This does not touch the homepage or its section grammar.
 
 Confirmed against Sweven.design's structural pattern on 2026-08-07 (layout only — not their palette, type, or branding): service pages read AI-generic when claim after claim runs in plain text with nothing for the eye to land on. The fix is structural, not decorative — every claim earns an image.
 
@@ -269,20 +269,22 @@ Nothing loops or moves after interaction stops. Hero load fade-up 12px 0.55s sta
 
 ## Pricing Page
 
-**Scope:** `/pricing` only.
+**Scope:** `/pricing/` only.
 
-**Resolved 2026-08-08.** Public project band is **$4,000–$8,000** (stated in prose as "most projects land between $4,000 and $8,000," not a floor claim), Ceiling $10,000+. Confirmed — may be hardcoded on `/pricing` and its FAQ schema. The $500–900 internal quick-build tier and per-client project numbers (e.g. Timberlake's $6,400) stay off every public page. Church Studio pricing ($700–$950) stays isolated to its own page.
+**Updated 2026-12-11 (locked Audit 1, live in Pass 1).** Public prices: **Build $6,000 to $10,000**, **Scale $12,000 and up**. Post-launch plans below. The old $4,000 to $8,000 band, $10,000+ ceiling, $120 and $350 plans, and "unlimited updates" wording are retired. Church Studio is retired and removed from the site. The $500 to $900 internal quick-build tier and per-client project numbers stay off every public page.
 
 **Post-launch plans, both published in full:**
-- **Care Plan** — $120/month ($20 hosting via Vercel Pro, $100 updates/maintenance/support). Unlimited text and photo updates, handled for you — not a self-editable panel by default (see Admin Panel note below). No contract, cancel with 30 days' notice, site and domain stay client's on cancellation, rates hold 12 months.
-- **Growth Plan** — $350/month. Everything in Care, plus: monthly search performance reporting, ongoing keyword research, on-page optimization, Google Business Profile management, one new written page per month, AI search visibility monitoring, technical health checks, quarterly strategy call. Same terms as Care. Never outcome-framed — describe work performed, not results delivered.
+- **Care Plan:** $250/month. Hosting, updates, maintenance, and support, including up to 2 hours a month of routine updates. Never described as "unlimited". Done for you, not a self-editable panel by default (see Admin Panel note below). No contract, cancel with 30 days' notice, site and domain stay the client's on cancellation.
+- **Growth Plan:** $750/month. Everything in Care, plus monthly search performance reporting, local SEO work, Google Business Profile management, and strategy calls. Never outcome-framed: describe work performed, not results delivered.
 
-**Admin panel — offered as an option, not the default.** The done-for-you model ("no dashboard to log into") is the standard Care/Growth posture. A self-editable admin panel remains available as an alternative when a client wants direct access, offered per-client rather than assumed. `/pricing` describes the done-for-you default plainly and may note self-editable access is available on request — never present the admin panel as universal.
+**Partner-only add-ons (back room, never a headline or a standalone offer):** Local Google Search Ads ($500 to $750/month flat, plus ad spend) and Monthly Local Visibility Capture ($1,000 to $1,500/month). Available only to Care or Growth clients.
+
+**Admin panel: offered as an option, not the default.** The done-for-you model ("no dashboard to log into") is the standard Care and Growth posture. A self-editable admin panel remains available per client on request, never presented as universal.
 
 ### Named Rules
 
 **Scannable Fact Grid.** `/pricing` follows the sitewide Scan-Then-Prove Rule rather than a page-level prose exception — the prior "Editorial Pricing Layout" rule (center-set prose throughout) is retired. Short parallel facts (What's Always Included, eight one-line items) render as a tight fact grid, not paragraphs: two columns of terse label-plus-line rows. No numbering ("01·", "SECTION 01") and no small-caps eyebrow scaffolding — that numbered pattern was already identified as an AI-generic tell and swept off the rest of the site; it does not come back here. Paired driver-and-explanation content (What Moves the Number, five items) renders as hairline rows, label left, explanation right — too much per item for a card, per Scan-Then-Prove. Prose stays reserved for the hero lead and the closing framing only, one or two sentences each, under the ordinary Whole-Or-Center Rule — not the whole page.
 
-**Static Price Card.** The price range callout beside What Moves the Number uses the site's established light-card grammar: a static Pure White surface on the surrounding Warm Cream field, a 1px Hairline Grey edge, a soft 16px radius, generous internal padding, Espresso headings, and muted body copy. It carries the public `$4,000–$8,000` band first, then the `$10,000+` complex-project threshold below one quiet hairline. It is never sticky and uses no accent color, gradient, shadow, or motion. At mobile widths it stacks before the five scope-factor rows.
+**Static Price Card.** The price range callout beside What Moves the Number uses the site's established light-card grammar: a static Pure White surface on the surrounding Warm Cream field, a 1px Hairline Grey edge, a soft 16px radius, generous internal padding, Espresso headings, and muted body copy. It carries the public Build `$6,000–$10,000` band first, then the Scale `$12,000+` threshold below one quiet hairline. It is never sticky and uses no accent color, gradient, shadow, or motion. At mobile widths it stacks before the five scope-factor rows.
 
 **Plan Presentation.** Care and Growth are never cards. Per Scan-Then-Prove (hairline rows for items too heavy for a card), they run as two hairline-divided columns. Growth is distinguished from Care by surface step only (Warm Cream vs. Sand) — never by border, shadow, or accent color, since Burnt Terracotta is buttons-only and Honey Gold's full-bleed exception is already spent on `/work`.

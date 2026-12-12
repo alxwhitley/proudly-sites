@@ -2,70 +2,87 @@
 
 <!-- impeccable:product-schema 1 -->
 
+> Synced 2026-12-11 to locked Audit 1 (`positioning.md`), `seo.md`, and live production (Pass 1 `01fd3279`, Pass 2A `d0e677ac`). Framer is archived; this Astro + Vercel site is the only live build.
+
 ## Platform
 
-web
+web (Astro static site on Vercel, `https://www.proudlysites.com/`)
 
 ## Users
 
-**Primary (majority, best evidenced) — build the site for this person.** Founder-operated, reputation-and-referral-led service business owner. Roughly 45–60, not design-literate. Reads a website in a 90-second gut check and trusts familiar, credible signals over novel or slick ones. Already does great work; the website is the weak link, not the business. Wants something that looks the part, feels legitimate, is easy for their clients to navigate, matches the brand in their head, and comes from someone who will not disappear.
+**Primary buyer.** Established, founder-operated Triangle business (Raleigh, Cary, Durham, Chapel Hill, Wake Forest) with a complex, high-trust customer journey. Roughly 45 to 60, not design-literate. Reads a website in a 90-second gut check and trusts familiar, credible signals over novel or slick ones. Already does great work; the website is the weak link, not the business. Has usually outgrown a template or DIY site, or been burned by a designer who made it pretty but not functional. Wants one reliable local web partner who will not disappear.
 
-**Secondary / ceiling buyer [HYPOTHESIS — rests on one client, Jubala].** Same founder psychology, higher complexity. Has usually already hit a wall: hired talented designers who could not deliver a site that actually worked (multi-location, online ordering, mobile, real navigation) while still looking clean. This is the $10k+ buyer, reached through proof (the Jubala case study), never led with in headline messaging — leading here optimizes for the minority and loses the majority.
+**Ceiling buyer.** Same founder psychology, higher complexity: multi-location, commerce or ordering, custom integrations. Reached through proof (Vital Watch and Jubala case studies, when published), never led with in headline messaging.
 
-**Triggering moment for both:** a referral is coming and the current site would undercut it; the business has outgrown its site; or a previous attempt failed (a generic DIY/template, or a designer who made it pretty but broken/hard to navigate at scale).
+**Triggering moment:** a referral is coming and the current site would undercut it; the business has outgrown its site; or a previous attempt failed.
 
 ## Product Purpose
 
-Proudly Sites is a solo-operator web design/build/copy/SEO service for reputation-led service businesses whose current website undercuts the caliber of work their clients already trust them for. This marketing site's job is to pass the buyer's 90-second gut check and convert them into a discovery call / client. Success is measured there, not in traffic or vanity metrics.
+Proudly Sites is a dedicated Raleigh web partner for established Triangle businesses with complex, high-trust sites. The marketing site's job is to pass the 90-second gut check and convert the visitor into an inquiry. Success is inquiries and local citations, not raw traffic.
 
 ## Positioning
 
-One person, founder-to-founder, no handoffs — the person on the discovery call writes the copy, designs the pages, and answers the emails. Brand, copy, design, and a functional build from one competent person (not claimed as "design + development," since the whole field already claims that). Craft-led, not funnel-led: the site is a reputation asset, not a lead machine. Custom Framer builds with SEO and AI-search-aware foundations — fast to launch, easy for the owner to update.
+**Build · Scale · Partner**, with a Narrow Front Door and a Deep Back Room.
 
-The differentiator is proven, not claimed:
-- The Jubala case study carries the ceiling proof — four locations, online ordering, mobile, real navigation, and still clean.
-- The portfolio is the primary conversion tool — client work is shown, with the site presented over it.
-- A real person is on the page — real photo, direct-work relationship, one point of contact.
-- Recognizable trust signals — real Google reviews, real client names, transparent process.
+- **Front door (public, three hubs):** Build (custom websites and redesigns), Scale (multi-location, commerce, complex builds), Partner (ongoing care, local SEO). One commercial query maps to one page.
+- **Back room (partner-only add-ons, never a headline):** Local Google Search Ads and Monthly Local Visibility Capture. Never target "Google Ads agency Raleigh" or "social media agency Raleigh".
+- One person, founder to founder, no handoffs. The person on the discovery call writes the copy, designs the pages, builds the site, and answers the emails.
+- Craft-led, not funnel-led. The site is a reputation asset, not a lead machine.
+
+The full locked positioning is `positioning.md` (from Audit 1). Copy that cannot trace to it is drift.
 
 ## Operating Context
 
-Built and maintained natively in Framer; no template product. Follows the standard client-pipeline flow (positioning → copy → mockup → Framer build), and this site's own `~/websites/proudly/` folder follows the same per-client vault structure used for actual clients, with `positioning.md` as the canonical upstream doc every piece of copy must trace back to.
+- **Stack:** Astro + Vercel, content in code, no CMS. Framer (the prior build) is archived at `~/websites/framer/proudly/`, historical reference only.
+- **Live routes (16 sitemap URLs):** `/`, `/about/`, `/contact/`, `/pricing/`, `/services/`, `/services/custom-websites/`, `/services/complex-websites/`, `/services/web-partner/`, `/work/` plus four case studies, `/guides/` plus two guides. `/clients/` is unlisted and `noindex`. See `structure.md`.
+- **Guides:** `/guides/` is live with Guides #1 and #2 (`custom-website-cost-raleigh`, `outgrowing-wordpress-squarespace`), from `src/content/guides/`. Guides #3 to #6 are scheduled in `seo.md`.
+- **SEO and GEO:** the strategy is active. See `seo.md` (target map, redirects, dropped queries, 90-day roadmap, monitoring log) and the vault `SEO Strategy Plan.md`.
+- **Inquiry flow:** one contact form (Web3Forms + Cloudflare Turnstile) on `/contact/`, `/pricing/`, and the first-look block. No booking or scheduling flow exists yet.
+- **Proof:** Smith Cash Family Law (flagship), Legacy Renovations, Strictly Clean Detailing, After Hours Ministry. Vital Watch and Jubala Coffee case studies are parked until cleared.
 
-Proof runs through five real case studies (Smith Cash Family Law, Jubala Coffee, Legacy Renovations, Strictly Clean Detailing, After Hours Ministry). A Blog collection carries AI/SEO-positioning content (11 legacy posts pending migration into the current build). Contact currently funnels through a plain contact form; no booking/scheduling flow exists yet, so CTAs point to `/contact` as a stand-in.
+## Pricing (locked, public)
+
+| Offer | Price |
+|---|---|
+| Build | $6,000 to $10,000 |
+| Scale | $12,000 and up |
+| Care | $250/month: hosting, updates, support, up to 2 hours of routine updates a month. Never "unlimited". |
+| Growth | $750/month: Care plus search reporting, local SEO work, Google Business Profile management |
+| Add-on (Partner clients only) | Local Google Search Ads, $500 to $750/month flat, plus ad spend |
+| Add-on (Partner clients only) | Monthly Local Visibility Capture, $1,000 to $1,500/month |
+
+Church Studio is retired and removed completely (301 to `/services/`). The old $4,000 to $8,000 band, $120 and $350 plans, and any "unlimited updates" wording are retired.
 
 ## Capabilities and Constraints
 
-- Solo-operator delivery model — no team, no account managers, no handoffs. This is a literal operating fact, not a brand device.
-- Custom Framer builds only. No productized/templated tier ships under the Proudly Sites brand; a lower-priced tier, if it's ever built, would be a separate brand.
-- **Studios (added 2026-08-07, Alex-directed):** a deliberate, sanctioned exception to both the no-productized-tier line above and the no-industry-targeting rule in Brand Commitments. Studios are fixed-structure, industry-specific product lines under the Proudly Sites brand (first: Church Studio, `/studios/church-studio`, $700–$950, live in one to two weeks; more verticals planned). Industry specificity stays out of the core/main message — each studio lives on its own page, reached via the Services nav dropdown and footer, never the homepage message.
-- Pricing: Core $4,000–$8,000 (most clients), Ceiling $10,000+ (complex, multi-location, e-commerce, or integration builds). **[UNDECIDED]** Whether/how to show a price number on the homepage — the number itself is being adjusted by Alex. Do not hardcode a price into new copy or design work until confirmed.
-- **[UNDECIDED]** No booking/scheduling flow exists yet; treat `/contact` as a temporary stand-in, not a finished capability.
-- SEO/GEO strategy is currently void for this site — no strategy has been established yet.
-- The evidence base behind the positioning is thin: n=2 representative paying clients (Jubala, Smith Cash). The ceiling-buyer hypothesis rests on one client and should be reinforced, not treated as settled, as the client base grows. Google reviews are currently too few to lean on as proof.
+- Solo-operator delivery model: no team, no account managers, no handoffs. A literal operating fact.
+- Custom builds only. No productized or templated tier ships under the Proudly Sites brand.
+- No industry-vertical targeting (no remodeler, church, trades, dental, or med-spa pages). Industry specificity lives in case studies only.
+- No city-swap doorway pages (`/web-design-cary/` and similar). Name Triangle towns naturally on core hubs and Google Business Profile.
+- Evidence base is small. Do not fabricate testimonials, review counts, metrics, or client logos. Google reviews are being built (see `seo.md` Phase 1).
 
 ## Brand Commitments
 
-- Name: **Proudly Sites**.
-- Voice: warm, calm, confident, plain — a founder talking to another founder who faces the same pressures. No hype, no guru voice, no fake urgency.
-- Banned/constrained language: never say "StoryBrand" in client-facing copy; no em dashes in copy drafts; do not lead with saturated wallpaper claims ("custom," "results-driven," "full-service," "we listen," "beautiful websites that convert," "no BS," "trusted"); never disparage other designers or agencies — state capability positively; "fast" is supporting language only, never a headline; no funnel/lead-gen/ads framing; no industry targeting in the core/main message (industry specificity lives in case studies and per-vertical SEO only).
-- AI stance: hold a defined, proactive point of view on AI in web design across blog/social — where it helps an owner, where it costs them, why judgment/strategy/accountability still matter. Name the failure mode honestly, without an "AI slop" sneer, and never lead a conversion surface (homepage, hero, CTA) with the AI comparison.
+- Name: **Proudly Sites**. Keep it fully separate from church brands (CLF Church, After Hours, The Way).
+- Voice: warm, calm, confident, plain. A founder talking to another founder. No hype, no guru voice, no fake urgency.
+- Banned or constrained: never say "StoryBrand"; no em dashes in public copy; no `FAQPage` schema; no unverified `AggregateRating`; no saturated wallpaper claims ("results-driven", "full-service", "we listen", "no BS"); never disparage other designers; "fast" is supporting language only; no funnel or lead-gen framing.
+- AI stance: hold a defined point of view on AI in web design in guides and social; never lead a conversion surface with the AI comparison.
 
 ## Evidence on Hand
 
-- Real, built case studies: Smith Cash Family Law, Jubala Coffee, Legacy Renovations (kitchen/bathroom), Strictly Clean Detailing, After Hours Ministry. Language bank in `positioning.md` §10; asset paths in `assets.md`; live in the Framer Case Studies CMS collection (4 items).
-- Real photography is required before a build ships (no gradient/CSS placeholders) — tracked per-page in `assets.md`.
-- Testimonials and reviews are real but thin. Do not fabricate additional testimonials, review counts, or client logos beyond what's already recorded in `assets.md` / `positioning.md` §10.
-- The Case Studies CMS model has no metrics field — do not imply quantified results that aren't in the data.
+- Four published case studies (see Operating Context); asset paths in `assets.md`; language bank in `positioning.md`.
+- Real photography is required (no gradient or CSS placeholders); tracked in `assets.md`.
+- Case-study records carry no metrics field. Do not imply quantified results that are not in the data.
 
 ## Product Principles
 
-1. Prove competence, don't claim it — every differentiator (solo-operator model, functional-at-scale builds, craft) is demonstrated through case studies and specific detail, never asserted as a headline the whole field already uses.
-2. Lead with the referral-and-reputation buyer, not the ceiling buyer — the majority-fit persona drives primary messaging; scale/complexity proof supports but never leads.
-3. Trust over slickness — this buyer reads a site in a 90-second gut check and trusts familiar, credible signals over novel or clever ones; default to legible and credible over impressive.
-4. One accountable person, always visible — the single-operator model is a structural fact, not a marketing angle, and should read as such everywhere it appears.
-5. Don't overstate the evidence base — the client base is still small; positioning and proof claims should stay proportionate to actual evidence on hand.
+1. Prove competence, do not claim it.
+2. Lead with the established, referral-and-reputation buyer; complexity proof supports but never leads.
+3. Trust over slickness: legible and credible beats impressive.
+4. One accountable person, always visible.
+5. Do not overstate the evidence base.
+6. Narrow front door: three hubs, one query per page; everything else is a back-room add-on.
 
 ## Accessibility & Inclusion
 
-No standard has been established. [UNDECIDED — confirmed 2026-07-24: no accessibility requirement set yet; do not invent one.]
+No formal standard has been established. [UNDECIDED] Do not invent one. Practical baseline in place: visible focus states, `prefers-reduced-motion` respected, zero horizontal overflow at 390px.

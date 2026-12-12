@@ -1,10 +1,10 @@
 ## Now
 
-**Current Priority:** Pass 2A is built locally and uncommitted, on top of Pass 1 (01fd327, live): `/guides/` index plus two guides (`custom-website-cost-raleigh`, `outgrowing-wordpress-squarespace`), footer and contextual links, `/blog` 301 to `/guides/`, `llms.txt` updated, form success heading no longer a hidden h2, branded 1200x630 OG card. `npm run build` (17 pages, 16 sitemap URLs) and all 13 tests pass; no overflow at 1440 or 390.
+**Current Priority:** Pass 1 (`01fd3279`) and Pass 2A (`d0e677ac`) are live and verified on production (2026-12-11): Build · Scale · Partner hubs, new pricing, `/guides/` with Guides #1 and #2, `/blog` 301 to `/guides/`, 16 sitemap URLs, branded OG card. Docs are synced to Audit 1 and the SEO Strategy Plan (PRODUCT, structure, DESIGN, seo, CLAUDE, AGENTS; Framer docs bannered SUPERSEDED).
 
-**Next Action:** Alex reviews, commits, pushes. After deploy: verify `/guides/` and `/blog/` on production, verify `sc-domain:proudlysites.com` in Search Console, update Google Business Profile. Then Pass 2B: `/work/vital-watch/` (and Jubala when cleared), guides 3 to 6.
+**Next Action:** Phase 1 off-site work in `seo.md` using `Off-Site Local SEO Copy Kit.md`: verify `sc-domain:proudlysites.com` in Search Console, update Google Business Profile, fix Clutch and The Manifest, start the Google review motion. Then Guides #3 to #6 (weeks 3 to 10). Vital Watch and Jubala case studies are parked until cleared.
 
-**SEO:** Strategy and dropped-query log are in `seo.md`.
+**SEO:** Strategy, dropped-query log, roadmap, and monitoring log are in `seo.md`.
 
 ## Next Session Punch List
 
@@ -108,6 +108,10 @@ Handoff from the 2026-08-06 overnight Services + Work run (branch `overnight/ser
 **Build-gate failures / reverted pages:** none. Every page passed `npm run build`; nothing was reverted.
 
 ## Recent
+
+### [Friday Dec 11, 2026 · late] · Code · PLAN (docs-only sync, no code)
+- **Did:** Synced PRODUCT.md, structure.md, DESIGN.md (stale facts only), seo.md active section, CLAUDE.md, AGENTS.md, and this `## Now` to Audit 1, the SEO Strategy Plan, and live production (`d0e677ac`). Added SUPERSEDED banners to `framer/proudly/positioning.md` and `industries.md`. Updated three dated notes in `_system/geo-core.md` (explicitly authorized).
+- **Reminder:** Re-upload `geo-core.md` to the claude.ai project mirror.
 
 ### [Friday Dec 11, 2026 · 11:50 PM ET] · Code
 - **Did:** Pass 2A (uncommitted): `/guides/` index and two guide articles from the approved vault drafts (new `guides` content collection, Article JSON-LD, scrollable tables), footer Guides link and two contextual links, `/blog` redirects to `/guides/`, `llms.txt` guides section, success heading changed from a hidden h2 to a paragraph, new `public/images/og-proudly.png` wired into BaseLayout.
