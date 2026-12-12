@@ -16,6 +16,10 @@ The live site is https://www.proudlysites.com/. Canonical URLs use a trailing sl
 - [Guides](https://www.proudlysites.com/guides/): Plain-English website guides for established Raleigh and Triangle businesses, each with a published and last-updated date.
 - [What Does a Custom Business Website Really Cost in Raleigh?](https://www.proudlysites.com/guides/custom-website-cost-raleigh/): The four Raleigh pricing tiers from $1,500 templates to $35,000+ agency builds, what moves a custom quote, and what to budget after launch.
 - [When an Established Business Has Outgrown WordPress or Squarespace](https://www.proudlysites.com/guides/outgrowing-wordpress-squarespace/): Five signs a template has run its course, when to stay put, what replaces it, and how to migrate without losing Google rankings.
+- [How to Organize a 15+ Page Service Website So Referrals Don't Hesitate](https://www.proudlysites.com/guides/organizing-multi-service-website/): How to group 10 to 20 services by buyer intent, cap navigation at five or six items, and give each core offering its own page, drawn from the 17-page Smith Cash Family Law build.
+- [Website Retainer vs. Hiring an Agency vs. Doing It Yourself: What Happens After Launch?](https://www.proudlysites.com/guides/website-retainer-vs-agency-vs-diy/): The three ways to keep a business website current after launch: DIY upkeep, a $1,000 to $3,000+ agency retainer, or a dedicated web partner at $250 (Care) or $750 (Growth) a month.
+- [How to Redesign an Established Website Without Losing Your Google Rankings in Raleigh](https://www.proudlysites.com/guides/redesign-without-losing-google-rankings/): The URL inventory, one-to-one 301 redirect map, canonical checks, and 30-day Search Console monitoring that protect rankings during a redesign.
+- [How to Structure a Multi-Location Website Without Breaking Mobile Navigation or Local SEO](https://www.proudlysites.com/guides/multi-location-website-structure/): One dedicated page per location with matching Google Business Profile links, shared menus and catalogs, and per-location ordering or booking links.
 
 ## Services
 

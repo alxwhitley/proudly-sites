@@ -29,6 +29,7 @@ const caseStudies = defineCollection({
       mediaKind: z.enum(["browser", "brand", "mobile"]).optional(),
       mediaPresentation: z.enum(["crop", "natural"]).default("crop"),
       alt: z.string(),
+      guide: z.object({ lead: z.string(), label: z.string(), href: z.string() }).optional(),
     })).length(3),
     quote: z.object({
       text: z.string(),
@@ -77,6 +78,7 @@ const guides = defineCollection({
     targetHub: z.string(),
     secondaryHubs: z.array(z.string()).default([]),
     lateralLinks: z.array(z.string()).default([]),
+    order: z.number().int().default(99),
     status: z.enum(["draft", "published"]),
   }),
 });

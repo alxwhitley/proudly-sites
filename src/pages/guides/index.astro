@@ -8,18 +8,18 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import { getCollection } from "astro:content";
 
 const guides = (await getCollection("guides", ({ data }) => data.status === "published"))
-  .sort((a, b) => b.data.updatedDate.getTime() - a.data.updatedDate.getTime());
+  .sort((a, b) => a.data.order - b.data.order);
 
 const fmt = (d: Date) => d.toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });
 ---
 
 <BaseLayout
   title="Website Strategy Guides for Business Owners | Proudly"
-  description="Plain-English guides for established Raleigh and Triangle businesses on what a custom website costs, when to leave WordPress, and what happens after launch."
+  description="Plain-English guides for established Raleigh and Triangle businesses on website cost, leaving WordPress, organizing services and locations, protecting rankings in a redesign, and life after launch."
 >
   <section class="section guides-hero">
     <h1>Practical Website Guides for Established Businesses</h1>
-    <p class="lead">What a custom website costs in Raleigh, how to tell when a template has run its course, and what to expect after launch. Written from real builds, with dates so you know how current each one is.</p>
+    <p class="lead">What a custom website costs in Raleigh, how to tell when a template has run its course, how to organize services and locations, how to redesign without losing rankings, and what to expect after launch. Written from real builds, with dates so you know how current each one is.</p>
   </section>
 
   <section class="section guides-list-wrap">

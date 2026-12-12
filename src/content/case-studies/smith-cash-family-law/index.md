@@ -30,6 +30,10 @@ features:
     image: ../../../assets/case-studies/smith-cash-family-law/case-study-section2.png
     mediaKind: browser
     alt: Smith Cash Family Law attorney, testimonial, and FAQ sections in a stitched browser frame
+    guide:
+      lead: Running a firm with a dozen or more services? Read
+      label: how to organize a multi-service website
+      href: /guides/organizing-multi-service-website/
   - title: A Reassuring Intake Path
     body: Lead intake was shaped to feel simple and human instead of clinical. Search foundations help high-intent clients find the firm, while the site gives them a clear next step when they arrive.
     image: ../../../assets/case-studies/smith-cash-family-law/case-study-section3.png

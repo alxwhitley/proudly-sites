@@ -71,6 +71,7 @@ const {
         <div class="feature-copy">
           <h2>{feature.title}</h2>
           <p>{feature.body}</p>
+          {feature.guide && <p class="feature-guide">{feature.guide.lead} <a href={feature.guide.href}>{feature.guide.label}</a>.</p>}
         </div>
         {(feature.video || feature.image) && <figure
           class:list={["feature-media", {
@@ -250,6 +251,8 @@ const {
   .feature-row:nth-child(even) .feature-media { grid-column: 1; grid-row: 1; }
   .feature-row:nth-child(even) .feature-copy { grid-column: 2; grid-row: 1; }
   .feature-copy { max-width: 31rem; }
+  .feature-copy .feature-guide { font-size: 15px; margin-top: 16px; }
+  .feature-guide a { text-decoration: underline; text-underline-offset: 3px; }
   .feature-copy h2 {
     font: 500 clamp(32px, 3.1vw, 40px)/1.12 "Fraunces", Georgia, serif;
     letter-spacing: -0.035em;

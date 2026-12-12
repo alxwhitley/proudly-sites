@@ -12,6 +12,9 @@ secondaryHubs:
   - /services/complex-websites/
 lateralLinks:
   - /guides/outgrowing-wordpress-squarespace/
+  - /guides/website-retainer-vs-agency-vs-diy/
+  - /guides/multi-location-website-structure/
+order: 1
 status: published
 summary: "A plain-English look at the four Raleigh pricing tiers, what moves a custom website quote, and what to budget after launch."
 ---
@@ -39,7 +42,7 @@ Four scope decisions account for almost the entire difference between a $6,000 p
 
 - **Page count and service structure:** A clean 8-page site takes far less strategy and writing than a 17-page site covering a dozen distinct practice areas or service lines (like our work organizing 13 family-law practice areas for [Smith Cash Family Law](/work/smith-cash-family-law/)).
 - **Who writes the copy:** Many $3,500 to $5,000 quotes assume you will hand over finished Google Docs for every page. In Raleigh, hiring a senior copywriter or having an agency write 12 to 20 pages typically adds $1,500 to $3,500 to a project.
-- **Operational functionality:** Standard inquiry forms belong in every base build. Multi-location finders, Shopify retail and wholesale portals, online ordering, custom quote calculators, and compliance-sensitive intake workflows move a project into our [Scale tier for complex websites](/services/complex-websites/).
+- **Operational functionality:** Standard inquiry forms belong in every base build. Multi-location finders, Shopify retail and wholesale portals, online ordering, custom quote calculators, and compliance-sensitive intake workflows move a project into our [Scale tier for complex websites](/services/complex-websites/). If you operate more than one location, see our guide on [how to structure a multi-location website](/guides/multi-location-website-structure/) before you compare quotes.
 - **SEO migration and brand polish:** If your current site already ranks locally on Google, preserving those rankings requires URL mapping, 301 redirects, clean canonical tags, and structured data during launch.
 
 ## Why do two Raleigh quotes for the "same" website differ by $15,000?
@@ -50,7 +53,7 @@ On the other end, a $2,000 freelancer quote usually cuts the three steps that ac
 
 ## What should you budget after the website launches?
 
-A website is not a one-time print brochure; hosting, security, search visibility, and business updates continue every month after launch. Across Raleigh, ongoing plans generally land in two buckets depending on whether you want reliable upkeep or active local search growth.
+A website is not a one-time print brochure; hosting, security, search visibility, and business updates continue every month after launch (our guide to [website retainer vs. agency vs. DIY](/guides/website-retainer-vs-agency-vs-diy/) compares the three ways to handle it). Across Raleigh, ongoing plans generally land in two buckets depending on whether you want reliable upkeep or active local search growth.
 
 - **Active Website Care ($150 to $400/month in Raleigh):** Covers hosting, SSL, uptime and security monitoring, and routine text, photo, menu, or team updates without logging into a dashboard. Proudly's [Care plan is $250/month](/services/web-partner/) for up to 2 hours of done-for-you updates with 1-to-2-business-day turnaround.
 - **Ongoing Local SEO & Growth ($750 to $1,500/month in Raleigh):** Adds Google Business Profile management, ongoing keyword and on-page tuning, monthly reporting, and new or refreshed pages built around local buyer questions. Proudly's [Growth plan is $750/month](/services/web-partner/), month to month with 30 days' notice.

@@ -65,4 +65,4 @@ Fast path never relaxes the hard safety rules, preservation of unrelated work, r
 
 ## Open / blocked
 
-- See `plan.md` `## Now` for current priority and `seo.md` for the active SEO/GEO roadmap (Search Console, GBP, Clutch, reviews, Guides #3 to #6; Vital Watch and Jubala case studies parked).
+- See `plan.md` `## Now` for current priority and `seo.md` for the active SEO/GEO roadmap (Search Console, GBP, Clutch, reviews; Guides #3 to #6 built locally in Pass 2B; Vital Watch and Jubala case studies parked).

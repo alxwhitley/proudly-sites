@@ -12,6 +12,9 @@ secondaryHubs:
   - /services/web-partner/
 lateralLinks:
   - /guides/custom-website-cost-raleigh/
+  - /guides/organizing-multi-service-website/
+  - /guides/redesign-without-losing-google-rankings/
+order: 2
 status: published
 summary: "Five signs an established business has outgrown its template, when to stay put, and what replaces an aging WordPress or Squarespace site."
 ---
@@ -26,7 +29,7 @@ Most owners do not wake up thinking about web architecture; they notice friction
 
 1. **You hesitate before sending a referral your URL:** Your real-world work is strong, yet you find yourself adding caveats like "our website is a little outdated, we are working on it."
 2. **Simple changes feel fragile or slow:** Updating a team bio, adding a new service, or changing seasonal hours means fighting a bloated page builder, risking broken mobile spacing, or waiting two weeks on an agency ticket.
-3. **Your offerings no longer fit the template box:** Trying to organize 10 to 20 distinct services, two different buyer audiences, or multiple Triangle locations turns the navigation menu into a maze on a phone screen.
+3. **Your offerings no longer fit the template box:** Trying to organize 10 to 20 distinct services, two different buyer audiences, or multiple Triangle locations turns the navigation menu into a maze on a phone screen (see [how to organize a multi-service website](/guides/organizing-multi-service-website/)).
 4. **WordPress plugin rot and speed drag:** Every month brings another security alert, broken contact form, or conflicting plugin update, and mobile pages feel sluggish on cellular connections.
 5. **You cannot connect real business workflows cleanly:** Adding online ordering, wholesale buyer portals, custom quote flows, or clean Google Ads conversion tracking requires fragile third-party widgets that clash with your brand.
 
@@ -55,7 +58,7 @@ If your business mainly needs a clean, authoritative multi-page redesign, that f
 
 The biggest fear established owners have about leaving WordPress is losing years of local Google visibility. Done sloppily, a redesign can tank rankings overnight; done properly, a migration preserves your authority and improves how both Google and AI assistants read your pages.
 
-Every clean migration follows four non-negotiable steps before the new domain DNS switches over:
+Our full walkthrough is in [how to redesign a website without losing your Google rankings](/guides/redesign-without-losing-google-rankings/). Every clean migration follows four non-negotiable steps before the new domain DNS switches over:
 1. **Inventory every indexed URL** from Google Search Console and your existing sitemap so zero ranking pages disappear quietly.
 2. **Map one-to-one 301 redirects** from every retired or renamed URL to its closest live equivalent on the new site.
 3. **Preserve and tighten on-page signals** (phrase-first titles, single H1s, trailing-slash canonicals, clean `LocalBusiness` and `Service` structured data).
