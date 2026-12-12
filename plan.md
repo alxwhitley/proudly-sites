@@ -109,6 +109,11 @@ Handoff from the 2026-08-06 overnight Services + Work run (branch `overnight/ser
 
 ## Recent
 
+### [Saturday Dec 12, 2026] · Code · WORK (favicon swap, uncommitted)
+- **Did:** Replaced the generic favicon with the script "P" from `public/images/proudly-logo.png` (black on a white rounded tile so it reads in dark-mode tabs). New `favicon.ico` (16/32/48), `favicon-32.png`, `icon-192.png`, `icon-512.png`, `apple-touch-icon.png` in `public/`; deleted old `favicon.svg`; `BaseLayout.astro` now links ico, 32px png, 192px png, and apple-touch-icon.
+- **Verified:** `npm run build` clean; icon links present in built `dist/index.html`. Not yet checked on production or committed.
+- **Decided:** Used the "P" alone, not the full wordmark, which is illegible at 16px.
+
 ### [Saturday Dec 12, 2026] · Code · WORK (Pass 2B, shipped `f445670`)
 - **Did:** Added Guides #3 to #6 from the vault drafts (H1 stripped since the template renders it; `summary` written; `status: published`). New optional `order` field in the guides schema so `/guides/` lists all six in reading order instead of by date. Lateral links wired into Guides #1 and #2 (body and frontmatter). Optional `guide` link on `ServiceHub` claims and on case-study features, used by complex-websites, web-partner, and Smith Cash. `llms.txt`, `seo.md`, `structure.md`, `AGENTS.md`, `CLAUDE.md` synced.
 - **Verified:** `npm run build` clean, 20 sitemap URLs; all three tests pass; at 1440 and 390 px there is 0 horizontal overflow on `/guides/`, the four new guides, both hubs, and Smith Cash; all six guides have Article, BreadcrumbList, ProfessionalService JSON-LD, no FAQPage or AggregateRating, 0 em dashes, 0 non-trailing-slash or broken internal links.
