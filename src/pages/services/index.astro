@@ -12,36 +12,32 @@
 */
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import smithCashImage from "../../assets/case-studies/smith-cash-family-law/hero.jpeg";
+import vitalWatchImage from "../../assets/case-studies/vital-watch/section2.png";
 import searchConsoleImage from "../../assets/services/ai-and-search-visibility/search-console-performance.jpeg";
-import legacyImage from "../../assets/case-studies/legacy-renovations/bathroom-service.webp";
 import { services } from "../../data/services";
 
 const claims = [
   {
-    title: "Branding",
-    href: "/services/branding",
-    heading: "A brand people trust before you say a word",
-    description: "Color, type, and voice built around how your clients actually decide, so the right person feels they are in good hands the moment they land. The brand you approve is the brand that reaches your clients, because nothing gets handed to another team to reinterpret.",
-    cta: "See the branding work",
+    heading: "Build the site your business has earned",
+    description: "For established Triangle businesses that have outgrown a template. I plan 10 to 20 pages, write every word from our conversations, and build a fast custom site that is not WordPress. $6,000 to $10,000.",
+    cta: "See Build",
+    href: "/services/custom-websites/",
     image: smithCashImage.src,
-    imageAlt: "The Smith Cash Family Law website, brand carried through calm, trustworthy design",
+    imageAlt: "The Smith Cash Family Law website, warm and steady rather than stuffy",
   },
   {
-    title: "Web Design",
-    href: "/services/web-design",
-    heading: "Design that makes the right people stop and stay",
-    description: "Every page built around your client’s problem and how you solve it, so the person who was already told to call you arrives and thinks, yes, this is the one. You get design, brand, and build from the same person, so the page that stops people is never fighting a build it can’t rely on.",
-    cta: "See the web design work",
-    extraLink: { href: "/services/website-design-for-remodelers", label: "Website design for remodelers" },
-    image: legacyImage.src,
-    imageAlt: "Legacy Renovations tub-to-shower conversion page with a finished bathroom and renovation service menu",
+    heading: "Scale when the business itself is complicated",
+    description: "Several locations, an online store, ordering, sensitive intake, or more than one audience. Scale is Build plus the systems that make all of that work online. From $12,000.",
+    cta: "See Scale",
+    href: "/services/complex-websites/",
+    image: vitalWatchImage.src,
+    imageAlt: "Vital Watch service pages shown in a stitched browser frame",
   },
   {
-    title: "Search & AI Visibility",
-    href: "/services/ai-and-search-visibility",
-    heading: "Built to be found when someone searches for you",
-    description: "I organize your services into pages with descriptive titles, clear headings, and links between related work. That helps people and search tools understand what your business offers.",
-    cta: "See Search & AI Visibility",
+    heading: "Partner with the person who built it",
+    description: "Care is $250 a month for hosting, security, and routine updates. Growth is $750 a month and adds local SEO, Google Business Profile management, and a new or refreshed page every month. Month to month, and the site stays yours.",
+    cta: "See Partner",
+    href: "/services/web-partner/",
     image: searchConsoleImage.src,
     imageAlt: "Google Search Console showing clicks and impressions for a client website",
   },
@@ -49,18 +45,12 @@ const claims = [
 ---
 
 <BaseLayout
-  title="Website Design and Branding Services | Proudly Sites"
-  description="Explore branding, web design, and search services for growing businesses. Work directly with Alex Whitley in Raleigh on the parts your business needs."
+  title="Build, Scale & Partner Web Services | Proudly Sites"
+  description="Custom websites, complex builds, and ongoing care for established Raleigh businesses. Build from $6,000, Scale from $12,000, Partner from $250 a month."
 >
   <section class="section services-hero">
-    <!--
-      THESIS: three services are three parts of one job carried by one person; refuse the interchangeable "à la carte tiles" card grid.
-      OWN-WORLD: the homepage's Grounded Workshop, inherited whole - Warm Cream ground, Espresso Black close, Fraunces headings on Lato text, one Burnt Terracotta accent, one stacked-shadow CTA.
-      STORY: a founder weighing what they need reads one confident statement, scans three plainly-named parts of one job, then opens the part that fits or takes the ask.
-      FORM: editorial index (masthead thesis + hairline-ruled service rows), established-world extension, no concept roll.
-    -->
-    <h1>One person. Your brand, your<br />site, and how you&rsquo;re found.</h1>
-    <p class="lead">I shape how your business looks, write and build your website, and organize it so customers and search tools can find what you offer. Explore the services below, <a href="/pricing/">see pricing</a>, or <a href="/contact/">start a conversation</a>.</p>
+    <h1>One Raleigh Web Partner: Build, Scale, and Maintain</h1>
+    <p class="lead">I build custom websites for established Triangle businesses, take on the complicated ones, and stay on as your web partner after launch. Pick the part that fits, <a href="/pricing/">see pricing</a>, or <a href="/contact/">start a conversation</a>.</p>
   </section>
 
   <section class="section svc-index-wrap">
@@ -91,7 +81,6 @@ const claims = [
             <p>{c.description}</p>
             <div class="claim-links">
               <a class="claim-link" href={c.href}>{c.cta} &rarr;</a>
-              {c.extraLink && <a class="claim-link" href={c.extraLink.href}>{c.extraLink.label} &rarr;</a>}
             </div>
           </div>
         </article>
@@ -102,7 +91,7 @@ const claims = [
   <section class="closing-cta">
     <h2>Your Work Deserves a Website That<br />Proves It</h2>
     <p>Send a message about your business. You&rsquo;ll hear back from me, not a sales team, within a day, with honest advice on whether a new site is even the right move.</p>
-    <a class="primary-button" href="/contact">Get in Touch</a>
+    <a class="primary-button" href="/contact/">Start a project</a>
   </section>
 </BaseLayout>
 
@@ -123,7 +112,7 @@ const claims = [
     letter-spacing: -0.03em;
     text-wrap: balance;
     margin: 0 0 24px;
-    max-width: 20ch;
+    max-width: 22ch;
   }
   .services-hero .lead {
     font-size: 20px;

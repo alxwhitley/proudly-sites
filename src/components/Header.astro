@@ -7,16 +7,15 @@
   in BaseLayout's script.
 */
 import { services } from "../data/services";
-import { studios } from "../data/studios";
 import { getCollection } from "astro:content";
 
-const contactLabel = Astro.url.pathname === "/" ? "Start a project" : "Get in Touch";
+const contactLabel = "Start a project";
 
 const caseStudies = (await getCollection("caseStudies", ({ data }) => data.status === "published"))
   .sort((a, b) => a.data.order - b.data.order)
   .map(({ data }) => ({
     title: data.title,
-    href: `/work/${data.slug}`,
+    href: `/work/${data.slug}/`,
     tag: data.location ? `${data.niche} · ${data.location}` : data.niche,
   }));
 ---
@@ -24,7 +23,7 @@ const caseStudies = (await getCollection("caseStudies", ({ data }) => data.statu
   <a class="wordmark" href="/" aria-label="Proudly Sites home"><img src="/images/proudly-logo.png" alt="Proudly Sites" /></a>
   <nav aria-label="Primary navigation" class="primary-nav">
     <div class="nav-item">
-      <a class="nav-trigger" href="/work">Work</a>
+      <a class="nav-trigger" href="/work/">Work</a>
       <div class="nav-dropdown">
         <ul>
           {caseStudies.map((c) => (
@@ -36,11 +35,11 @@ const caseStudies = (await getCollection("caseStudies", ({ data }) => data.statu
             </li>
           ))}
         </ul>
-        <a class="dd-seeall" href="/work">See all case studies &rarr;</a>
+        <a class="dd-seeall" href="/work/">See all case studies &rarr;</a>
       </div>
     </div>
     <div class="nav-item">
-      <a class="nav-trigger" href="/services">Services</a>
+      <a class="nav-trigger" href="/services/">Services</a>
       <div class="nav-dropdown">
         <ul>
           {services.map((s) => (
@@ -52,49 +51,34 @@ const caseStudies = (await getCollection("caseStudies", ({ data }) => data.statu
             </li>
           ))}
         </ul>
-        <div class="dd-studios">
-          <ul>
-            {studios.map((s) => (
-              <li>
-                <a href={s.href}>
-                  <span class="dd-eyebrow">Studios</span>
-                  <span class="dd-title">{s.title}</span>
-                  <span class="dd-desc">{s.teaser}</span>
-                </a>
-              </li>
-            ))}
-          </ul>
-        </div>
       </div>
     </div>
-    <a href="/pricing">Pricing</a>
-    <a href="/about">About</a>
+    <a href="/pricing/">Pricing</a>
+    <a href="/about/">About</a>
   </nav>
-  <a class="nav-cta" href="/contact">{contactLabel}</a>
+  <a class="nav-cta" href="/contact/">{contactLabel}</a>
   <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
     <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
     <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
   </button>
   <div class="mobile-menu" id="mobile-menu" hidden>
     <div class="mobile-nav-item">
-      <a href="/work">Work</a>
+      <a href="/work/">Work</a>
       <button class="mobile-caret" type="button" aria-label="Show Work menu" aria-expanded="false" aria-controls="mobile-sub-work"><span aria-hidden="true">&#8964;</span></button>
     </div>
     <div class="mobile-submenu" id="mobile-sub-work" hidden>
       {caseStudies.map((c) => <a href={c.href}>{c.title}</a>)}
-      <a href="/work">See all case studies &rarr;</a>
+      <a href="/work/">See all case studies &rarr;</a>
     </div>
     <div class="mobile-nav-item">
-      <a href="/services">Services</a>
+      <a href="/services/">Services</a>
       <button class="mobile-caret" type="button" aria-label="Show Services menu" aria-expanded="false" aria-controls="mobile-sub-services"><span aria-hidden="true">&#8964;</span></button>
     </div>
     <div class="mobile-submenu" id="mobile-sub-services" hidden>
       {services.map((s) => <a href={s.href}>{s.title}</a>)}
-      <div class="mobile-studio-divider" aria-hidden="true"></div>
-      {studios.map((s) => <a href={s.href}>{s.title}</a>)}
     </div>
-    <a href="/pricing">Pricing</a>
-    <a href="/about">About</a>
-    <a class="primary-button" href="/contact">{contactLabel}</a>
+    <a href="/pricing/">Pricing</a>
+    <a href="/about/">About</a>
+    <a class="primary-button" href="/contact/">{contactLabel}</a>
   </div>
 </header>

@@ -45,7 +45,7 @@ homepage:
     - Before/After Portfolio
     - Service-Based Navigation
   quoteExcerpt: “The design looks amazing, the site runs smoothly, and everything was completed on time.”
-  quoteCite: Tony R. — Legacy Renovations
+  quoteCite: Tony R., Legacy Renovations
 ---
 
 Case-study content is stored in frontmatter because the shared presentation renders each narrative section from structured fields.

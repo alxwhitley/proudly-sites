@@ -28,7 +28,7 @@ const projectFromCase = (slug: string) => {
     tags: item.homepage.tags,
     quote: item.homepage.quoteExcerpt,
     author: item.homepage.quoteCite,
-    href: `/work/${item.slug}`,
+    href: `/work/${item.slug}/`,
   };
 };
 
@@ -42,17 +42,16 @@ const projects = [
     image: vitalWatchHomepage,
     imageAlt: "Vital Watch healthcare website shown as a stitched browser-page composition",
     tags: ["Full Brand Launch", "Custom Nav", "Healthcare Partners Portal", "SEO"],
-    href: "/work",
+    href: "/work/",
     liveUrl: "https://www.vitalwatch24.com/",
   },
-  projectFromCase("legacy-renovations"),
 ];
 
 const process = [
   ["We Talk, Founder to Founder", "Tell me what’s changing in your business. You’ll hear back from me directly, within a day, with honest advice on whether a new site is even the right move."],
   ["Strategy Before Design", "We decide who you want to reach and what they need to find, whether that’s an example of your work or directions to your newest location."],
   ["You See Real Pages", "No abstract wireframes. You review the actual site as it comes together, and changes come straight from me."],
-  ["Yours at Launch", "The site and domain are yours. With the Care plan, you can email or text me a change to your hours, wording, or photos and I’ll update the site."],
+  ["Yours at Launch", "The site and domain are yours. With a Partner plan, you can email or text me a change to your hours, wording, or photos and I’ll update the site."],
 ];
 
 const testimonials = [
@@ -63,8 +62,8 @@ const testimonials = [
 ---
 
 <BaseLayout
-  title="Web Partner for Growing Businesses | Proudly Sites"
-  description="Work directly with Alex Whitley in Raleigh on branding, copywriting, web design, and strategy for Google and AI search as your business grows."
+  title="Raleigh Web Partner for Established Businesses | Proudly"
+  description="Proudly Sites is a dedicated Raleigh web partner for established Triangle businesses: custom websites, complex builds, and ongoing care with local SEO."
 >
   <!--
   THESIS: Reproduce the current Proudly Sites homepage as the trusted artifact; refuse a new agency-template interpretation.
@@ -76,10 +75,10 @@ const testimonials = [
   -->
   <section class="hero">
     <p class="booking-tag">Now booking projects for Q1 2027</p>
-    <h1>Get known for the work<br /> you want <em>more of.</em></h1>
-    <p class="hero-copy">As your web partner, I get to know your business and help it grow over time. From your website to photography, video, and Google Ads, you have one person to turn to as your business evolves.</p>
+    <h1>Custom websites for established <em>Raleigh businesses.</em></h1>
+    <p class="hero-copy">I’m a dedicated Raleigh web partner for established Triangle businesses. I build the custom website, take on the complicated ones, and stay on after launch to keep it current and showing up in local search. One person, start to finish.</p>
     <div class="hero-actions">
-      <Button href="/contact">Start a project</Button>
+      <Button href="/contact/">Start a project</Button>
       <a class="phone" href="tel:+19196348169">(919) 634-8169</a>
     </div>
   </section>
@@ -87,7 +86,7 @@ const testimonials = [
   <ClientProof />
 
   <section class="work section" id="work">
-    <div class="section-heading rv"><h2>Their Craft, Presented Well</h2></div>
+    <div class="section-heading rv"><h2>Complex Businesses, Presented Well</h2></div>
     <div class="projects">
       {projects.map((project, index) => (
         <article class:list={["project", "rv", { reverse: index % 2 === 1 }]}>
@@ -118,7 +117,7 @@ const testimonials = [
 
   <section class="about section" id="about">
     <div class="about-inner">
-      <img class="about-photo rv" src="/images/alex-whitley.jpeg" alt="Alex Whitley in his Raleigh studio" loading="lazy" />
+      <img class="about-photo rv" src="/images/alex-whitley.jpeg" alt="Portrait of Alex Whitley, founder of Proudly Sites in Raleigh, NC" loading="lazy" />
       <div class="about-copy">
         <h2 class="rv">Hi, I’m Alex. Your project never gets handed off.</h2>
         <p class="about-lead rv">Proudly Sites is a one-person studio in Raleigh. When you work with me, the person on the discovery call is the same person writing your copy, designing your pages, and answering your emails. No account managers, no junior designers, no telephone game.</p>
@@ -128,17 +127,17 @@ const testimonials = [
           <div><b>Clear pricing, agreed upfront</b><span>No surprise invoices, ever.</span></div>
           <div><b>Raleigh-based</b><span>Local, reachable, invested in Triangle businesses.</span></div>
         </div>
-        <Button href="/contact" class="about-cta rv">Start a project</Button>
+        <Button href="/contact/" class="about-cta rv">Start a project</Button>
       </div>
     </div>
   </section>
 
   <section class="services section" id="services">
-    <div class="section-heading centered rv"><h2>Strategy, Copy, and Design, In-House</h2></div>
+    <div class="section-heading centered rv"><h2>Build, Scale, and Partner</h2></div>
     <div class="service-grid stagger">
-      <article><span class="service-icon">◎</span><h3>Branding</h3><p>Color, type, and a voice that feel like your business. If you want me to photograph your team or film a finished job, I can quote that separately.</p></article>
-      <article><span class="service-icon">▣</span><h3>Web Design</h3><p>Design that makes the right people stop and stay. Every section built around your client’s problem and how you solve it.</p><a href="/services/web-design/">Explore web design →</a></article>
-      <article><span class="service-icon">⌁</span><h3>Search &amp; AI Visibility</h3><p>I give each service a clear page and answer the questions clients ask before they call. That gives search engines and AI assistants specific information about your work.</p></article>
+      <article><span class="service-icon">▣</span><h3>Build: Custom Websites</h3><p>Multi-page custom sites for established businesses that have outgrown a template. Copy written for you, a fast build, and local search foundations. $6,000 to $10,000.</p><a href="/services/custom-websites/">Explore Build →</a></article>
+      <article><span class="service-icon">◎</span><h3>Scale: Complex Builds</h3><p>Multi-location, commerce, and custom intake for businesses with real complexity, including Shopify, ordering, and HIPAA-aware workflows. From $12,000.</p><a href="/services/complex-websites/">Explore Scale →</a></article>
+      <article><span class="service-icon">⌁</span><h3>Partner: Care &amp; Local SEO</h3><p>Hosting, security, and routine updates for $250 a month. Add local SEO and Google Business Profile management for $750 a month.</p><a href="/services/web-partner/">Explore Partner →</a></article>
     </div>
   </section>
 
@@ -161,7 +160,7 @@ const testimonials = [
   <section class="closing-cta">
     <h2>Your Work Deserves a Website That<br />Proves It</h2>
     <p>Send a message about your business. You’ll hear back from me, not a sales team, within a day, with honest advice on whether a new site is even the right move.</p>
-    <Button href="/contact">Start a project</Button>
+    <Button href="/contact/">Start a project</Button>
     <small>Explore <a href="/pricing/">pricing</a> or see the <a href="/work/">work</a>.</small>
   </section>
 </BaseLayout>

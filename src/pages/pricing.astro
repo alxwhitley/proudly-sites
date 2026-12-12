@@ -13,30 +13,30 @@ import InquiryForm from "../components/InquiryForm.astro";
 
 const faqs = [
   {
-    q: "How much does a website cost from Proudly Sites?",
-    a: "Most projects land between $4,000 and $8,000. Larger or more involved projects, like a full restructure or a custom booking system, run $10,000 and up. Every project is scoped and priced before you commit, so you'll know your number going in.",
+    q: "How much does a custom website cost in Raleigh?",
+    a: "Build projects, which are custom multi-page websites and redesigns, run $6,000 to $10,000. Most land between $6,500 and $8,500. Scale projects, which add multiple locations, commerce, or custom intake, start at $12,000. Every project is scoped and priced before you commit, so you know your number going in.",
   },
   {
-    q: "What decides where my project lands in that range?",
+    q: "What decides where my project lands?",
     a: [
       "Page count. A tighter site costs less than one built to cover every service and location you offer.",
-      "Starting point. A rebuild of what you already have costs less than a full restructure built around new research into what people are searching for.",
-      "Forms and backend. Simple contact and inquiry forms are part of most projects. Booking systems, custom calculators, and anything wired to a live backend add scope.",
+      "Starting point. A redesign of what you already have costs less than a full restructure built around new research into what people search for.",
+      "Systems. Simple inquiry forms are part of most projects. Multiple locations, Shopify retail or wholesale, ordering, quote flows, and sensitive intake move a project into Scale.",
     ],
   },
   {
     q: "What's included in every project?",
     a: [
-      "All copy written for you, for every page. You review and approve, you don't write anything.",
-      "Keyword research before anything is designed, plus complete on-page SEO: titles, headings, meta descriptions, image alt text, and internal linking.",
-      "Unlimited revision rounds until you're happy with what's built.",
-      "I handle the domain transfer and set up redirects when page addresses change, so people following old links can still reach you.",
+      "All copy written for you, for every page, from interviews. You review and approve. You don't write anything.",
+      "Local search and AI-search foundations: keyword research, titles, headings, meta descriptions, image alt text, and internal linking.",
+      "Revision rounds until you're happy with what's built.",
+      "I handle the domain move and set up redirects when page addresses change, so people following old links can still reach you.",
       "One person on the work, start to finish. No handoffs to a junior designer or an offshore team.",
     ],
   },
   {
     q: "What do you need from me?",
-    a: "Tell me which services matter most and what clients ask before they call. Share any photos or brand materials you already have. If you’d like me to photograph your work or make a video, I’ll quote that separately. I write the copy, design the site, and build it. You review the actual pages, flag anything that feels off, and approve them before launch.",
+    a: "Tell me which services matter most and what clients ask before they call. Share any photos or brand materials you already have. I write the copy, design the site, and build it. You review the actual pages, flag anything that feels off, and approve them before launch.",
   },
   {
     q: "Do you charge by the hour?",
@@ -44,15 +44,19 @@ const faqs = [
   },
   {
     q: "How long does it take?",
-    a: "We agree on a launch window when we set the scope. The number of pages, any booking tools, and the time you need to review the site all shape that date.",
+    a: "We agree on a launch window when we set the scope. The number of pages, any commerce or ordering systems, and the time you need to review the site all shape that date.",
+  },
+  {
+    q: "What do Care and Growth include?",
+    a: "Care is $250 a month: hosting, security, uptime and speed monitoring, and up to 2 hours a month of done-for-you updates, handled in 1 to 2 business days. Growth is $750 a month: everything in Care plus local SEO and AI-search visibility, Google Business Profile management, one strategic page or revenue-page refresh a month, a monthly report, and a quarterly call.",
   },
   {
     q: "How long do Care and Growth run?",
-    a: "Care and Growth are both month to month. Cancel any time with 30 days' notice, and your site and domain stay yours. Your rates hold for your first 12 months.",
+    a: "Both are month to month. Cancel any time with 30 days' notice, and your site and domain stay yours. Your rates hold for your first 12 months.",
   },
   {
     q: "Will I be able to edit the site myself?",
-    a: "With Care or Growth, you can send changes directly to me and I’ll update the site. If you'd rather have direct access to edit the site yourself, that's available too. Just let me know and it's part of your plan.",
+    a: "With Care or Growth, you can send changes directly to me and I'll update the site. If you'd rather have direct access to edit the site yourself, that's available too. Just let me know.",
   },
 ];
 
@@ -71,51 +75,52 @@ const testimonials = [
   },
 ];
 
-// Service schema: priceRange numbers must stay in lockstep with the hero ledger
-// and the FAQ's first answer ("$4,000 and $8,000"). Update all together if the
-// band ever changes.
-const pageUrl = new URL("/pricing", Astro.site).toString();
+// Service schema: priceRange must stay in lockstep with the Build band shown in the
+// hero ledger and the first FAQ answer. Update all together if the band changes.
+const pageUrl = "https://www.proudlysites.com/pricing/";
 const serviceSchema = {
   "@context": "https://schema.org",
   "@type": "Service",
   name: "Custom Website Design & Development",
   provider: {
-    "@type": "Organization",
+    "@type": "ProfessionalService",
     name: "Proudly Sites",
-    url: Astro.site?.toString() ?? "https://proudlysites.com",
+    url: "https://www.proudlysites.com/",
   },
-  description: "Website strategy, copy, design, and development, scoped and priced before work begins. Monthly support is optional.",
-  priceRange: "$4,000-$8,000",
+  areaServed: ["Raleigh", "Cary", "Durham", "Chapel Hill", "Wake Forest", "Wake County", "North Carolina"],
+  description: "Custom website strategy, copy, design, and development for established Triangle businesses, scoped and priced before work begins. Monthly Partner plans are optional.",
+  priceRange: "$6,000-$10,000",
   url: pageUrl,
 };
 ---
 
 <BaseLayout
-  title="Website Design Pricing | Proudly Sites"
-  description="What a Proudly Sites project costs. Most projects land between $4,000 and $8,000, scoped and priced before you commit."
+  title="Custom Website Pricing in Raleigh, NC | Proudly Sites"
+  description="Build is $6,000 to $10,000. Scale starts at $12,000. Care is $250 a month and Growth is $750 a month. Flat prices, agreed up front, before any work begins."
 >
   <script type="application/ld+json" set:html={JSON.stringify(serviceSchema)} />
 
   <section class="section pricing">
     <div class="pricing-grid">
       <aside class="pricing-aside">
-        <h1>Every project gets its own number.</h1>
-        <p class="lead">Most website projects land between $4,000 and $8,000. I plan the pages with you, write the copy, design the site, and build it. We agree on the scope and price before work begins.</p>
-        <p><a href="/services/web-design/">See what goes into the work →</a> &nbsp; <a href="/work/legacy-renovations/">See a client project →</a></p>
+        <h1>Clear, Flat Pricing for Custom Raleigh Websites</h1>
+        <p class="lead">Every project gets its own number, agreed before work begins. I plan the pages with you, write the copy, design the site, and build it. Then, if you'd like, I stay on as your web partner.</p>
+        <p><a href="/services/custom-websites/">See what Build includes →</a> &nbsp; <a href="/work/smith-cash-family-law/">See a client project →</a></p>
 
         <ul class="price-ledger">
           <li>
-            <span class="ledger-label">Most projects</span>
-            <span class="ledger-value">$4,000 to $8,000</span>
+            <span class="ledger-label">Build</span>
+            <span class="ledger-value">$6,000 to $10,000</span>
+            <span class="ledger-caption">Custom websites and redesigns, usually 10 to 20 pages. Most land between $6,500 and $8,500.</span>
           </li>
           <li>
-            <span class="ledger-label">Larger builds</span>
-            <span class="ledger-value">$10,000 and up</span>
-            <span class="ledger-caption">Full restructures, custom booking systems, and sites built to serve several audiences at once.</span>
+            <span class="ledger-label">Scale</span>
+            <span class="ledger-value">$12,000 and up</span>
+            <span class="ledger-caption">Multi-location, commerce, custom intake, and HIPAA-aware workflows. Typical projects run $12,000 to $20,000 or more. <a href="/services/complex-websites/">See what Scale includes →</a></span>
           </li>
         </ul>
 
-        <p class="pricing-note">We can use photos you already have, or I can quote photography or video separately. For ongoing updates, see the <a href="#after-launch">Care and Growth plans</a>.</p>
+        <p class="pricing-note">After launch, <a href="#after-launch">Partner plans</a> start at $250 a month.</p>
       </aside>
 
       <div class="pricing-form-card">
@@ -159,30 +164,31 @@ const serviceSchema = {
   </section>
 
   <section class="section after-launch" id="after-launch" aria-labelledby="after-launch-title">
-    <h2 id="after-launch-title">After launch</h2>
-    <p>Your site and domain are yours. If you’d like me to keep the site up to date, both plans run month to month.</p>
+    <h2 id="after-launch-title">Partner: after launch</h2>
+    <p>Your site and domain are yours. If you'd like the person who built the site to keep it current and visible in local search, both plans run month to month with 30 days' notice. <a href="/services/web-partner/">See how Partner works →</a></p>
     <div class="plan-grid">
       <article class="plan-card">
-        <h3>Care Plan</h3>
-        <p class="plan-price">$120 <span>a month</span></p>
+        <h3>Care</h3>
+        <p class="plan-price">$250 <span>a month</span></p>
         <p>Email or text me when your hours change, you have new photos, or you want to post an announcement.</p>
         <ul>
-          <li>Unlimited text and photo updates, typically within 1 to 2 business days</li>
           <li>Hosting, SSL, and platform costs included</li>
-          <li>Maintenance, security updates, and uptime monitoring</li>
+          <li>Security, uptime, and speed monitoring</li>
+          <li>Up to 2 hours a month of done-for-you updates, handled in 1 to 2 business days</li>
         </ul>
       </article>
       <article class="plan-card">
-        <h3>Growth Plan</h3>
-        <p class="plan-price">$350 <span>a month</span></p>
-        <p>Everything in Care, plus ongoing work on your search presence.</p>
+        <h3>Growth</h3>
+        <p class="plan-price">$750 <span>a month</span></p>
+        <p>Everything in Care, plus ongoing work on your local search presence.</p>
         <ul>
-          <li>One new page or article a month, keyword research, and on-page optimization</li>
-          <li>Google Business Profile posts, photos, hours, service updates, and review monitoring</li>
-          <li>A monthly search report and a quarterly call with me</li>
+          <li>Local SEO and AI-search visibility work, and Google Business Profile management</li>
+          <li>One strategic page or article, or one revenue-page refresh, each month</li>
+          <li>A monthly report and a quarterly call with me</li>
         </ul>
       </article>
     </div>
+    <p class="addons-note"><b>Partner-only add-ons.</b> Active web partners can add local Google Search Ads ($500 to $750 a month flat, with ad spend paid to Google directly) or a Monthly Local Visibility Capture ($1,000 to $1,500 a month). Neither is sold on its own.</p>
   </section>
 
   <section class="section testimonials">
@@ -361,6 +367,7 @@ const serviceSchema = {
     display: flex;
     flex-direction: column;
   }
+  .addons-note { margin: 28px 0 0; color: var(--muted); font-size: 15px; line-height: 1.6; max-width: 62ch; }
   .plan-card h3 { margin: 0; font: 700 20px/1.3 "Lato", sans-serif; }
   .plan-card .plan-price {
     margin: 12px 0 20px;

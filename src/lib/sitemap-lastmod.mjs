@@ -15,11 +15,9 @@ const STATIC_SOURCES = {
   "/contact/": ["src/pages/contact.astro"],
   "/pricing/": ["src/pages/pricing.astro"],
   "/services/": ["src/pages/services/index.astro"],
-  "/services/branding/": ["src/pages/services/branding.astro"],
-  "/services/web-design/": ["src/pages/services/web-design.astro"],
-  "/services/ai-and-search-visibility/": ["src/pages/services/ai-and-search-visibility.astro"],
-  "/services/website-design-for-remodelers/": ["src/pages/services/website-design-for-remodelers.astro"],
-  "/studios/church-studio/": ["src/pages/studios/church-studio.astro"],
+  "/services/custom-websites/": ["src/pages/services/custom-websites.astro", "src/components/ServiceHub.astro"],
+  "/services/complex-websites/": ["src/pages/services/complex-websites.astro", "src/components/ServiceHub.astro"],
+  "/services/web-partner/": ["src/pages/services/web-partner.astro", "src/components/ServiceHub.astro"],
   "/work/": ["src/pages/work/index.astro"],
 };
 

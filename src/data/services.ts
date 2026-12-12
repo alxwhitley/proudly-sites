@@ -1,20 +1,20 @@
 export const services = [
   {
-    title: "Branding",
-    href: "/services/branding",
-    outcome: "A brand people trust before you say a word.",
-    teaser: "Identity, voice, and the brand your design expresses.",
+    title: "Build: Custom Websites",
+    href: "/services/custom-websites/",
+    outcome: "A custom website for an established business that has outgrown a template. $6,000 to $10,000.",
+    teaser: "Custom websites and redesigns, $6,000 to $10,000.",
   },
   {
-    title: "Web Design",
-    href: "/services/web-design",
-    outcome: "Design that makes the right people stop and stay.",
-    teaser: "The design that makes the right people stop and stay.",
+    title: "Scale: Complex Builds",
+    href: "/services/complex-websites/",
+    outcome: "Multi-location, commerce, and custom intake for businesses with real complexity. $12,000 and up.",
+    teaser: "Multi-location, commerce, and custom builds, from $12,000.",
   },
   {
-    title: "Search & AI Visibility",
-    href: "/services/ai-and-search-visibility",
-    outcome: "Built to be found when someone searches for you.",
-    teaser: "Service pages and answers your customers can find and search tools can read.",
+    title: "Partner: Care & Local SEO",
+    href: "/services/web-partner/",
+    outcome: "Your Raleigh web partner after launch. Care is $250 a month. Growth is $750 a month.",
+    teaser: "Ongoing care and local SEO, from $250 a month.",
   },
 ];

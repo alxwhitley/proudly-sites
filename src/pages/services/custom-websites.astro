@@ -1,0 +1,82 @@
+---
+/*
+  Build hub (/services/custom-websites/). Custom Websites & Redesigns, $6,000 to $10,000.
+  Replaces /services/web-design/ and /services/branding/ (301). Template: ServiceHub.
+*/
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import ServiceHub from "../../components/ServiceHub.astro";
+import smithCashPages from "../../assets/case-studies/smith-cash-family-law/case-study-section2.png";
+import smithCashIntake from "../../assets/case-studies/smith-cash-family-law/case-study-section3.png";
+import vitalWatchHome from "../../assets/case-studies/vital-watch/section1.png";
+
+const scan = [
+  { label: "Architecture", text: "A multi-page site, usually 10 to 20 pages, organized around how your customers decide rather than how your company is organized." },
+  { label: "Copywriting", text: "Every page written from interviews with you. You review and approve. You never write a word or fill out a questionnaire." },
+  { label: "Look and feel", text: "A visual and brand refresh when your current look is holding the business back, built into the project instead of sold as a separate engagement." },
+  { label: "Build", text: "A fast, custom site that is not WordPress. No plugins to update, no theme to outgrow, and you own the site and the domain." },
+  { label: "Search foundations", text: "Page titles, headings, internal links, and structured data set up for Google and for AI search tools from the first day." },
+  { label: "Migration", text: "Your domain moves over cleanly. Old addresses redirect to the new pages so the rankings and links you have earned are not lost." },
+];
+
+const claims = [
+  {
+    heading: "Seventeen pages, organized for a worried reader",
+    body: "Smith Cash Family Law covers 13 practice areas. A client in a hard season should not have to guess which page is theirs. I grouped the pages around the situations people arrive with, then added attorney introductions, real client outcomes, and plain answers to common questions.",
+    image: smithCashPages,
+    alt: "Smith Cash Family Law attorney, testimonial, and FAQ sections in a stitched browser frame",
+    href: "/work/smith-cash-family-law/",
+    cta: "See the Smith Cash project",
+  },
+  {
+    heading: "Two audiences, one clear site",
+    body: "Vital Watch is a home nursing service that has to speak to patients and families, and also to the clinicians who refer them. The build has service pages and an FAQ for families, a referral system for healthcare partners, and intake designed with HIPAA in mind from the start.",
+    image: vitalWatchHome,
+    alt: "Vital Watch healthcare website homepage shown in a stitched browser frame",
+    href: "/work/",
+    cta: "See the work",
+  },
+  {
+    heading: "A next step that feels simple",
+    body: "On the Smith Cash site, the contact path is a short callback request instead of a long form. The goal on every build is the same: after a visitor decides you are the right call, nothing on the page makes them reconsider.",
+    image: smithCashIntake,
+    alt: "Smith Cash Family Law contact form and footer in a stitched browser frame",
+  },
+];
+
+const qa = [
+  { q: "How much does a custom website cost in Raleigh?", a: "Build projects run $6,000 to $10,000, and most land between $6,500 and $8,500. The number depends on page count, how much of the content is new, and whether you need forms or integrations beyond a standard inquiry path. You get a flat price before any work begins." },
+  { q: "Will I have to write the copy?", a: "No. I interview you, write every page, and send it back for your edits. Most owners say the hardest part of a website is the writing, so I take that off your plate." },
+  { q: "Why not WordPress?", a: "A custom build is faster, has nothing to patch every month, and does not break when a plugin changes. You still own the site and the domain, and Partner plans cover updates if you do not want to make them yourself." },
+  { q: "What happens to my current Google rankings?", a: "I map your current addresses before launch and redirect each one to its new page. After launch I check Search Console for crawl problems. A redesign should protect what already works." },
+  { q: "How long does a build take?", a: "We agree on a launch window when we set the scope. It depends on page count and how quickly you can review drafts. You review real pages as they come together, not a design file." },
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  name: "Custom Websites & Redesigns",
+  serviceType: "Custom website design and development",
+  provider: { "@type": "ProfessionalService", name: "Proudly Sites", url: "https://www.proudlysites.com/" },
+  areaServed: ["Raleigh", "Cary", "Durham", "Chapel Hill", "Wake Forest", "Wake County", "North Carolina"],
+  description: "Multi-page custom websites and redesigns for established Raleigh and Triangle businesses, with copywriting, a fast non-WordPress build, and local search foundations.",
+  offers: { "@type": "Offer", priceCurrency: "USD", priceSpecification: { "@type": "PriceSpecification", minPrice: 6000, maxPrice: 10000, priceCurrency: "USD" } },
+  url: "https://www.proudlysites.com/services/custom-websites/",
+};
+---
+
+<BaseLayout
+  title="Custom Website Design in Raleigh, NC | Proudly Sites"
+  description="Custom websites and redesigns for established Raleigh businesses, from $6,000 to $10,000. Copy written for you, a fast build, and local search foundations."
+>
+  <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+  <ServiceHub
+    h1="Custom Websites & Redesigns for Raleigh Businesses"
+    lead="If your business is established and your website no longer matches it, Build is the project that fixes that. I plan the pages, write the copy, design the look, and build a fast custom site, so a customer who was told to call you sees a business worth calling."
+    priceLine="Build: $6,000 to $10,000"
+    scanHeading="What a Build project includes"
+    scan={scan}
+    claims={claims}
+    qaHeading="Questions owners ask before a redesign"
+    qa={qa}
+  />
+</BaseLayout>

@@ -13,10 +13,11 @@ test("indexable pages emit one self-referencing www canonical with a trailing sl
   const pages = {
     "/": "https://www.proudlysites.com/",
     "/about/": "https://www.proudlysites.com/about/",
-    "/services/web-design/": "https://www.proudlysites.com/services/web-design/",
-    "/services/website-design-for-remodelers/": "https://www.proudlysites.com/services/website-design-for-remodelers/",
+    "/services/custom-websites/": "https://www.proudlysites.com/services/custom-websites/",
+    "/services/complex-websites/": "https://www.proudlysites.com/services/complex-websites/",
+    "/services/web-partner/": "https://www.proudlysites.com/services/web-partner/",
+    "/pricing/": "https://www.proudlysites.com/pricing/",
     "/work/legacy-renovations/": "https://www.proudlysites.com/work/legacy-renovations/",
-    "/studios/church-studio/": "https://www.proudlysites.com/studios/church-studio/",
   };
 
   for (const [pathname, canonical] of Object.entries(pages)) {
@@ -36,12 +37,17 @@ test("the unlisted clients page stays noindex and has no canonical", async () =>
 test("every sitemap url has a lastmod", async () => {
   const xml = await readFile(new URL("dist/sitemap-0.xml", root), "utf8");
   const blocks = xml.match(/<url>[\s\S]*?<\/url>/g) ?? [];
-  assert.ok(blocks.length >= 15, `expected the remodeler page in the sitemap, found ${blocks.length}`);
+  assert.ok(blocks.length >= 12, `expected the Build, Scale, and Partner pages in the sitemap, found ${blocks.length}`);
   for (const block of blocks) {
     assert.match(block, /<loc>https:\/\/www\.proudlysites\.com\/[^<]*<\/loc>/);
     assert.match(block, /<lastmod>\d{4}-\d{2}-\d{2}T[^<]+<\/lastmod>/);
   }
-  assert.match(xml, /<loc>https:\/\/www\.proudlysites\.com\/services\/website-design-for-remodelers\/<\/loc>/);
+  for (const path of ["services/custom-websites", "services/complex-websites", "services/web-partner"]) {
+    assert.match(xml, new RegExp(`<loc>https://www\\.proudlysites\\.com/${path}/</loc>`));
+  }
+  for (const gone of ["studios/church-studio", "services/website-design-for-remodelers", "services/web-design", "services/branding", "services/ai-and-search-visibility"]) {
+    assert.doesNotMatch(xml, new RegExp(`/${gone}/`));
+  }
   assert.doesNotMatch(xml, /<loc>https:\/\/www\.proudlysites\.com\/clients\/<\/loc>/);
 });
 
@@ -51,9 +57,9 @@ test("old urls 301 in vercel.json and specific blog posts beat the catch-all", a
   const pair = (source) => rules.find((rule) => rule.source === source);
 
   const expected = [
-    ["/blog/what-the-best-custom-remodeler-websites-do-differently-\\(and-what-yours-can-learn\\)", "/services/website-design-for-remodelers/"],
-    ["/blog/framer-vs-wordpress-which-platform-builds-the-better-interior-design-website", "/services/web-design/"],
-    ["/blog/your-beautiful-website-is-driving-customers-away", "/services/web-design/"],
+    ["/blog/what-the-best-custom-remodeler-websites-do-differently-\\(and-what-yours-can-learn\\)", "/services/custom-websites/"],
+    ["/blog/framer-vs-wordpress-which-platform-builds-the-better-interior-design-website", "/services/custom-websites/"],
+    ["/blog/your-beautiful-website-is-driving-customers-away", "/services/custom-websites/"],
     ["/blog/how-i-build-websites-that-earn-trust-for-high-end-craft-businesses", "/about/"],
     ["/blog", "/"],
     ["/works", "/work/"],
@@ -62,7 +68,12 @@ test("old urls 301 in vercel.json and specific blog posts beat the catch-all", a
     ["/works/after-hours-ministry", "/work/after-hours-ministry/"],
     ["/works/strictly-clean-detailing", "/work/strictly-clean-detailing/"],
     ["/faq", "/pricing/"],
-    ["/dental-clinics", "/services/web-design/"],
+    ["/dental-clinics", "/services/custom-websites/"],
+    ["/services/web-design", "/services/custom-websites/"],
+    ["/services/branding", "/services/custom-websites/"],
+    ["/services/website-design-for-remodelers", "/services/custom-websites/"],
+    ["/services/ai-and-search-visibility", "/services/web-partner/"],
+    ["/studios/church-studio", "/services/"],
   ];
 
   for (const [source, destination] of expected) {
@@ -74,7 +85,7 @@ test("old urls 301 in vercel.json and specific blog posts beat the catch-all", a
     assert.ok(pair(`${source}/`), `${source} trailing slash`);
   }
 
-  const remodeler = rules.findIndex((rule) => rule.destination === "/services/website-design-for-remodelers/");
+  const remodeler = rules.findIndex((rule) => rule.source.startsWith("/blog/what-the-best-custom-remodeler"));
   const blogCatchAll = rules.findIndex((rule) => rule.source === "/blog/:path*");
   const legacyWorks = rules.findIndex((rule) => rule.source === "/works/legacy-renovations");
   const worksCatchAll = rules.findIndex((rule) => rule.source === "/works/:path*");
@@ -84,18 +95,33 @@ test("old urls 301 in vercel.json and specific blog posts beat the catch-all", a
   assert.equal(pair("/works/:path*").destination, "/work/");
 });
 
-test("the remodeler page uses published Legacy proof and is linked from services and the case study", async () => {
-  const page = await readDist("/services/website-design-for-remodelers/");
+test("retired routes are gone and the three hubs link to each other and to pricing", async () => {
   const services = await readDist("/services/");
-  const legacy = await readDist("/work/legacy-renovations/");
-  const smith = await readDist("/work/smith-cash-family-law/");
+  for (const href of ["/services/custom-websites/", "/services/complex-websites/", "/services/web-partner/", "/pricing/"]) {
+    assert.match(services, new RegExp(`href="${href}"`), href);
+  }
+  for (const gone of ["dist/studios", "dist/services/web-design", "dist/services/branding", "dist/services/website-design-for-remodelers", "dist/services/ai-and-search-visibility"]) {
+    await assert.rejects(readFile(new URL(`${gone}/index.html`, root)), gone);
+  }
+});
 
-  assert.match(page, /Craftsmanship homeowners can see before they call/);
-  assert.match(page, /A Brand Built to Look Established/);
-  assert.match(page, /Tony R\., Legacy Renovations/);
-  assert.match(page, /href="\/work\/legacy-renovations"/);
-  assert.doesNotMatch(page, /affordable/i);
-  assert.match(services, /href="\/services\/website-design-for-remodelers"/);
-  assert.match(legacy, /href="\/services\/website-design-for-remodelers"/);
-  assert.doesNotMatch(smith, /website-design-for-remodelers/);
+test("public pages carry no retired offers, prices, or labels", async () => {
+  const pages = ["/", "/services/", "/services/custom-websites/", "/services/complex-websites/", "/services/web-partner/", "/pricing/", "/about/", "/work/", "/contact/"];
+  for (const pathname of pages) {
+    const html = await readDist(pathname);
+    for (const banned of [/Church Studio/i, /CLF Church/, /Coming soon/i, /\$4,000/, /\$8,000/, /\$120/, /\$350/, /unlimited/i, /StoryBrand/i, /FAQPage/]) {
+      assert.doesNotMatch(html, banned, `${pathname} ${banned}`);
+    }
+    assert.doesNotMatch(html.replace(/<script[\s\S]*?<\/script>/g, "").replace(/<style[\s\S]*?<\/style>/g, ""), /\u2014/, `${pathname} em dash`);
+  }
+});
+
+test("sitewide JSON-LD: ProfessionalService on every page, Service on hubs, Person on about", async () => {
+  const types = (html) => (html.match(/<script type="application\/ld\+json">[\s\S]*?<\/script>/g) ?? []).map((tag) => JSON.parse(tag.replace(/<script[^>]*>|<\/script>/g, "").replace(/\\u003c/g, "<"))["@type"]);
+  assert.ok(types(await readDist("/")).includes("ProfessionalService"));
+  for (const hub of ["/services/custom-websites/", "/services/complex-websites/", "/services/web-partner/"]) {
+    const t = types(await readDist(hub));
+    assert.ok(t.includes("ProfessionalService") && t.includes("Service") && t.includes("BreadcrumbList"), hub);
+  }
+  assert.ok(types(await readDist("/about/")).includes("Person"));
 });

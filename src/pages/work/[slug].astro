@@ -31,6 +31,16 @@ const productVideos = import.meta.glob<string>("../../assets/case-studies/**/*.{
 const productVideoByCase = Object.fromEntries(
   Object.entries(productVideos).map(([path, url]) => [path.split("/").slice(-2).join("/"), url]),
 );
+const relatedBySlug: Record<string, { href: string; label: string }[]> = {
+  "smith-cash-family-law": [
+    { href: "/services/custom-websites/", label: "Custom websites for Raleigh businesses" },
+    { href: "/services/web-partner/", label: "Ongoing website care and local SEO" },
+  ],
+  "legacy-renovations": [
+    { href: "/services/custom-websites/", label: "Custom websites for Raleigh businesses" },
+  ],
+};
+const relatedLinks = relatedBySlug[item.slug];
 const features = item.features.map((feature) => ({
   ...feature,
   video: feature.video ? productVideoByCase[`${item.slug}/${feature.video}`] : undefined,
@@ -52,9 +62,7 @@ const features = item.features.map((feature) => ({
     whatChanged={item.whatChanged}
     features={features}
     quote={item.quote}
-    next={{ label: next.data.title, href: `/work/${next.data.slug}` }}
-    related={item.slug === "legacy-renovations"
-      ? { href: "/services/website-design-for-remodelers", label: "Website design for remodelers" }
-      : undefined}
+    next={{ label: next.data.title, href: `/work/${next.data.slug}/` }}
+    related={relatedLinks}
   />
 </BaseLayout>

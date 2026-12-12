@@ -4,7 +4,7 @@
   honeypot, subject/from_name routing), the accessible inline success/error
   states, the field-level CSS, and the submit handler. Callers supply their
   own visible fields via the default slot — field sets differ per surface
-  (contact/pricing share one shape, Church Studio uses another) but the
+  (contact and pricing share one shape) but the
   wiring, styling, and behavior around them is identical everywhere.
 */
 interface Props {
@@ -166,7 +166,7 @@ const SuccessHeading = headingLevel;
   }
   .form-success p { font-size: 16px; line-height: 1.6; color: var(--muted); margin: 0; max-width: 340px; margin-inline: auto; }
 
-  /* Dark theme: Church Studio's inquiry card sits on Espresso Black (DESIGN.md
+  /* Dark theme: the dark-section inquiry card sits on Espresso Black (DESIGN.md
      Dark Card convention). Inputs stay light/cream; labels and surrounding
      copy flip to white. */
   :global(.inquiry-form-shell[data-theme="dark"] .field label) { color: rgba(255, 255, 255, 0.9); }

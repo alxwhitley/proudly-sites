@@ -25,9 +25,9 @@ test("external-only cards use safe live-site links", async () => {
     html,
     /class="work-card rv js-live-site"[^>]*href="https:\/\/www\.strictlycleandetailing\.com\/"[^>]*data-live-url="https:\/\/www\.strictlycleandetailing\.com\/"/
   );
-  assert.match(html, /href="\/work\/smith-cash-family-law"/);
-  assert.match(html, /href="\/work\/legacy-renovations"/);
-  assert.match(html, /href="\/work\/after-hours-ministry"/);
+  assert.match(html, /href="\/work\/smith-cash-family-law\/"/);
+  assert.match(html, /href="\/work\/legacy-renovations\/"/);
+  assert.match(html, /href="\/work\/after-hours-ministry\/"/);
 });
 
 test("Strictly Clean card uses its approved work-index image", async () => {

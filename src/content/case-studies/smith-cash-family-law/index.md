@@ -46,7 +46,7 @@ homepage:
     - Automated Lead Intake
     - High-Intent Legal SEO
   quoteExcerpt: “Thoughtful, professional, and highly receptive to feedback.”
-  quoteCite: Kelly S. — Smith Cash Law
+  quoteCite: Kelly S., Smith Cash Law
 ---
 
 Case-study content is stored in frontmatter because the shared presentation renders each narrative section from structured fields.

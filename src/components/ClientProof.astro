@@ -7,32 +7,31 @@ type Client = {
   wordmark?: string;
 } & (
   | { kind: "Case study" | "Live site"; href: string }
-  | { kind: "Coming soon"; href?: never }
+  | { kind?: undefined; href?: never }
 );
 
 const clients: Client[] = [
-  { name: "Jubala Coffee", mark: "jubala.svg", width: 108, kind: "Coming soon" },
+  { name: "Jubala Coffee", mark: "jubala.svg", width: 108 },
   { name: "Smith Cash Family Law", mark: "smith-cash-family-law.png", width: 118, href: "/work/smith-cash-family-law/", kind: "Case study" },
-  { name: "Timberlake Ministries", wordmark: "Timberlake", kind: "Coming soon" },
-  { name: "First Flight Archery", mark: "first-flight.png", height: 46, kind: "Coming soon" },
-  { name: "CLF Church", mark: "clf-church.png", width: 118, kind: "Coming soon" },
+  { name: "Timberlake Ministries", wordmark: "Timberlake" },
+  { name: "First Flight Archery", mark: "first-flight.png", height: 46 },
   { name: "Legacy Renovations", mark: "legacy-renovations.png", width: 88, href: "/work/legacy-renovations/", kind: "Case study" },
   { name: "Vital Watch", mark: "vital-watch.png", width: 105, href: "https://www.vitalwatch24.com/", kind: "Live site" },
   { name: "After Hours Ministry", mark: "after-hours.png", height: 43, href: "/work/after-hours-ministry/", kind: "Case study" },
   { name: "Strictly Clean Detailing", mark: "strictly-clean.png", width: 77, href: "/work/strictly-clean-detailing/", kind: "Case study" },
-  { name: "Bar Marigold", mark: "bar-marigold.svg", width: 142, kind: "Coming soon" },
+  { name: "Bar Marigold", mark: "bar-marigold.svg", width: 142 },
 ];
 ---
 <section id="clients" aria-labelledby="client-heading">
-  <h2 id="client-heading">Trusted by businesses, churches, and nonprofits</h2>
+  <h2 id="client-heading">Trusted by Triangle businesses and organizations</h2>
   <ul>
     {clients.map(({ name, href, mark, width, height, wordmark, kind }) => {
       const Tile = href ? "a" : "div";
       const linkProps = href ? {
         href,
         "data-live-url": href,
-        "data-preview-title": name + " — " + kind,
-        "aria-label": name + " — " + kind,
+        "data-preview-title": name + ": " + kind,
+        "aria-label": name + ": " + kind,
         "aria-haspopup": "dialog" as const,
       } : {};
       return (
@@ -42,7 +41,7 @@ const clients: Client[] = [
             {mark && <img src={"/images/client-marks/" + mark} alt={href ? "" : name} style={{width: width && width + "px", height: height && height + "px"}} />}
             {wordmark && <span class="wordmark-text">{wordmark}</span>}
           </span>
-          <span class="kind" aria-hidden={href ? "true" : undefined}>{kind}</span>
+          {kind && <span class="kind" aria-hidden="true">{kind}</span>}
         </Tile>
       </li>
       );
@@ -60,7 +59,6 @@ const clients: Client[] = [
   img { display: block; max-width: 100%; max-height: 46px; object-fit: contain; }
   .wordmark-text { font: 600 19px/1.03 Georgia, serif; letter-spacing: -.045em; }
   .kind { position: absolute; bottom: 8px; color: var(--muted); font: 400 11px/1.2 Lato, sans-serif; opacity: 0; }
-  div.tile .kind { opacity: 1; }
   a:focus-visible { outline: 2px solid var(--espresso); outline-offset: 2px; }
   a:is(:focus-visible, :active) { background: var(--sand); border-color: var(--clay); }
   a:is(:focus-visible, :active) .identity,

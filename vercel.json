@@ -2,43 +2,93 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
+      "source": "/services/web-design",
+      "destination": "/services/custom-websites/",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/web-design/",
+      "destination": "/services/custom-websites/",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/branding",
+      "destination": "/services/custom-websites/",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/branding/",
+      "destination": "/services/custom-websites/",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/website-design-for-remodelers",
+      "destination": "/services/custom-websites/",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/website-design-for-remodelers/",
+      "destination": "/services/custom-websites/",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/ai-and-search-visibility",
+      "destination": "/services/web-partner/",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/ai-and-search-visibility/",
+      "destination": "/services/web-partner/",
+      "statusCode": 301
+    },
+    {
+      "source": "/studios/church-studio",
+      "destination": "/services/",
+      "statusCode": 301
+    },
+    {
+      "source": "/studios/church-studio/",
+      "destination": "/services/",
+      "statusCode": 301
+    },
+    {
       "source": "/blog/what-the-best-custom-remodeler-websites-do-differently-\\(and-what-yours-can-learn\\)",
-      "destination": "/services/website-design-for-remodelers/",
+      "destination": "/services/custom-websites/",
       "statusCode": 301
     },
     {
       "source": "/blog/what-the-best-custom-remodeler-websites-do-differently-\\(and-what-yours-can-learn\\)/",
-      "destination": "/services/website-design-for-remodelers/",
+      "destination": "/services/custom-websites/",
       "statusCode": 301
     },
     {
       "source": "/blog/what-the-best-custom-remodeler-websites-do-differently-%28and-what-yours-can-learn%29",
-      "destination": "/services/website-design-for-remodelers/",
+      "destination": "/services/custom-websites/",
       "statusCode": 301
     },
     {
       "source": "/blog/what-the-best-custom-remodeler-websites-do-differently-%28and-what-yours-can-learn%29/",
-      "destination": "/services/website-design-for-remodelers/",
+      "destination": "/services/custom-websites/",
       "statusCode": 301
     },
     {
       "source": "/blog/framer-vs-wordpress-which-platform-builds-the-better-interior-design-website",
-      "destination": "/services/web-design/",
+      "destination": "/services/custom-websites/",
       "statusCode": 301
     },
     {
       "source": "/blog/framer-vs-wordpress-which-platform-builds-the-better-interior-design-website/",
-      "destination": "/services/web-design/",
+      "destination": "/services/custom-websites/",
       "statusCode": 301
     },
     {
       "source": "/blog/your-beautiful-website-is-driving-customers-away",
-      "destination": "/services/web-design/",
+      "destination": "/services/custom-websites/",
       "statusCode": 301
     },
     {
       "source": "/blog/your-beautiful-website-is-driving-customers-away/",
-      "destination": "/services/web-design/",
+      "destination": "/services/custom-websites/",
       "statusCode": 301
     },
     {
@@ -118,12 +168,12 @@
     },
     {
       "source": "/dental-clinics",
-      "destination": "/services/web-design/",
+      "destination": "/services/custom-websites/",
       "statusCode": 301
     },
     {
       "source": "/dental-clinics/",
-      "destination": "/services/web-design/",
+      "destination": "/services/custom-websites/",
       "statusCode": 301
     },
     {

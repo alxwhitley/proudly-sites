@@ -1,6 +1,56 @@
 # Proudly Sites: SEO Strategy (`seo.md`)
 
-## December 3, 2026 audit and 90-day editorial plan
+## Current strategy: Raleigh/Triangle local commercial + Build · Scale · Partner (adopted 2026-12-11)
+
+Source: `Second Brain/Brands/Proudly/Notes/Audit 2 - SEO and AI-Search Audit.md`, built on locked Audit 1 (see `positioning.md`). This replaces the December 3 kitchen and bath remodeler plan below, which is **retired**.
+
+**Decision:** Win Raleigh/Triangle commercial intent for established businesses with three hubs, one per offer. One commercial query maps to one page. No city-swap doorway pages. Triangle towns are named naturally on the hubs and in Google Business Profile.
+
+### Target map
+
+| URL | Target phrases | Title | H1 | Role |
+|---|---|---|---|---|
+| `/` | Raleigh web partner, web designer Raleigh NC | Raleigh Web Partner for Established Businesses \| Proudly | Custom websites for established Raleigh businesses. | Brand hub |
+| `/services/` | web design services Raleigh NC | Build, Scale & Partner Web Services \| Proudly Sites | One Raleigh Web Partner: Build, Scale, and Maintain | Hub overview |
+| `/services/custom-websites/` | custom website design Raleigh NC, website redesign Raleigh NC | Custom Website Design in Raleigh, NC \| Proudly Sites | Custom Websites & Redesigns for Raleigh Businesses | Build ($6k to $10k) |
+| `/services/complex-websites/` | multi-location website design Raleigh, custom Shopify developer Raleigh NC | Multi-Location & Custom Web Builds in Raleigh \| Proudly | Websites Built for Multi-Location, Commerce & Complexity | Scale ($12k+) |
+| `/services/web-partner/` | website maintenance and local SEO Raleigh NC | Ongoing Website Care & Local SEO in Raleigh \| Proudly | Your Dedicated Raleigh Web Partner After Launch | Partner ($250/$750) |
+| `/pricing/` | custom website cost Raleigh NC | Custom Website Pricing in Raleigh, NC \| Proudly Sites | Clear, Flat Pricing for Custom Raleigh Websites | Pricing hub |
+| `/work/` | Raleigh web design portfolio | Raleigh Web Design Portfolio & Case Studies \| Proudly | Selected Work for Established Triangle Businesses | Proof index |
+| `/about/` | Alex Whitley Raleigh web designer | About Alex Whitley, Raleigh Web Partner \| Proudly Sites | Meet Alex Whitley, Your Direct Raleigh Web Partner | E-E-A-T, Person schema |
+| `/contact/` | inquiry | Start a Website Project in Raleigh \| Proudly Sites | Let's talk about your website. | Conversion |
+
+Planned, not built: `/work/vital-watch/` (Pass 2), `/work/jubala-coffee/` (on launch), `/guides/` plus six spokes (cost in Raleigh; outgrowing WordPress; multi-location structure; organizing a 15+ page service site; retainer vs agency vs DIY; redesign without losing rankings).
+
+### Redirects (vercel.json, 301)
+
+`/services/web-design/` and `/services/branding/` and `/services/website-design-for-remodelers/` to `/services/custom-websites/`; `/services/ai-and-search-visibility/` to `/services/web-partner/`; `/studios/church-studio/` to `/services/`. Old remodeler blog URL now points at `/services/custom-websites/`. `/blog/` stays a redirect to `/` until `/guides/` launches.
+
+### Dropped-query log (geo-core.md section 2b)
+
+| Query family | Why dropped |
+|---|---|
+| affordable / cheap web designer Raleigh | Conflicts with $6k to $10k and $12k+ positioning |
+| website design for remodelers, remodeler websites | Rejected vertical-agency niche (Audit 1); remodeler page retired |
+| church website design | Church Studio removed from proudlysites.com |
+| lead generation website, Google Ads agency, social media agency Raleigh | Violates Narrow Front Door; Ads and Visibility Capture are partner-only add-ons |
+| web designer Cary / Apex / Durham as separate pages | Doorway matrix prohibited (geo-core.md section 12) |
+| kitchen and bath remodeler website queries (Dec 3 plan) | 90-day remodeler test retired |
+
+### Measurement
+
+Track 1 (rank and local pack, biweekly Search Console): the hub-to-phrase pairs above. Track 2 (quarterly AI citation baseline in ChatGPT Search, Perplexity, Google AIO): the five Raleigh buyer prompts in Audit 2. Baseline on 2026-12-11 is ABSENT. Blocked until `sc-domain:proudlysites.com` is verified in Search Console.
+
+### Pass 1 implementation record (2026-12-11, uncommitted)
+
+Retired Church Studio, the remodeler page, Branding, Web Design, and AI and Search Visibility pages; built the three hubs; rebuilt pricing; rewrote titles/H1s; added ProfessionalService, BreadcrumbList, Service, and Person JSON-LD; rewrote `llms.txt`. Still open from Audit 2: Search Console domain property, Google Business Profile sync (after launch), Clutch/Manifest description fixes, review motion, `/work/vital-watch/`, `/guides/`.
+
+---
+
+## RETIRED: December 3, 2026 audit and 90-day editorial plan (kitchen and bath remodeler test)
+
+Kept for the record only. Do not follow. Superseded by the strategy above.
+
 
 **Decision:** Keep Raleigh as the local hiring market and serve specialist buyers nationally. Start with kitchen and bath remodelers. They are the one audience for which Proudly has both recorded query impressions and a live project that can show a reader exactly how Alex approached the work. Treat this as a 90-day test. Keep the homepage broad.
 

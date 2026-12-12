@@ -1,10 +1,10 @@
 ## Now
 
-**SEO:** The audit and 90-day editorial plan are in `seo.md`.
+**Current Priority:** Pass 1 of the Build · Scale · Partner rebuild is done locally and uncommitted: three new service hubs, rebuilt pricing, Church Studio and remodeler pages retired with 301s, Raleigh titles and H1s, ProfessionalService/BreadcrumbList/Service/Person JSON-LD, new `positioning.md`, `seo.md`, and `llms.txt`. `npm run build` (14 pages) and all 11 tests pass; no overflow at 1440 or 390.
 
-**Current Priority:** Site is live with the growth positioning (PR #77) and form spam protection (PR #78). Work the Follow-up Backlog in order.
+**Next Action:** Alex reviews the diff, then commits, pushes, and deploys. After deploy: verify the 301s on production, verify `sc-domain:proudlysites.com` in Search Console, then update Google Business Profile. Pass 2: `/work/vital-watch/` case study (and Jubala when cleared).
 
-**Next Action:** Follow-up Backlog item 2: correct the Legacy Renovations proof imagery. Then item 3, the remaining Strictly Clean product placeholders.
+**SEO:** Strategy and dropped-query log are in `seo.md`; the December 3 remodeler plan is retired.
 
 ## Next Session Punch List
 
@@ -108,6 +108,10 @@ Handoff from the 2026-08-06 overnight Services + Work run (branch `overnight/ser
 **Build-gate failures / reverted pages:** none. Every page passed `npm run build`; nothing was reverted.
 
 ## Recent
+
+### [Friday Dec 11, 2026 · 11:15 PM ET] · Code
+- **Did:** Pass 1 rebuild (uncommitted): Build/Scale/Partner hubs, pricing ($6k to $10k / $12k+ / $250 / $750), Church Studio, remodeler, Branding, Web Design and AI Visibility pages retired with 301s, Raleigh titles/H1s, new JSON-LD, trailing-slash links, CLF Church and "Coming soon" removed from the logo strip, `positioning.md`/`seo.md`/`llms.txt` rewritten.
+- **Decided:** Homepage features Smith Cash and Vital Watch only; Legacy dropped from the featured rows. Clutch is the only `sameAs` URL until other profiles are verified.
 
 ### [Thursday Dec 10, 2026 · 01:22 PM ET] · Code
 - **Did:** Recorded the December 3 live audit, keyword research, and 90-day content plan in `seo.md`.

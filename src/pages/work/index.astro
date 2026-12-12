@@ -48,12 +48,12 @@ const workCards: WorkCard[] = cases.map(({ data: c }) => {
         : c.heroAlt,
     href: isStrictlyClean
       ? "https://www.strictlycleandetailing.com/"
-      : `/work/${c.slug}`,
+      : `/work/${c.slug}/`,
     external: isStrictlyClean,
   };
 });
 
-workCards.push({
+workCards.splice(1, 0, {
   title: "Vital Watch",
   slug: "vital-watch",
   summary: "A home nursing service that finally looks like the care it gives.",
@@ -68,8 +68,8 @@ workCards.push({
 ---
 
 <BaseLayout
-  title="Website Design Portfolio | Proudly Sites"
-  description="Explore web design and branding by Alex Whitley, from a family law firm’s intake process to a remodeler’s portfolio of finished kitchens."
+  title="Raleigh Web Design Portfolio & Case Studies | Proudly"
+  description="Websites built by Alex Whitley for established Triangle businesses, from a 17-page family law firm site to a home nursing service with a referral system."
 >
   <section class="section work-hero">
     <!--
@@ -78,7 +78,7 @@ workCards.push({
       STORY: a referred founder looks at real client work the way their own clients will look at theirs, finds one that rhymes with their situation, then takes the ask.
       FORM: established-world extension (no concept roll); portfolio index for the cluster.
     -->
-    <h1>Selected Websites and the Work Behind Them</h1>
+    <h1>Selected Work for Established Triangle Businesses</h1>
     <p class="lead">A homeowner wants to see finished kitchens. Someone choosing a family lawyer needs to understand what happens on the first call. See how those decisions shaped each site.</p>
   </section>
 
@@ -122,7 +122,7 @@ workCards.push({
   <section class="closing-cta">
     <h2>Your Work Deserves a Website That<br />Proves It</h2>
     <p>Send a message about your business. You&rsquo;ll hear back from me, not a sales team, within a day, with honest advice on whether a new site is even the right move.</p>
-    <a class="primary-button" href="/contact">Get in Touch</a>
+    <a class="primary-button" href="/contact/">Get in Touch</a>
   </section>
 </BaseLayout>
 

@@ -1,0 +1,83 @@
+---
+/*
+  Scale hub (/services/complex-websites/). Multi-Location, Commerce & Custom Builds, $12,000+.
+  New page. Template: ServiceHub.
+*/
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import ServiceHub from "../../components/ServiceHub.astro";
+import vitalWatchPages from "../../assets/case-studies/vital-watch/section2.png";
+import vitalWatchContact from "../../assets/case-studies/vital-watch/section3.png";
+import smithCashHome from "../../assets/case-studies/smith-cash-family-law/case-study-section-1.png";
+
+const scan = [
+  { label: "Everything in Build", text: "Custom architecture, copywriting from interviews, a fast non-WordPress build, search foundations, and a clean migration." },
+  { label: "Multi-location", text: "A structure that gives each location its own hours, address, and page without making the whole site feel like a directory." },
+  { label: "Commerce", text: "Shopify retail and wholesale, buyer accounts, and ordering through a point-of-sale system such as Toast, connected to a site that still looks like your brand." },
+  { label: "Intake and quotes", text: "Custom inquiry, callback, and quote flows built around how your customers actually ask for help." },
+  { label: "Sensitive information", text: "HIPAA-aware workflows for businesses that handle patient or client details, planned before the first page is designed." },
+  { label: "Tracking", text: "Google Tag Manager and conversion tracking set up so you can see which pages produce calls, orders, and inquiries." },
+];
+
+const claims = [
+  {
+    heading: "A twenty-page site for two audiences",
+    body: "Vital Watch needed pages for patients and families and pages for the clinicians who refer them. The build includes service pages, an FAQ, custom navigation, and a referral system for healthcare partners, with intake handled in a HIPAA-aware way.",
+    image: vitalWatchPages,
+    alt: "Vital Watch service pages and referral sections shown in a stitched browser frame",
+    href: "/work/",
+    cta: "See the work",
+  },
+  {
+    heading: "A next step for each audience",
+    body: "Vital Watch gives patients and families a simple callback request and gives healthcare partners their own referral system. Each visitor reaches the right next step without sorting through questions meant for someone else.",
+    image: vitalWatchContact,
+    alt: "Vital Watch contact and referral forms shown in a stitched browser frame",
+  },
+  {
+    heading: "Complexity, organized before it is designed",
+    body: "Scale projects start with a map of what the site has to do. Smith Cash Family Law shows the method on a smaller scale: seventeen pages and thirteen practice areas, sorted by the situation a visitor arrives with. Larger builds add locations, ordering, and accounts to the same discipline.",
+    image: smithCashHome,
+    alt: "Smith Cash Family Law homepage and practice-area presentation in a stitched browser frame",
+    href: "/work/smith-cash-family-law/",
+    cta: "See the Smith Cash project",
+  },
+];
+
+const qa = [
+  { q: "When is a project Scale instead of Build?", a: "When the site has to do more than explain and invite an inquiry. Several locations, an online store with wholesale buyers, ordering through a point-of-sale system, custom quote flows, or sensitive intake all move a project into Scale." },
+  { q: "How much does a Scale project cost?", a: "Scale starts at $12,000, and typical projects run $12,000 to $20,000 or more. The range follows the number of locations, the commerce and ordering setup, and how much custom intake or portal work is involved. You get a flat price before work begins." },
+  { q: "Can you work with Shopify and Toast?", a: "Yes. I build Shopify retail and wholesale experiences and connect ordering through Toast, so the parts customers touch feel like one brand instead of three tools bolted together." },
+  { q: "What about sites that handle patient information?", a: "I plan HIPAA-aware workflows at the start, including which information is collected, where it goes, and what stays off the site. Vital Watch is built this way. I am not a compliance attorney, so your own counsel should review your policies." },
+  { q: "Do you have examples of multi-location and commerce work?", a: "Vital Watch is the published example of a complex build. I am also building a four-cafe coffee roaster with Toast ordering, Shopify retail, and wholesale buyer accounts, and a retreat venue site. Both are in progress and not public yet, so I will show them when the clients approve." },
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  name: "Multi-Location, Commerce & Custom Builds",
+  serviceType: "Complex website design and development",
+  provider: { "@type": "ProfessionalService", name: "Proudly Sites", url: "https://www.proudlysites.com/" },
+  areaServed: ["Raleigh", "Cary", "Durham", "Chapel Hill", "Wake Forest", "Wake County", "North Carolina"],
+  description: "Custom websites for multi-location businesses, Shopify retail and wholesale, ordering, custom intake and quote flows, and HIPAA-aware workflows.",
+  offers: { "@type": "Offer", priceCurrency: "USD", priceSpecification: { "@type": "PriceSpecification", minPrice: 12000, priceCurrency: "USD" } },
+  url: "https://www.proudlysites.com/services/complex-websites/",
+};
+---
+
+<BaseLayout
+  title="Multi-Location & Custom Web Builds in Raleigh | Proudly"
+  description="Websites for multi-location, commerce, and custom-intake businesses in Raleigh. Shopify, ordering, quote flows, and HIPAA-aware workflows from $12,000."
+>
+  <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+  <ServiceHub
+    h1="Websites Built for Multi-Location, Commerce & Complexity"
+    lead="Some businesses outgrow a template because the business itself is complicated: several locations, an online store, ordering, sensitive intake, or more than one audience. Scale is Build plus the systems that make a complex business work online."
+    priceLine="Scale: $12,000 and up"
+    scanHeading="What Scale adds to Build"
+    scan={scan}
+    claims={claims}
+    qaHeading="Questions about complex builds"
+    qa={qa}
+    primaryLabel="Talk about your build"
+  />
+</BaseLayout>

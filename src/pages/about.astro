@@ -1,6 +1,18 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 
+const personSchema = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: "Alex Whitley",
+  url: "https://www.proudlysites.com/about/",
+  image: "https://www.proudlysites.com/images/alex-whitley.jpeg",
+  jobTitle: "Founder",
+  description: "Founder of Proudly Sites, a Raleigh web partner for established Triangle businesses.",
+  worksFor: { "@type": "ProfessionalService", name: "Proudly Sites", url: "https://www.proudlysites.com/" },
+  address: { "@type": "PostalAddress", addressLocality: "Raleigh", addressRegion: "NC", addressCountry: "US" },
+};
+
 const testimonials = [
   ["“Alex was so helpful in creating a website for our ministry. For anyone trying to go beyond generic sites, I would highly recommend.”", "Josh F.", "After Hours Ministry"],
   ["“Working with Alex on our law firm website was a great experience from start to finish. Thoughtful, professional, and highly receptive to feedback.”", "Kelly S.", "Smith Cash Law"],
@@ -9,9 +21,10 @@ const testimonials = [
 ---
 
 <BaseLayout
-  title="About Alex Whitley | Proudly Sites"
-  description="Meet Alex Whitley, the Raleigh web partner who plans, writes, designs, and builds your site and offers personal support after launch."
+  title="About Alex Whitley, Raleigh Web Partner | Proudly Sites"
+  description="Meet Alex Whitley, the Raleigh web partner who plans, writes, designs, and builds your website, then stays on as your partner after launch in the Triangle."
 >
+  <script type="application/ld+json" set:html={JSON.stringify(personSchema)} />
   <section class="section about-hero">
     <!--
       THESIS: make the one-person model read as an asset, not a risk; refuse the agency "About us" team-grid and stock-values template.
@@ -22,7 +35,7 @@ const testimonials = [
       FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, and DESIGN.md.
     -->
     <div class="hero-copy">
-      <h1>The Person Behind Your Project</h1>
+      <h1>Meet Alex Whitley, Your Direct Raleigh Web Partner</h1>
       <p class="lead">I’m Alex Whitley, the person behind Proudly Sites in Raleigh. When we talk about where your business is going, I’m the one who turns that conversation into the words, design, and pages your customers see.</p>
     </div>
     <img
@@ -30,7 +43,7 @@ const testimonials = [
       src="/images/alex-whitley.jpeg"
       width="520"
       height="650"
-      alt="Alex Whitley, founder of Proudly Sites"
+      alt="Portrait of Alex Whitley, founder of Proudly Sites in Raleigh, NC"
     />
   </section>
 
@@ -106,7 +119,7 @@ const testimonials = [
       <div class="closing-copy">
         <h2>Your Work Deserves a Website That Proves It</h2>
         <p>Send a message about your business. You&rsquo;ll hear back from me, not a sales team, within a day, with honest advice on whether a new site is even the right move.</p>
-        <a class="primary-button" href="/contact">Let&rsquo;s Work Together</a>
+        <a class="primary-button" href="/contact/">Let&rsquo;s Work Together</a>
       </div>
     </section>
   </div>

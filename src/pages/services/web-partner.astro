@@ -1,0 +1,87 @@
+---
+/*
+  Partner hub (/services/web-partner/). Ongoing Website Care & Local SEO.
+  Care $250/mo, Growth $750/mo. Replaces /services/ai-and-search-visibility/ (301).
+  Template: ServiceHub, with a restrained partner-only add-ons note in the slot.
+*/
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import ServiceHub from "../../components/ServiceHub.astro";
+import searchConsole from "../../assets/services/ai-and-search-visibility/search-console-performance.jpeg";
+import smithCashHome from "../../assets/case-studies/smith-cash-family-law/case-study-section-1.png";
+
+const scan = [
+  { label: "Care, $250 a month", text: "Hosting, security, uptime and speed monitoring, and up to 2 hours a month of done-for-you updates, handled in 1 to 2 business days." },
+  { label: "Growth, $750 a month", text: "Everything in Care, plus local SEO and AI-search visibility, Google Business Profile management, one strategic page or revenue-page refresh a month, a monthly report, and a quarterly call." },
+  { label: "Terms", text: "Month to month with 30 days' notice. You own the site and the domain. Rates hold for your first 12 months." },
+  { label: "Who does the work", text: "The same person who built your site. There is no ticket queue and no account manager between you and the work." },
+];
+
+const claims = [
+  {
+    heading: "Updates handled by the person who built the site",
+    body: "Care covers the routine work every site needs: new hours, a staff change, a seasonal announcement, fresh photos. Send me an email or a text. Up to 2 hours of that work each month is included, and requests are handled in 1 to 2 business days. Bigger changes are quoted before I start.",
+    image: smithCashHome,
+    alt: "Smith Cash Family Law homepage shown in a stitched browser frame",
+    href: "/work/smith-cash-family-law/",
+    cta: "See a site I built",
+  },
+  {
+    heading: "Showing up when someone nearby searches",
+    body: "Growth adds the work that keeps a local business visible. Each month I manage your Google Business Profile, publish one strategic page or article, or refresh a page that earns revenue, and send a report on what search is doing for you. Once a quarter we get on a call and decide what comes next. I describe the work I did, not results I cannot promise.",
+    image: searchConsole,
+    alt: "Google Search Console showing clicks and impressions climbing over three months for a client website",
+  },
+];
+
+const qa = [
+  { q: "What is the difference between Care and Growth?", a: "Care keeps the site secure, fast, and current. Growth does all of that and also works on how your business appears in local search and AI tools: Google Business Profile, one new or refreshed page every month, and a monthly report." },
+  { q: "Do I need a Partner plan after launch?", a: "No. The site and domain are yours at launch. Most owners choose a plan because they would rather email me a change than learn a dashboard, and because a site that is not looked after slowly drifts out of date." },
+  { q: "What counts as a routine update?", a: "Text and photo changes, new hours or locations, staff updates, announcements, and small layout adjustments. Care includes up to 2 hours of this work each month. Anything larger, such as a new section or a new page set, is quoted first." },
+  { q: "Can I cancel?", a: "Yes. Both plans are month to month, and you can cancel with 30 days' notice. The site and the domain stay with you." },
+  { q: "Can I add paid ads or social content?", a: "Active partners can, as optional add-ons. They are not offered on their own. See the note above for what they are." },
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  name: "Ongoing Website Care & Local SEO",
+  serviceType: "Website maintenance and local SEO",
+  provider: { "@type": "ProfessionalService", name: "Proudly Sites", url: "https://www.proudlysites.com/" },
+  areaServed: ["Raleigh", "Cary", "Durham", "Chapel Hill", "Wake Forest", "Wake County", "North Carolina"],
+  description: "Month-to-month website care and local SEO for established Raleigh and Triangle businesses. Care is $250 a month. Growth is $750 a month.",
+  offers: [
+    { "@type": "Offer", name: "Care", price: "250", priceCurrency: "USD", priceSpecification: { "@type": "UnitPriceSpecification", price: 250, priceCurrency: "USD", unitText: "MONTH" } },
+    { "@type": "Offer", name: "Growth", price: "750", priceCurrency: "USD", priceSpecification: { "@type": "UnitPriceSpecification", price: 750, priceCurrency: "USD", unitText: "MONTH" } },
+  ],
+  url: "https://www.proudlysites.com/services/web-partner/",
+};
+---
+
+<BaseLayout
+  title="Ongoing Website Care & Local SEO in Raleigh | Proudly"
+  description="Month-to-month website care and local SEO for established Raleigh businesses. Care is $250 a month. Growth is $750 a month. One person, start to finish."
+>
+  <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+  <ServiceHub
+    h1="Your Dedicated Raleigh Web Partner After Launch"
+    lead="A website is not finished at launch. Partner means the person who built your site keeps it current, secure, and visible in local search, month after month, with no contract and no handoff."
+    priceLine="Care $250 a month. Growth $750 a month."
+    scanHeading="Two plans, one person"
+    scan={scan}
+    claims={claims}
+    qaHeading="Questions about working with a web partner"
+    qa={qa}
+    primaryLabel="Talk about a plan"
+  >
+    <section class="section addons" aria-labelledby="addons-title">
+      <h2 id="addons-title">Partner-only add-ons</h2>
+      <p>Active web partners can optionally add local Google Search Ads or a monthly local visibility capture, which is a scheduled on-site visit that becomes a month of social posts. Neither is sold on its own. They exist to extend the work of a site I already look after.</p>
+    </section>
+  </ServiceHub>
+</BaseLayout>
+
+<style>
+  .section.addons { max-width: 900px; padding-top: clamp(56px, 7vw, 96px); padding-bottom: 0; }
+  .addons h2 { font-family: "Fraunces", Georgia, serif; font-weight: 500; font-size: clamp(22px, 2.4vw, 28px); line-height: 1.25; letter-spacing: -0.02em; margin: 0 0 12px; }
+  .addons p { color: var(--muted); font-size: 16px; line-height: 1.6; max-width: 62ch; margin: 0; }
+</style>

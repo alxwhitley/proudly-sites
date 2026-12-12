@@ -25,7 +25,7 @@ import { Image } from "astro:assets";
                          mediaPresentation?, alt } product features
     quote             - optional { text, cite }; omitted entirely when no real quote
     next              - { label, href } for the next-project link
-    related           - optional { label, href } shown opposite the next-project link
+    related           - optional array of { label, href } upward links shown opposite the next-project link
 */
 const {
   niche,
@@ -112,10 +112,10 @@ const {
     <div class="close-content">
       <h2>Facing something similar?</h2>
       <p>Send a message about your business. You&rsquo;ll hear back from me, not a sales team, within a day.</p>
-      <a class="primary-button" href="/contact">Get in Touch</a>
+      <a class="primary-button" href="/contact/">Get in Touch</a>
     </div>
-    <div class:list={["close-foot", { "has-related": related }]}>
-      {related && <p class="next-link"><a href={related.href}>{related.label} &rarr;</a></p>}
+    <div class:list={["close-foot", { "has-related": related?.length }]}>
+      {related?.length ? <p class="next-link related-links">{related.map((r) => <a href={r.href}>{r.label} &rarr;</a>)}</p> : null}
       <p class="next-link">Next project: <a href={next.href}>{next.label} &rarr;</a></p>
     </div>
   </section>
@@ -356,6 +356,7 @@ const {
     justify-content: flex-end;
     gap: 16px 32px;
   }
+  .related-links { display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
   .close-foot.has-related { justify-content: space-between; }
   .next-link {
     margin: 0;
