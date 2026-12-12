@@ -14,6 +14,7 @@ lateralLinks:
   - /guides/outgrowing-wordpress-squarespace/
   - /guides/website-retainer-vs-agency-vs-diy/
   - /guides/multi-location-website-structure/
+  - /guides/how-long-does-a-custom-website-take/
 order: 1
 status: published
 summary: "A plain-English look at the four Raleigh pricing tiers, what moves a custom website quote, and what to budget after launch."
@@ -72,7 +73,7 @@ If your business is already established in Raleigh, Cary, Durham, or Chapel Hill
 Not always. Many Raleigh web design quotes exclude copywriting or treat it as a separate $1,500 to $3,500 add-on, leaving the business owner stuck writing pages for months. At Proudly Sites, full interview-driven copywriting for every page is included in every Build and Scale project.
 
 ### How long does a custom business website take to launch?
-Traditional Raleigh agencies commonly take 8 to 16 weeks because work passes between account managers, writers, designers, and developers. Because one senior founder handles every step at Proudly Sites, most Build projects launch in weeks rather than months once scope is confirmed.
+Traditional Raleigh agencies commonly take 8 to 16 weeks because work passes between account managers, writers, designers, and developers. Because one senior founder handles every step at Proudly Sites, most Build projects launch in weeks rather than months once scope is confirmed. For the stages and the delays that stretch a schedule, see [how long a custom website takes to build](/guides/how-long-does-a-custom-website-take/).
 
 ### Should I pay a flat project fee or an hourly rate?
 A flat, agreed project price set before work starts protects you from surprise overages and aligns incentives around launching cleanly. Hourly billing works better for open-ended enterprise engineering than for a clearly scoped business website redesign.

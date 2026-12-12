@@ -20,6 +20,7 @@ The live site is https://www.proudlysites.com/. Canonical URLs use a trailing sl
 - [Website Retainer vs. Hiring an Agency vs. Doing It Yourself: What Happens After Launch?](https://www.proudlysites.com/guides/website-retainer-vs-agency-vs-diy/): The three ways to keep a business website current after launch: DIY upkeep, a $1,000 to $3,000+ agency retainer, or a dedicated web partner at $250 (Care) or $750 (Growth) a month.
 - [How to Redesign an Established Website Without Losing Your Google Rankings in Raleigh](https://www.proudlysites.com/guides/redesign-without-losing-google-rankings/): The URL inventory, one-to-one 301 redirect map, canonical checks, and 30-day Search Console monitoring that protect rankings during a redesign.
 - [How to Structure a Multi-Location Website Without Breaking Mobile Navigation or Local SEO](https://www.proudlysites.com/guides/multi-location-website-structure/): One dedicated page per location with matching Google Business Profile links, shared menus and catalogs, and per-location ordering or booking links.
+- [How Long Does a Custom Business Website Take to Build (And What Slows Projects Down)?](https://www.proudlysites.com/guides/how-long-does-a-custom-website-take/): The stages of a custom website project, where the weeks actually go, what delays launch, and how owners can shorten the timeline.
 
 ## Services
 

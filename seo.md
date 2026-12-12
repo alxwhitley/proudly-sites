@@ -69,6 +69,7 @@ Each guide: 40 to 60 word direct lead answer, 130 to 160 word self-contained buy
 | 4 | `/guides/website-retainer-vs-agency-vs-diy/` (what happens after launch; $250 Care vs $750 Growth) | Partner, `/pricing/` | LIVE (`f445670`) |
 | 5 | `/guides/redesign-without-losing-google-rankings/` (URL export, 1-to-1 301 map, schema continuity) | Build, Partner | LIVE (`f445670`) |
 | 6 | `/guides/multi-location-website-structure/` (location pickers, localized hours and GBP, mobile ordering) | Scale | LIVE (`f445670`) |
+| 7 | `/guides/how-long-does-a-custom-website-take/` (stages, where the weeks go, what delays launch) | Build, `/pricing/` | LIVE (auto-publisher, 2026-12-12) |
 
 **Phase 3: Local co-citations and brand mentions (ongoing, 1 to 2 actions a month; zero paid links, geo-core.md section 11)**
 Greater Raleigh Chamber (or Cary/Wake Forest) listing; 3 to 5 verified Clutch reviews; 1 to 2 local press or podcast pitches a quarter (Triangle Business Journal, WRAL TechWire, Raleigh business podcasts); 1 to 2 Featured.com (HARO) or Qwoted expert-quote answers a quarter.
