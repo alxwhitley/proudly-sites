@@ -71,3 +71,7 @@ src/plugins/impeccable-live.client.ts
 # impeccable-live-ignore-end
 .vercel
 .env*
+
+# Local working folders (not part of the site)
+/Brand/
+/content-system/
