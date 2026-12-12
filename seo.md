@@ -6,7 +6,7 @@ Canonical plan: `Second Brain/Brands/Proudly/Notes/SEO Strategy Plan.md` (adopte
 
 **Decision:** Win Raleigh/Triangle commercial intent for established businesses with three hubs, one per offer. One commercial query maps to one page. No city-swap doorway pages. Triangle towns are named naturally on the hubs and in Google Business Profile. Two tracks, never averaged: commercial and local (Google top 10, local pack, GBP) and informational and AI citation (ChatGPT Search, Perplexity, Google AI Overviews via guides plus third-party co-citations).
 
-**Status (verified live 2026-12-11):** Pass 1 (`01fd3279`) and Pass 2A (`d0e677ac`) are live on `https://www.proudlysites.com/`. Pass 2B (Guides #3 to #6) is built locally (2026-12-12), not yet committed or deployed; once live the sitemap is 20 URLs. Live as of 2026-12-11: 16 sitemap URLs, all 200; `/clients/` is `noindex` and excluded; branded 1200x630 OG card; `llms.txt` lists Guides.
+**Status (verified live 2026-12-11):** Pass 1 (`01fd3279`) and Pass 2A (`d0e677ac`) are live on `https://www.proudlysites.com/`. Pass 2B (`f445670`, Guides #3 to #6) is live and verified (2026-12-12): 20 sitemap URLs, all four new guides 200. Previously (2026-12-11): 16 sitemap URLs, all 200; `/clients/` is `noindex` and excluded; branded 1200x630 OG card; `llms.txt` lists Guides.
 
 ### Guardrails
 
@@ -16,7 +16,7 @@ Canonical plan: `Second Brain/Brands/Proudly/Notes/SEO Strategy Plan.md` (adopte
 - Publish a guide only when it clears the firsthand information-gain bar; refresh top guides quarterly with a visible `Last updated` date.
 - No em dashes in public copy, never "StoryBrand", no `FAQPage` schema, no unverified `AggregateRating`, no fabricated metrics. Keep Proudly separate from church brands.
 
-### Target map (20 URLs after Pass 2B deploys; 16 live as of 2026-12-11)
+### Target map (20 live URLs)
 
 | URL | Target phrases | Title | H1 | Role |
 |---|---|---|---|---|
@@ -65,10 +65,10 @@ Each guide: 40 to 60 word direct lead answer, 130 to 160 word self-contained buy
 |---|---|---|---|
 | 1 | `/guides/custom-website-cost-raleigh/` | `/pricing/`, Build, Scale | LIVE (`d0e677ac`) |
 | 2 | `/guides/outgrowing-wordpress-squarespace/` | Build, Scale, Partner | LIVE (`d0e677ac`) |
-| 3 | `/guides/organizing-multi-service-website/` (15+ page service site; Smith Cash lessons) | Build, `/work/smith-cash-family-law/` | BUILT (Pass 2B, local, 2026-12-12) |
-| 4 | `/guides/website-retainer-vs-agency-vs-diy/` (what happens after launch; $250 Care vs $750 Growth) | Partner, `/pricing/` | BUILT (Pass 2B, local, 2026-12-12) |
-| 5 | `/guides/redesign-without-losing-google-rankings/` (URL export, 1-to-1 301 map, schema continuity) | Build, Partner | BUILT (Pass 2B, local, 2026-12-12) |
-| 6 | `/guides/multi-location-website-structure/` (location pickers, localized hours and GBP, mobile ordering) | Scale | BUILT (Pass 2B, local, 2026-12-12) |
+| 3 | `/guides/organizing-multi-service-website/` (15+ page service site; Smith Cash lessons) | Build, `/work/smith-cash-family-law/` | LIVE (`f445670`) |
+| 4 | `/guides/website-retainer-vs-agency-vs-diy/` (what happens after launch; $250 Care vs $750 Growth) | Partner, `/pricing/` | LIVE (`f445670`) |
+| 5 | `/guides/redesign-without-losing-google-rankings/` (URL export, 1-to-1 301 map, schema continuity) | Build, Partner | LIVE (`f445670`) |
+| 6 | `/guides/multi-location-website-structure/` (location pickers, localized hours and GBP, mobile ordering) | Scale | LIVE (`f445670`) |
 
 **Phase 3: Local co-citations and brand mentions (ongoing, 1 to 2 actions a month; zero paid links, geo-core.md section 11)**
 Greater Raleigh Chamber (or Cary/Wake Forest) listing; 3 to 5 verified Clutch reviews; 1 to 2 local press or podcast pitches a quarter (Triangle Business Journal, WRAL TechWire, Raleigh business podcasts); 1 to 2 Featured.com (HARO) or Qwoted expert-quote answers a quarter.
@@ -95,7 +95,7 @@ Refresh the top 2 to 3 guides or hubs each quarter with new examples, real Searc
 ### Implementation record
 
 - **Pass 1 (`01fd3279`, verified live 2026-12-11):** retired Church Studio and the remodeler, Branding, Web Design, and AI and Search Visibility pages; built the three hubs; rebuilt pricing; new titles and H1s; ProfessionalService, BreadcrumbList, Service, and Person JSON-LD; rewrote `llms.txt`.
-- **Pass 2B (local, 2026-12-12, uncommitted):** Guides #3 to #6 added from the vault drafts (Article + BreadcrumbList + ProfessionalService JSON-LD, no FAQPage); guides index now in reading order via frontmatter `order`; bidirectional lateral links wired into Guides #1 and #2; one contextual guide link each from `/services/complex-websites/`, `/services/web-partner/`, and `/work/smith-cash-family-law/`; `llms.txt` lists all six guides. Build: 20 sitemap URLs.
+- **Pass 2B (`f445670`, live 2026-12-12):** Guides #3 to #6 added from the vault drafts (Article + BreadcrumbList + ProfessionalService JSON-LD, no FAQPage); guides index now in reading order via frontmatter `order`; bidirectional lateral links wired into Guides #1 and #2; one contextual guide link each from `/services/complex-websites/`, `/services/web-partner/`, and `/work/smith-cash-family-law/`; `llms.txt` lists all six guides. Build: 20 sitemap URLs.
 - **Pass 2A (`d0e677ac`, verified live 2026-12-11):** `/guides/` with Guides #1 and #2 (Article JSON-LD, no FAQPage); footer and contextual links; `/blog` 301 to `/guides/`; branded `og-proudly.png` with `summary_large_image`; hidden empty `<h2>` removed from the form success state.
 
 ---

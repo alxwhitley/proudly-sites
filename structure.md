@@ -1,6 +1,6 @@
 # Proudly Sites structure
 
-> Synced 2026-12-11 to live production (Pass 1 `01fd3279`, Pass 2A `d0e677ac`); Pass 2B (Guides #3 to #6) built locally 2026-12-12, uncommitted. 20 sitemap URLs once Pass 2B deploys (16 live as of 2026-12-11). Trailing slashes everywhere.
+> Synced 2026-12-11 to live production (Pass 1 `01fd3279`, Pass 2A `d0e677ac`); Pass 2B `f445670` (Guides #3 to #6) live 2026-12-12. 20 sitemap URLs. Trailing slashes everywhere.
 
 ## Sitemap
 
@@ -13,7 +13,7 @@
 - `/work/`: Case-study index from `src/content/case-studies/`.
 - `/work/[slug]/`: Case detail. Live: `smith-cash-family-law`, `legacy-renovations`, `strictly-clean-detailing`, `after-hours-ministry`.
 - `/guides/`: Guides index from `src/content/guides/`.
-- `/guides/[slug]/`: Guide article. Six guides, listed in reading order (frontmatter `order`): `custom-website-cost-raleigh`, `outgrowing-wordpress-squarespace`, `organizing-multi-service-website`, `website-retainer-vs-agency-vs-diy`, `redesign-without-losing-google-rankings`, `multi-location-website-structure` (#3 to #6 built locally in Pass 2B, not yet deployed).
+- `/guides/[slug]/`: Guide article. Six guides, listed in reading order (frontmatter `order`): `custom-website-cost-raleigh`, `outgrowing-wordpress-squarespace`, `organizing-multi-service-website`, `website-retainer-vs-agency-vs-diy`, `redesign-without-losing-google-rankings`, `multi-location-website-structure` (#3 to #6 live since Pass 2B).
 - `/about/`: About Alex Whitley (Person schema).
 - `/contact/`: Contact and project inquiry.
 - `/clients/`: Unlisted client page. `noindex`, excluded from the sitemap, not in nav or footer.

@@ -1,8 +1,8 @@
 ## Now
 
-**Current Priority:** Pass 2B is complete locally and ready for Alex to review, commit, and push (nothing committed or deployed). Guides #3 to #6 are added; the 6-guide cluster is wired both ways; `/services/complex-websites/`, `/services/web-partner/`, and `/work/smith-cash-family-law/` each carry one contextual guide link; `llms.txt`, `seo.md`, and `structure.md` are synced. Build is clean at 20 sitemap URLs. Pass 1 and Pass 2A remain live (`d0e677ac`, 16 URLs). Vital Watch and Jubala case studies stay parked.
+**Current Priority:** Pass 2B (`f445670`) is live and verified on production (2026-12-12): Guides #3 to #6, the 6-guide cluster linked both ways, one contextual guide link each from `/services/complex-websites/`, `/services/web-partner/`, and `/work/smith-cash-family-law/`. Production sitemap has 20 URLs and the four new guides return 200. Pass 1 and Pass 2A are also live. Vital Watch and Jubala case studies stay parked.
 
-**Next Action:** Alex commits and pushes Pass 2B, then verifies production (20 sitemap URLs, new guides 200). After that, Phase 1 off-site local SEO sprint in `seo.md` using `Off-Site Local SEO Copy Kit.md`: verify `sc-domain:proudlysites.com` in Search Console and request indexing on the four new guides, update Google Business Profile, fix Clutch and The Manifest, start the Google review motion.
+**Next Action:** Phase 1 off-site local SEO sprint in `seo.md` using `Off-Site Local SEO Copy Kit.md`: verify `sc-domain:proudlysites.com` in Search Console, submit `sitemap-index.xml`, and request indexing on the four new guides; update Google Business Profile; fix Clutch and The Manifest; start the Google review motion.
 
 **SEO:** Strategy, dropped-query log, roadmap, and monitoring log are in `seo.md`.
 
@@ -109,9 +109,10 @@ Handoff from the 2026-08-06 overnight Services + Work run (branch `overnight/ser
 
 ## Recent
 
-### [Saturday Dec 12, 2026] · Code · WORK (Pass 2B, uncommitted)
+### [Saturday Dec 12, 2026] · Code · WORK (Pass 2B, shipped `f445670`)
 - **Did:** Added Guides #3 to #6 from the vault drafts (H1 stripped since the template renders it; `summary` written; `status: published`). New optional `order` field in the guides schema so `/guides/` lists all six in reading order instead of by date. Lateral links wired into Guides #1 and #2 (body and frontmatter). Optional `guide` link on `ServiceHub` claims and on case-study features, used by complex-websites, web-partner, and Smith Cash. `llms.txt`, `seo.md`, `structure.md`, `AGENTS.md`, `CLAUDE.md` synced.
 - **Verified:** `npm run build` clean, 20 sitemap URLs; all three tests pass; at 1440 and 390 px there is 0 horizontal overflow on `/guides/`, the four new guides, both hubs, and Smith Cash; all six guides have Article, BreadcrumbList, ProfessionalService JSON-LD, no FAQPage or AggregateRating, 0 em dashes, 0 non-trailing-slash or broken internal links.
+- **Shipped:** Committed and pushed to main; production verified: 20 sitemap URLs, four new guides 200.
 - **Decided:** Hub and case-study links are a separate guide line under the existing copy (schema and component change) because those bodies are plain text, not HTML.
 
 ### [Friday Dec 11, 2026 · late] · Code · PLAN (docs-only sync, no code)
