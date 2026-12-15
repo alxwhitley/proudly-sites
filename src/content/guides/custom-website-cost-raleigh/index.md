@@ -15,6 +15,7 @@ lateralLinks:
   - /guides/website-retainer-vs-agency-vs-diy/
   - /guides/multi-location-website-structure/
   - /guides/how-long-does-a-custom-website-take/
+  - /guides/how-to-choose-web-designer-raleigh/
 order: 1
 status: published
 summary: "A plain-English look at the four Raleigh pricing tiers, what moves a custom website quote, and what to budget after launch."
@@ -39,7 +40,7 @@ You can see how [Proudly Sites prices Build, Scale, and Partner projects](/prici
 
 ## What actually moves a custom website quote up or down?
 
-Four scope decisions account for almost the entire difference between a $6,000 project and a $15,000+ project. Ask every designer to separate these line by line so you can compare quotes fairly instead of guessing what was left out.
+Four scope decisions account for almost the entire difference between a $6,000 project and a $15,000+ project. Ask every designer to separate these line by line so you can compare quotes fairly instead of guessing what was left out. Our guide on [how to choose a local web designer in Raleigh](/guides/how-to-choose-web-designer-raleigh/) lists the seven questions worth asking on that first call.
 
 - **Page count and service structure:** A clean 8-page site takes far less strategy and writing than a 17-page site covering a dozen distinct practice areas or service lines (like our work organizing 13 family-law practice areas for [Smith Cash Family Law](/work/smith-cash-family-law/)).
 - **Who writes the copy:** Many $3,500 to $5,000 quotes assume you will hand over finished Google Docs for every page. In Raleigh, hiring a senior copywriter or having an agency write 12 to 20 pages typically adds $1,500 to $3,500 to a project.
