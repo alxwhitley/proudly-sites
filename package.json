@@ -13,7 +13,7 @@
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.3",
-    "astro": "^7.2.0"
+    "astro": "^7.4.7"
   },
   "overrides": {
     "vite": "8.2.6"
