@@ -22,6 +22,7 @@ The live site is https://www.proudlysites.com/. Canonical URLs use a trailing sl
 - [How to Structure a Multi-Location Website Without Breaking Mobile Navigation or Local SEO](https://www.proudlysites.com/guides/multi-location-website-structure/): One dedicated page per location with matching Google Business Profile links, shared menus and catalogs, and per-location ordering or booking links.
 - [How Long Does a Custom Business Website Take to Build (And What Slows Projects Down)?](https://www.proudlysites.com/guides/how-long-does-a-custom-website-take/): The stages of a custom website project, where the weeks actually go, what delays launch, and how owners can shorten the timeline.
 - [How to Choose a Local Web Designer in Raleigh: 7 Questions to Ask Before You Sign](https://www.proudlysites.com/guides/how-to-choose-web-designer-raleigh/): Seven questions to ask before hiring: who does the work, who writes the copy, who owns the domain and site, how rankings are protected, full cost, support after launch, and similar live work.
+- [Who Should Write Your Website Copy? Why Most Business Redesigns Stall at Content](https://www.proudlysites.com/guides/who-writes-website-copy-redesign/): Why redesigns stall when owners are asked to write every page, the three ways copy gets written, and how an interview-led process gets real pages drafted for owner review.
 
 ## Services
 

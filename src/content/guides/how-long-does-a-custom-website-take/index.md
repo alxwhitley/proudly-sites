@@ -13,6 +13,7 @@ lateralLinks:
   - /guides/custom-website-cost-raleigh/
   - /guides/redesign-without-losing-google-rankings/
   - /guides/organizing-multi-service-website/
+  - /guides/who-writes-website-copy-redesign/
 order: 7
 status: published
 summary: "A custom 10 to 20 page business website usually takes weeks, not days, and the biggest delays come from feedback and content, not code."
@@ -89,7 +90,7 @@ Sometimes. You can trim the timeline by locking the page list early, reviewing q
 No. The current site stays live while the new one is built and tested. Launch is a planned switch, with redirects set up so your Google history carries over.
 
 ### Do I have to write my own website copy?
-No. I interview you, write each page, and send it back for your edits. Your job is to review and approve.
+No. I interview you, write each page, and send it back for your edits. Your job is to review and approve. For why this matters, see [who should write your website copy](/guides/who-writes-website-copy-redesign/).
 
 ### Does the timeline change if I want ongoing help after launch?
 The build timeline stays the same. Afterward you can choose a month-to-month [Partner plan](/services/web-partner/) so someone keeps the site current, or manage it yourself.

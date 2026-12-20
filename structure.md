@@ -13,7 +13,7 @@
 - `/work/`: Case-study index from `src/content/case-studies/`.
 - `/work/[slug]/`: Case detail. Live: `smith-cash-family-law`, `legacy-renovations`, `strictly-clean-detailing`, `after-hours-ministry`.
 - `/guides/`: Guides index from `src/content/guides/`.
-- `/guides/[slug]/`: Guide article. Eight guides, listed in reading order (frontmatter `order`): `custom-website-cost-raleigh`, `outgrowing-wordpress-squarespace`, `organizing-multi-service-website`, `website-retainer-vs-agency-vs-diy`, `redesign-without-losing-google-rankings`, `multi-location-website-structure` (#3 to #6 live since Pass 2B), `how-long-does-a-custom-website-take` (#7), `how-to-choose-web-designer-raleigh` (#8).
+- `/guides/[slug]/`: Guide article. Nine guides, listed in reading order (frontmatter `order`): `custom-website-cost-raleigh`, `outgrowing-wordpress-squarespace`, `organizing-multi-service-website`, `website-retainer-vs-agency-vs-diy`, `redesign-without-losing-google-rankings`, `multi-location-website-structure` (#3 to #6 live since Pass 2B), `how-long-does-a-custom-website-take` (#7), `how-to-choose-web-designer-raleigh` (#8), `who-writes-website-copy-redesign` (#9).
 - `/about/`: About Alex Whitley (Person schema).
 - `/contact/`: Contact and project inquiry.
 - `/clients/`: Unlisted client page. `noindex`, excluded from the sitemap, not in nav or footer.
