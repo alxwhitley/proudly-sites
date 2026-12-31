@@ -7,6 +7,7 @@ import { lastmodForPath } from './src/lib/sitemap-lastmod.mjs';
 export default defineConfig({
   site: 'https://www.proudlysites.com',
   output: 'static',
+  trailingSlash: 'always',
   integrations: [
     sitemap({
       filter: (page) => page !== 'https://www.proudlysites.com/clients/',

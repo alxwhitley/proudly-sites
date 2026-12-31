@@ -53,6 +53,7 @@ test("every sitemap url has a lastmod", async () => {
 
 test("old urls 301 in vercel.json and specific blog posts beat the catch-all", async () => {
   const config = JSON.parse(await readFile(new URL("vercel.json", root), "utf8"));
+  assert.equal(config.trailingSlash, true);
   const rules = config.redirects;
   const pair = (source) => rules.find((rule) => rule.source === source);
 
@@ -146,6 +147,22 @@ test("guides index and both articles are published with Article, breadcrumb, and
     assert.match(html, /Last updated/);
     assert.match(html, /class="table-scroll"/);
   }
+});
+
+test("homepage and pricing titles match the approved search titles", async () => {
+  assert.match(await readDist("/"), /<title>Raleigh Web Designer for Established Businesses \| Proudly Sites<\/title>/);
+  assert.match(await readDist("/pricing/"), /<title>Website Design Pricing in Raleigh, NC \| Proudly Sites<\/title>/);
+});
+
+test("lead forms expose a form id and the layout keeps the GA4 tag", async () => {
+  const home = await readDist("/");
+  assert.match(home, /G-X26L92QQ80/);
+  assert.match(home, /data-form-id="free_first_look"/);
+  assert.match(home, /click_phone/);
+  assert.match(home, /click_email/);
+  assert.match(await readDist("/contact/"), /data-form-id="contact"/);
+  assert.match(await readDist("/pricing/"), /data-form-id="pricing"/);
+  assert.match(await readDist("/contact/"), /generate_lead/);
 });
 
 test("form success heading is not rendered as an empty or hidden h2 on pricing and contact", async () => {

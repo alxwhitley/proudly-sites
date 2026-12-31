@@ -20,12 +20,12 @@ Canonical plan: `Second Brain/Brands/Proudly/Notes/SEO Strategy Plan.md` (adopte
 
 | URL | Target phrases | Title | H1 | Role |
 |---|---|---|---|---|
-| `/` | Raleigh web partner, web designer Raleigh NC | Raleigh Web Partner for Established Businesses \| Proudly | Custom websites for established Raleigh businesses. | Brand hub |
+| `/` | Raleigh web partner, web designer Raleigh NC | Raleigh Web Designer for Established Businesses \| Proudly Sites | Custom websites for established Raleigh businesses. | Brand hub |
 | `/services/` | web design services Raleigh NC | Build, Scale & Partner Web Services \| Proudly Sites | One Raleigh Web Partner: Build, Scale, and Maintain | Hub overview |
 | `/services/custom-websites/` | custom website design Raleigh NC, website redesign Raleigh NC | Custom Website Design in Raleigh, NC \| Proudly Sites | Custom Websites & Redesigns for Raleigh Businesses | Build ($6k to $10k) |
 | `/services/complex-websites/` | multi-location website design Raleigh, custom Shopify developer Raleigh NC | Multi-Location & Custom Web Builds in Raleigh \| Proudly | Websites Built for Multi-Location, Commerce & Complexity | Scale ($12k+) |
 | `/services/web-partner/` | website maintenance and local SEO Raleigh NC | Ongoing Website Care & Local SEO in Raleigh \| Proudly | Your Dedicated Raleigh Web Partner After Launch | Partner ($250 Care / $750 Growth) |
-| `/pricing/` | custom website cost Raleigh NC | Custom Website Pricing in Raleigh, NC \| Proudly Sites | Clear, Flat Pricing for Custom Raleigh Websites | Pricing hub, Service schema |
+| `/pricing/` | custom website cost Raleigh NC | Website Design Pricing in Raleigh, NC \| Proudly Sites | Clear, Flat Pricing for Custom Raleigh Websites | Pricing hub, Service schema |
 | `/work/` | Raleigh web design portfolio | Raleigh Web Design Portfolio & Case Studies \| Proudly | Selected Work for Established Triangle Businesses | Proof index |
 | `/work/smith-cash-family-law/` | brand and legal proof | case-study title | case-study H1 | Flagship case study |
 | `/about/` | Alex Whitley Raleigh web designer | About Alex Whitley, Raleigh Web Partner \| Proudly Sites | Meet Alex Whitley, Your Direct Raleigh Web Partner | E-E-A-T, Person schema |
@@ -37,7 +37,7 @@ Canonical plan: `Second Brain/Brands/Proudly/Notes/SEO Strategy Plan.md` (adopte
 
 ### Redirects (vercel.json, 301, verified live)
 
-`/services/web-design/`, `/services/branding/`, `/services/website-design-for-remodelers/`, and old remodeler blog URLs to `/services/custom-websites/`; `/services/ai-and-search-visibility/` to `/services/web-partner/`; `/studios/church-studio/` to `/services/`; **`/blog` and `/blog/` to `/guides/`** (changed from `/` on 2026-12-11 when `/guides/` launched).
+`/services/web-design/`, `/services/branding/`, `/services/website-design-for-remodelers/`, and old remodeler blog URLs to `/services/custom-websites/`; `/services/ai-and-search-visibility/` to `/services/web-partner/`; `/studios/church-studio/` to `/services/`; **`/blog` and `/blog/` to `/guides/`** (changed from `/` on 2026-12-11 when `/guides/` launched). Non-slash page URLs 308 to the trailing-slash canonical (`trailingSlash: true` in `vercel.json`; Astro `trailingSlash: 'always'`).
 
 ### Dropped-query log (geo-core.md section 2b)
 
