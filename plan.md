@@ -109,6 +109,11 @@ Handoff from the 2026-08-06 overnight Services + Work run (branch `overnight/ser
 
 ## Recent
 
+### [Thursday Dec 31, 2026] · Code · WORK (SEO titles, trailing slashes, GA4 leads)
+- **Did:** Homepage title is now "Raleigh Web Designer for Established Businesses | Proudly Sites". Pricing title is now "Website Design Pricing in Raleigh, NC | Proudly Sites". `vercel.json` sets `trailingSlash: true` and Astro sets `trailingSlash: 'always'` so non-slash URLs 308 to the canonical slash form. GA4 now records `generate_lead` on successful inquiry forms (`contact`, `pricing`, `free_first_look`) and `click_phone` / `click_email` on marketing `tel:` and `mailto:` clicks. `/clients/` outreach links are excluded.
+- **Verified:** `npm run build` clean; seo-recovery, work-index, and clients tests pass; built titles, canonicals, sitemap slashes, and internal links checked. Vercel preview redirect checks follow the PR deploy.
+- **Decided:** Keep the existing GA4 tag `G-X26L92QQ80`. Mark `generate_lead`, `click_phone`, and `click_email` as key events in GA4 after this ships.
+
 ### [Saturday Dec 12, 2026] · Code · WORK (favicon swap, uncommitted)
 - **Did:** Replaced the generic favicon with the script "P" from `public/images/proudly-logo.png` (black on a white rounded tile so it reads in dark-mode tabs). New `favicon.ico` (16/32/48), `favicon-32.png`, `icon-192.png`, `icon-512.png`, `apple-touch-icon.png` in `public/`; deleted old `favicon.svg`; `BaseLayout.astro` now links ico, 32px png, 192px png, and apple-touch-icon.
 - **Verified:** `npm run build` clean; icon links present in built `dist/index.html`. Not yet checked on production or committed.

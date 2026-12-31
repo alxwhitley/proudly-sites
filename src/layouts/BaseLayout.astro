@@ -81,9 +81,10 @@ const canonicalHref = (() => {
 
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-X26L92QQ80"></script>
-    <script>
+    <script is:inline>
       window.dataLayer = window.dataLayer || [];
-      function gtag() { dataLayer.push(arguments); }
+      function gtag(){window.dataLayer.push(arguments);}
+      window.gtag = gtag;
       gtag("js", new Date());
       gtag("config", "G-X26L92QQ80");
     </script>
@@ -167,6 +168,24 @@ const canonicalHref = (() => {
           btn.setAttribute("aria-expanded", String(open));
           sub.hidden = !open;
         });
+      });
+    </script>
+    <script is:inline>
+      document.addEventListener("click", function (event) {
+        var target = event.target;
+        if (!target || !target.closest) return;
+        var link = target.closest("a");
+        if (!link) return;
+        var path = window.location.pathname || "";
+        if (path === "/clients" || path.indexOf("/clients/") === 0) return;
+        var href = link.getAttribute("href") || "";
+        var track = window.gtag;
+        if (typeof track !== "function") return;
+        if (href.indexOf("tel:") === 0) {
+          track("event", "click_phone", { link_url: href, page_path: path });
+        } else if (href.indexOf("mailto:") === 0) {
+          track("event", "click_email", { link_url: href, page_path: path });
+        }
       });
     </script>
   </body>

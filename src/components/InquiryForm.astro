@@ -12,6 +12,7 @@ interface Props {
   fromName: string;
   submitLabel?: string;
   theme?: "light" | "dark";
+  formId?: string;
 }
 
 const {
@@ -19,11 +20,12 @@ const {
   fromName,
   submitLabel = "Send message",
   theme = "light",
+  formId = "inquiry",
 } = Astro.props;
 
 ---
 
-<div class="inquiry-form-shell" data-theme={theme}>
+<div class="inquiry-form-shell" data-theme={theme} data-form-id={formId}>
   <form class="inquiry-form" action="https://api.web3forms.com/submit" method="POST">
     <input type="hidden" name="access_key" value="bf8edd89-ca63-4527-8de8-db2f2841d639" />
     <input type="hidden" name="subject" value={subject} />
@@ -227,6 +229,13 @@ const {
           form.hidden = true;
           success.hidden = false;
           success.focus();
+          const track = (window as unknown as { gtag?: (...args: unknown[]) => void }).gtag;
+          if (typeof track === "function") {
+            track("event", "generate_lead", {
+              form_id: shell.dataset.formId || "inquiry",
+              page_path: window.location.pathname,
+            });
+          }
         } else {
           throw new Error(data.message || "Request failed");
         }
