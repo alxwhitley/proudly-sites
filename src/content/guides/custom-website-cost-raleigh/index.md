@@ -1,7 +1,7 @@
 ---
 title: "What Does a Custom Business Website Really Cost in Raleigh?"
 slug: custom-website-cost-raleigh
-metaTitle: "Custom Website Cost in Raleigh, NC (2026-2027) | Proudly"
+metaTitle: "Custom Website Cost in Raleigh, NC (2026-2027) | Proudly Sites"
 metaDescription: "A plain-English breakdown of what established Raleigh businesses pay for a custom website ($6,000 to $20,000+), what drives the price, and how to compare quotes."
 author: Alex Whitley
 publishedDate: 2026-12-11
