@@ -14,6 +14,7 @@ lateralLinks:
   - /guides/custom-website-cost-raleigh/
   - /guides/website-retainer-vs-agency-vs-diy/
   - /guides/redesign-without-losing-google-rankings/
+  - /guides/website-domain-hosting-ownership-checklist/
 order: 8
 status: published
 summary: "Seven plain questions that separate a reliable Raleigh web designer from a risky one, covering who does the work, ownership, cost, and support after launch."
@@ -49,7 +50,7 @@ At Proudly Sites, I am the person you talk to, and I am also the person who writ
 
 You should own your domain outright, in an account under your business name, and you should be able to take your website with you if you ever leave. Ask this directly, because the answer is not always yes.
 
-Some builders register the domain in their own account. Others build on a proprietary system that cannot be moved, so leaving means starting over. Both are fine until the relationship ends, and then they become very expensive problems. Ask three follow-ups: whose name is the domain registered in, can I get the login on day one, and what exactly do I receive if I cancel?
+Some builders register the domain in their own account. Others build on a proprietary system that cannot be moved, so leaving means starting over. Both are fine until the relationship ends, and then they become very expensive problems. Ask three follow-ups: whose name is the domain registered in, can I get the login on day one, and what exactly do I receive if I cancel? If you are not sure where you stand today, our [domain, website, and hosting ownership checklist](/guides/website-domain-hosting-ownership-checklist/) shows you how to find out.
 
 On every Proudly build, the site and the domain belong to the client. Ongoing support through a [Partner plan](/services/web-partner/) is month to month with 30 days' notice, because I would rather keep a client by being useful than by holding the keys.
 
